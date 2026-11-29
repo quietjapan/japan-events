@@ -656,21 +656,6 @@
       "lon": 139.7712
     },
     {
-      "title_ko": "유리!!! on ICE 10주년 × 애니메이트 카페 (스탠드 이케부쿠로 4호점·라식 후쿠오카 텐진)",
-      "title_ja": "ユーリ!!! on ICE × アニメイトカフェ",
-      "category": "콜라보카페",
-      "area": "도쿄",
-      "region": "tokyo",
-      "start": "2026-12-08",
-      "end": "2027-01-12",
-      "official_url": "https://www.animatecafe.jp/event/ac000826",
-      "source_url": "https://www.animatecafe.jp/event/ac000826",
-      "pending_reason": "공식 애니메이트카페 페이지 본문에 기간 텍스트 미취득(JS), 보류 (2026-11-27 재확인). 그라테 콜라보는 공식 확인 후 게시",
-      "checked_date": "2026-11-27",
-      "lead_source": "collabo-cafe.com 대조",
-      "translation_check": true
-    },
-    {
       "title_ko": "코도모노 오모차 POP UP STORE in 로프트 vol.2",
       "title_ja": "こどものおもちゃ POP UP STORE in ロフト vol.2",
       "category": "팝업스토어",

@@ -1120,6 +1120,17 @@
       "lat": 35.698345,
       "lon": 139.772522,
       "source": "https://fan-xross-mall.com/lp/kusuriyanohitorigoto_toppa-base (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "オトメイトビル",
+        "アニメイトカフェスタンド池袋4号店",
+        "애니메이트 카페 스탠드 이케부쿠로 4호점"
+      ],
+      "address": "東京都豊島区東池袋1-23-5 オトメイトビル1F",
+      "lat": 35.729126,
+      "lon": 139.715439,
+      "source": "https://www.animatecafe.jp/event/ac000826 (GSI 주소검색)"
     }
   ]
 }

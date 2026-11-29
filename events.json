@@ -38430,8 +38430,8 @@
       "image_local": "img/efc99760b0e35402.webp"
     },
     {
-      "checked_date": "2026-11-28",
-      "verified_at": "2026-11-28",
+      "checked_date": "2026-11-29",
+      "verified_at": "2026-11-29",
       "source_tier": "official",
       "added": "2026-11-28",
       "id": "tokyo-frieren-winter-journey-boxcafe",
@@ -38444,10 +38444,10 @@
       "venue": "BOX cafe&space 루미네 에스트 신주쿠 1호점 (8층)",
       "start": "2026-12-17",
       "end": "2027-02-07",
-      "reservation": "사전 예약 (공식 사이트, 당일석은 공식 안내 확인)",
-      "price": "메뉴·굿즈 별도",
+      "reservation": "사전 예약 (예약금 660엔/1명, 1신청 4석까지, 11/26 18:00 접수 시작; 당일석은 공식 안내 확인)",
+      "price": "사전 예약금 660엔/1명 (예약 특전 A4 클리어파일) · 수프＆마도서 샌드 플레이트 각 1,590엔 · 디저트 890~1,390엔 · 드링크 990~1,290엔 · 사이드 드링크 각 690엔 (세금 포함)",
       "official_url": "https://frierencafe2026.ltr-online.com/",
-      "notes": "크리스털처럼 빛나는 겨울 세계관 콘셉트. 콜라보 메뉴·굿즈 판매. 당일석·굿즈 판매 상황은 공식 사이트 안내. 연말연시 영업은 공식 안내 확인",
+      "notes": "크리스털처럼 빛나는 겨울 세계관 콘셉트. 콜라보 메뉴·굿즈 판매. 당일석·굿즈 판매 상황은 공식 사이트 안내. 연말연시 영업은 공식 안내 확인. 수프·드링크 주문 시 코스터(전 4종) 랜덤 1장. 테이크아웃 수프 990엔·미믹 샌드 890엔·크리스털 RUSH 1,290엔. 온라인숍 12/17 12:00~2027/2/7 23:59",
       "map_query": "東京都新宿区新宿3-38-1 ルミネエスト新宿8階",
       "lat": 35.6913,
       "lon": 139.7006,
@@ -38462,6 +38462,12 @@
           "tier": "official",
           "quote": "■東京 場所：BOX cafe&space ルミネエスト新宿1号店 日程：2026年12月17日（木）～2027年2月7日（日）",
           "checked": "2026-11-28"
+        },
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000340.000086964.html",
+          "tier": "official",
+          "quote": "予約スタート：18:00～ ・予約金：税込660円 ※予約特典付き。 ※1申込につき、4席迄予約可。 【フリーレン】ジャガイモポタージュと魔導書サンド 税込1,590円",
+          "checked": "2026-11-29"
         }
       ],
       "summary_source": "https://frierencafe2026.ltr-online.com/",
@@ -38530,8 +38536,8 @@
       "image_local": "img/1ab7bf476e6a492a.webp"
     },
     {
-      "checked_date": "2026-11-28",
-      "verified_at": "2026-11-28",
+      "checked_date": "2026-11-29",
+      "verified_at": "2026-11-29",
       "source_tier": "official",
       "added": "2026-11-28",
       "id": "osaka-frieren-winter-journey-boxcafe",
@@ -38544,10 +38550,10 @@
       "venue": "BOX cafe&space 덴노지 MIO점 (본관 11층)",
       "start": "2026-12-17",
       "end": "2027-01-17",
-      "reservation": "사전 예약 (공식 사이트, 당일석은 공식 안내 확인)",
-      "price": "메뉴·굿즈 별도",
+      "reservation": "사전 예약 (예약금 660엔/1명, 1신청 4석까지, 11/26 18:00 접수 시작; 당일석은 공식 안내 확인)",
+      "price": "사전 예약금 660엔/1명 (예약 특전 A4 클리어파일) · 수프＆마도서 샌드 플레이트 각 1,590엔 · 디저트 890~1,390엔 · 드링크 990~1,290엔 · 사이드 드링크 각 690엔 (세금 포함)",
       "official_url": "https://frierencafe2026.ltr-online.com/",
-      "notes": "크리스털처럼 빛나는 겨울 세계관 콘셉트. 콜라보 메뉴·굿즈 판매. 당일석·굿즈 판매 상황은 공식 사이트 안내. 연말연시 영업은 공식 안내 확인",
+      "notes": "크리스털처럼 빛나는 겨울 세계관 콘셉트. 콜라보 메뉴·굿즈 판매. 당일석·굿즈 판매 상황은 공식 사이트 안내. 연말연시 영업은 공식 안내 확인. 수프·드링크 주문 시 코스터(전 4종) 랜덤 1장. 테이크아웃 수프 990엔·미믹 샌드 890엔·크리스털 RUSH 1,290엔. 온라인숍 12/17 12:00~2027/2/7 23:59",
       "map_query": "大阪府大阪市天王寺区悲田院町10-39 天王寺MIO本館11F",
       "lat": 34.647064,
       "lon": 135.513474,
@@ -38562,6 +38568,12 @@
           "tier": "official",
           "quote": "■大阪 場所：BOX cafe&space 天王寺MIO店 日程：2026年12月17日（木）～2027年1月17日（日）",
           "checked": "2026-11-28"
+        },
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000340.000086964.html",
+          "tier": "official",
+          "quote": "予約スタート：18:00～ ・予約金：税込660円 ※予約特典付き。 ※1申込につき、4席迄予約可。 【フリーレン】ジャガイモポタージュと魔導書サンド 税込1,590円",
+          "checked": "2026-11-29"
         }
       ],
       "summary_source": "https://frierencafe2026.ltr-online.com/",
@@ -40132,6 +40144,353 @@
       "thumb_small": "thumbs/f7626ffecb75c529.webp",
       "image_fb": "gfb/f7626ffecb75c529.webp",
       "image_local": "img/f7626ffecb75c529.webp"
+    },
+    {
+      "checked_date": "2026-11-29",
+      "verified_at": "2026-11-29",
+      "source_tier": "official",
+      "translation_check": true,
+      "added": "2026-11-29",
+      "id": "tokyo-maimichan-popup-shibuya109",
+      "lead_source": "이로하 11/28 저녁 제보 (공식 확인)",
+      "title_ko": "마이니치 미짱 POP UP STORE ~마이니치 마트 SHIBUYA109점~",
+      "title_ja": "まいにちみーちゃん POP UP STORE〜まいにちマート SHIBUYA109店〜",
+      "category": "팝업스토어",
+      "area": "도쿄",
+      "region": "tokyo",
+      "venue": "SHIBUYA109 시부야점 지하 1층 DISP!!!",
+      "start": "2026-12-11",
+      "end": "2026-12-22",
+      "reservation": "12/11~12/13만 사전 예약제 (LivePocket, 12/4 20:00부터)",
+      "price": "입장 무료 · 마스코트 미짱 2,200엔 · 플랫 파우치 1,980엔 · 狂運 오마모리 990엔 · 스티커(5종) 각 550엔 (세금 포함)",
+      "official_url": "https://shibuya109.jp/topics/disp-everydaymeechan-popupstore/",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000447.000033586.html",
+      "map_query": "SHIBUYA109渋谷",
+      "lat": 35.6595,
+      "lon": 139.6988,
+      "notes": "10:00~21:00. 「마이니치 미짱」 첫 팝업. 미짱이 일하는 편의점 콘셉트 매장, 구매 금액별 노벨티 증정 예정. 12/11~13은 혼잡 완화를 위해 사전 예약제(예약 페이지 livepocket.jp/t/q7u8u, 상세는 공식 X @everydaymeechan). 12/19(토)·20(일) 11시·12시·15시·16시 미짱 그리팅(각 15분 정도, 선착순, 시작 5분 전 매장 앞 집합). 상황에 따라 구매 제한 가능",
+      "summary_ko": "SNS 인기 만화·쇼트 애니 「마이니치 미짱」의 첫 팝업스토어예요. 편의점 콘셉트 매장에서 굿즈를 팔고, 12/19·20엔 미짱 그리팅도 있어요.",
+      "summary_source": "https://prtimes.jp/main/html/rd/p/000000447.000033586.html",
+      "thumbnail": "https://prcdn.freetls.fastly.net/release_image/33586/447/33586-447-3740d7e5fae599fb1a230fdce12f3561-3900x2757.png",
+      "thumbnail_source": "https://prtimes.jp/main/html/rd/p/000000447.000033586.html",
+      "gallery": [
+        {
+          "group": "공식 이미지",
+          "img": "https://prcdn.freetls.fastly.net/release_image/33586/447/33586-447-3740d7e5fae599fb1a230fdce12f3561-3900x2757.png",
+          "full": "https://prcdn.freetls.fastly.net/release_image/33586/447/33586-447-3740d7e5fae599fb1a230fdce12f3561-3900x2757.png",
+          "caption_ko": "키 비주얼",
+          "source": "https://prtimes.jp/main/html/rd/p/000000447.000033586.html",
+          "img_fb": "gfb/205219b7a8274529.webp",
+          "img_local": "img/205219b7a8274529.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://prcdn.freetls.fastly.net/release_image/33586/447/33586-447-6ca8c1f76a4f5e1d8cd1c4048f32d33c-1500x1500.png",
+          "full": "https://prcdn.freetls.fastly.net/release_image/33586/447/33586-447-6ca8c1f76a4f5e1d8cd1c4048f32d33c-1500x1500.png",
+          "caption_ko": "판매 상품 (일부)",
+          "source": "https://prtimes.jp/main/html/rd/p/000000447.000033586.html",
+          "img_fb": "gfb/8e7a8ecf4f9f85a4.webp",
+          "img_local": "img/8e7a8ecf4f9f85a4.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://prcdn.freetls.fastly.net/release_image/33586/447/33586-447-0e67593587487f9be41cd41fd6f0bd6a-1500x1500.png",
+          "full": "https://prcdn.freetls.fastly.net/release_image/33586/447/33586-447-0e67593587487f9be41cd41fd6f0bd6a-1500x1500.png",
+          "caption_ko": "판매 상품 (일부)",
+          "source": "https://prtimes.jp/main/html/rd/p/000000447.000033586.html",
+          "img_fb": "gfb/d5ce6834416b62fd.webp",
+          "img_local": "img/d5ce6834416b62fd.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://shibuya109.jp/wp-content/uploads/2026/11/DISP_meechan_01-1.jpg",
+          "full": "https://shibuya109.jp/wp-content/uploads/2026/11/DISP_meechan_01-1.jpg",
+          "caption_ko": "SHIBUYA109 공식 안내 1",
+          "source": "https://shibuya109.jp/topics/disp-everydaymeechan-popupstore/",
+          "img_fb": "gfb/2c159889ce78cc71.webp",
+          "img_local": "img/2c159889ce78cc71.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://shibuya109.jp/wp-content/uploads/2026/11/DISP_meechan_02-1.jpg",
+          "full": "https://shibuya109.jp/wp-content/uploads/2026/11/DISP_meechan_02-1.jpg",
+          "caption_ko": "SHIBUYA109 공식 안내 2",
+          "source": "https://shibuya109.jp/topics/disp-everydaymeechan-popupstore/",
+          "img_fb": "gfb/0929adb9a0a03fd1.webp",
+          "img_local": "img/0929adb9a0a03fd1.webp"
+        }
+      ],
+      "gallery_source": "https://shibuya109.jp/topics/disp-everydaymeechan-popupstore/",
+      "gallery_note": "SHIBUYA109エンタテイメント 보도자료·SHIBUYA109 공식 페이지 이미지예요",
+      "evidence": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000447.000033586.html",
+          "tier": "official",
+          "quote": "実施期間：2026年12月11日(金)〜2026年12月22日(火) 実施場所：SHIBUYA109渋谷店 地下1階DISP!!! 営業時間：10:00～21:00 POP UP STORE公式HP： https://shibuya109.jp/topics/disp-everydaymeechan-popupstore/ ※入場料無料",
+          "checked": "2026-11-29"
+        },
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000447.000033586.html",
+          "tier": "official",
+          "quote": "マスコット みーちゃん 2200円 フラットポーチ 1980円 狂運おまもり 990円 ステッカー（5種）各550円 … 事前予約対象日時：12月11日（金）～12月13日（日） 予約開始時間：12月4日（金）20:00～",
+          "checked": "2026-11-29"
+        }
+      ],
+      "thumb_small": "thumbs/205219b7a8274529.webp",
+      "image_fb": "gfb/205219b7a8274529.webp",
+      "image_local": "img/205219b7a8274529.webp"
+    },
+    {
+      "checked_date": "2026-11-29",
+      "verified_at": "2026-11-29",
+      "source_tier": "official",
+      "translation_check": true,
+      "added": "2026-11-29",
+      "id": "tokyo-ranma-animatecafe-ikebukuro-honten",
+      "lead_source": "이로하 11/28 저녁 제보 (공식 확인)",
+      "title_ko": "TV 애니 「란마 1/2」 애니메이트 카페 출장판 (애니메이트 이케부쿠로 본점)",
+      "title_ja": "TVアニメ「らんま1/2」アニメイトカフェ出張版",
+      "category": "콜라보카페",
+      "area": "도쿄",
+      "region": "tokyo",
+      "venue": "애니메이트 이케부쿠로 본점",
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "reservation": "테이크아웃 전용 (좌석 없음)",
+      "price": "",
+      "official_url": "https://ranma-pr.com/special/animatecafe/",
+      "source_url": "https://www.animatecafe.jp/event/ac000850",
+      "map_query": "アニメイト池袋本店",
+      "lat": 35.7303,
+      "lon": 139.7152,
+      "notes": "10:00~17:00 (애니메이트 카페 공식). 테이크아웃 전용, 좌석 없음. 상품이 떨어지면 당일 영업 종료. 北村みなみ 작가 신규 일러스트 사용 드링크·굿즈. 애니메이트 포인트·애니메이트 페이 사용 불가. 메뉴·굿즈 가격은 공식 이미지 참고",
+      "summary_ko": "TV 애니 『란마 1/2』 애니메이트 카페 출장판이에요. 물·뜨거운 물에 잠긴 듯한 北村みなみ 작가 신규 일러스트와 함께 드링크를 테이크아웃으로 즐겨요.",
+      "summary_source": "https://ranma-pr.com/special/animatecafe/",
+      "thumbnail": "https://ranma-pr.com/wp/wp-content/uploads/2026/11/ranma-animatecafe.jpg",
+      "thumbnail_source": "https://ranma-pr.com/special/animatecafe/",
+      "copyright": "©高橋留美子・小学館／「らんま1/2」製作委員会",
+      "gallery": [
+        {
+          "group": "공식 이미지",
+          "img": "https://ranma-pr.com/wp/wp-content/uploads/2026/11/ranma-animatecafe.jpg",
+          "full": "https://ranma-pr.com/wp/wp-content/uploads/2026/11/ranma-animatecafe.jpg",
+          "caption_ko": "키 비주얼",
+          "source": "https://ranma-pr.com/special/animatecafe/",
+          "img_fb": "gfb/d3ee1ed5b7f5b23a.webp",
+          "img_local": "img/d3ee1ed5b7f5b23a.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://ranma-pr.com/wp/wp-content/uploads/2026/11/ranma-animatecafe-menu.jpg",
+          "full": "https://ranma-pr.com/wp/wp-content/uploads/2026/11/ranma-animatecafe-menu.jpg",
+          "caption_ko": "메뉴",
+          "source": "https://ranma-pr.com/special/animatecafe/",
+          "img_fb": "gfb/4a26a1ddb5c94a9c.webp",
+          "img_local": "img/4a26a1ddb5c94a9c.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://ranma-pr.com/wp/wp-content/uploads/2026/11/ranma-animatecafe-goods.jpg",
+          "full": "https://ranma-pr.com/wp/wp-content/uploads/2026/11/ranma-animatecafe-goods.jpg",
+          "caption_ko": "굿즈 라인업",
+          "source": "https://ranma-pr.com/special/animatecafe/",
+          "img_fb": "gfb/48c55253263f9991.webp",
+          "img_local": "img/48c55253263f9991.webp"
+        }
+      ],
+      "gallery_source": "https://ranma-pr.com/special/animatecafe/",
+      "gallery_note": "TV 애니 「란마 1/2」 공식 사이트 이미지예요",
+      "evidence": [
+        {
+          "url": "https://ranma-pr.com/special/animatecafe/",
+          "tier": "official",
+          "quote": "※お席のご用意はございません 開催概要 開催日程 【大阪会場】セブンパーク天美 2026年11月21日（土）～11月22日（日） 【東京会場】アニメイト池袋本店 2026年12月7日（月）～12月13日（日）",
+          "checked": "2026-11-29"
+        },
+        {
+          "url": "https://www.animatecafe.jp/event/ac000850",
+          "tier": "official",
+          "quote": "■営業時間：10:00～17:00 ■電話番号：03-5995-2200 ※テイクアウトのみの営業となります。お席のご用意はございません。",
+          "checked": "2026-11-29"
+        }
+      ],
+      "thumb_small": "thumbs/d3ee1ed5b7f5b23a.webp",
+      "image_fb": "gfb/d3ee1ed5b7f5b23a.webp",
+      "image_local": "img/d3ee1ed5b7f5b23a.webp"
+    },
+    {
+      "checked_date": "2026-11-29",
+      "verified_at": "2026-11-29",
+      "source_tier": "official",
+      "translation_check": true,
+      "added": "2026-11-29",
+      "id": "tokyo-yurionice-10th-animatecafe-stand-ikebukuro4",
+      "lead_source": "이로하 11/28 저녁 제보 (공식 확인)",
+      "title_ko": "유리!!! on ICE 10주년 × 애니메이트 카페 스탠드 (이케부쿠로 4호점)",
+      "title_ja": "ユーリ!!! on ICE × アニメイトカフェスタンド池袋4号店",
+      "category": "콜라보카페",
+      "area": "도쿄",
+      "region": "tokyo",
+      "venue": "애니메이트 카페 스탠드 이케부쿠로 4호점 (오토메이트 빌딩 1층)",
+      "start": "2026-12-08",
+      "end": "2027-01-12",
+      "reservation": "",
+      "price": "",
+      "official_url": "https://www.animatecafe.jp/event/ac000826",
+      "source_url": "https://www.animatecafe.jp/event/ac000826",
+      "map_query": "東京都豊島区東池袋1-23-5 オトメイトビル",
+      "lat": 35.729126,
+      "lon": 139.715439,
+      "notes": "테이크아웃 스탠드. 메뉴 제공 기간 ①12/8~12/24 ②12/25~2027/1/12. 카페 오리지널 굿즈 판매 없음. 예약 방식·영업시간은 공식 안내 확인",
+      "summary_ko": "『유리!!! on ICE』 10주년 기념 애니메이트 카페 스탠드 콜라보예요. 12/24까지와 12/25부터 메뉴가 바뀌어요. 카페 오리지널 굿즈 판매는 없어요.",
+      "summary_source": "https://www.animatecafe.jp/event/ac000826",
+      "thumbnail": "https://cdn.animatecafe.jp/cafeweb/images/KJtlOnP2lB6cBwqsebDHjLxNLSp5WSlO.jpg",
+      "thumbnail_source": "https://www.animatecafe.jp/event/ac000826",
+      "copyright": "©はせつ町民会／ユーリ!!! on ICE 製作委員会",
+      "gallery": [
+        {
+          "group": "공식 이미지",
+          "img": "https://cdn.animatecafe.jp/cafeweb/images/KJtlOnP2lB6cBwqsebDHjLxNLSp5WSlO.jpg",
+          "full": "https://cdn.animatecafe.jp/cafeweb/images/KJtlOnP2lB6cBwqsebDHjLxNLSp5WSlO.jpg",
+          "caption_ko": "키 비주얼",
+          "source": "https://www.animatecafe.jp/event/ac000826",
+          "img_fb": "gfb/4b3d49bf0ab64b0b.webp",
+          "img_local": "img/4b3d49bf0ab64b0b.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://cdn.animatecafe.jp/cafeweb/images/EZYOmOxWO567Y9DuakrQ1uW51nbrscQA.jpg",
+          "full": "https://cdn.animatecafe.jp/cafeweb/images/EZYOmOxWO567Y9DuakrQ1uW51nbrscQA.jpg",
+          "caption_ko": "캠페인",
+          "source": "https://www.animatecafe.jp/event/ac000826",
+          "img_fb": "gfb/95277989f79fb26e.webp",
+          "img_local": "img/95277989f79fb26e.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://cdn.animatecafe.jp/cafeweb/images/VMvPwVdCjrpWG7zlpZd7nra19Nssv3fP.jpg",
+          "full": "https://cdn.animatecafe.jp/cafeweb/images/VMvPwVdCjrpWG7zlpZd7nra19Nssv3fP.jpg",
+          "caption_ko": "메뉴 ①",
+          "source": "https://www.animatecafe.jp/event/ac000826",
+          "img_fb": "gfb/efb2b972d09817ca.webp",
+          "img_local": "img/efb2b972d09817ca.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://cdn.animatecafe.jp/cafeweb/images/bAqIjUQI4FWMlbUjcVAzB6cJcH3G3pp9.jpg",
+          "full": "https://cdn.animatecafe.jp/cafeweb/images/bAqIjUQI4FWMlbUjcVAzB6cJcH3G3pp9.jpg",
+          "caption_ko": "메뉴 ②",
+          "source": "https://www.animatecafe.jp/event/ac000826",
+          "img_fb": "gfb/d346ddd0814f7989.webp",
+          "img_local": "img/d346ddd0814f7989.webp"
+        }
+      ],
+      "gallery_source": "https://www.animatecafe.jp/event/ac000826",
+      "gallery_note": "애니메이트 카페 공식 페이지 이미지예요 (© 표기는 애니메이트 공식 그라테 페이지 기준)",
+      "evidence": [
+        {
+          "url": "https://www.animatecafe.jp/event/ac000826",
+          "tier": "official",
+          "quote": "ユーリ!!! on ICE 10周年を記念して、コラボ開催決定！ ※カフェオリジナルグッズの販売はございません。 【提供期間：2026/12/8～2026/12/24】 【提供期間：2026/12/25～2027/1/12】 (店舗開催期間 startsAt 2026-12-07T15:00:00Z / endsAt 2027-01-12T14:59:59Z) 〒170-0013東京都豊島区東池袋１丁目23-5 オトメイトビル1F",
+          "checked": "2026-11-29"
+        },
+        {
+          "url": "https://www.animate.co.jp/gratte/54623/",
+          "tier": "official",
+          "quote": "©はせつ町民会／ユーリ!!! on ICE 製作委員会",
+          "checked": "2026-11-29"
+        }
+      ],
+      "thumb_small": "thumbs/4b3d49bf0ab64b0b.webp",
+      "image_fb": "gfb/4b3d49bf0ab64b0b.webp",
+      "image_local": "img/4b3d49bf0ab64b0b.webp"
+    },
+    {
+      "checked_date": "2026-11-29",
+      "verified_at": "2026-11-29",
+      "source_tier": "official",
+      "translation_check": true,
+      "added": "2026-11-29",
+      "id": "fukuoka-yurionice-10th-animatecafe-stand-lachic",
+      "lead_source": "이로하 11/28 저녁 제보 (공식 확인)",
+      "title_ko": "유리!!! on ICE 10주년 × 애니메이트 카페 스탠드 (라식 후쿠오카 텐진)",
+      "title_ja": "ユーリ!!! on ICE × アニメイトカフェスタンドラシック福岡天神",
+      "category": "콜라보카페",
+      "area": "후쿠오카",
+      "region": "fukuoka",
+      "venue": "애니메이트 카페 스탠드 라식 후쿠오카 텐진 (후쿠오카 미쓰코시 8층)",
+      "start": "2026-12-17",
+      "end": "2027-01-12",
+      "reservation": "",
+      "price": "",
+      "official_url": "https://www.animatecafe.jp/event/ac000826_2",
+      "source_url": "https://www.animatecafe.jp/event/ac000826_2",
+      "map_query": "ラシック福岡天神",
+      "lat": 33.587925,
+      "lon": 130.400894,
+      "notes": "테이크아웃 스탠드. 메뉴 제공 기간 ①12/17~12/24 ②12/25~2027/1/12. 카페 오리지널 굿즈 판매 없음. 예약 방식·영업시간은 공식 안내 확인",
+      "summary_ko": "『유리!!! on ICE』 10주년 기념 애니메이트 카페 스탠드 콜라보예요. 12/24까지와 12/25부터 메뉴가 바뀌어요. 카페 오리지널 굿즈 판매는 없어요.",
+      "summary_source": "https://www.animatecafe.jp/event/ac000826_2",
+      "thumbnail": "https://cdn.animatecafe.jp/cafeweb/images/2GS9vwuui29c7HtYw6k7v3ddfiaEwd7W.jpg",
+      "thumbnail_source": "https://www.animatecafe.jp/event/ac000826_2",
+      "copyright": "©はせつ町民会／ユーリ!!! on ICE 製作委員会",
+      "gallery": [
+        {
+          "group": "공식 이미지",
+          "img": "https://cdn.animatecafe.jp/cafeweb/images/2GS9vwuui29c7HtYw6k7v3ddfiaEwd7W.jpg",
+          "full": "https://cdn.animatecafe.jp/cafeweb/images/2GS9vwuui29c7HtYw6k7v3ddfiaEwd7W.jpg",
+          "caption_ko": "키 비주얼",
+          "source": "https://www.animatecafe.jp/event/ac000826_2",
+          "img_fb": "gfb/76b37e4b6e7b6c97.webp",
+          "img_local": "img/76b37e4b6e7b6c97.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://cdn.animatecafe.jp/cafeweb/images/AkuIrbGsVorc12VPEtFDKWtZJsCuGBiJ.jpg",
+          "full": "https://cdn.animatecafe.jp/cafeweb/images/AkuIrbGsVorc12VPEtFDKWtZJsCuGBiJ.jpg",
+          "caption_ko": "캠페인",
+          "source": "https://www.animatecafe.jp/event/ac000826_2",
+          "img_fb": "gfb/bfa157b855a38cf7.webp",
+          "img_local": "img/bfa157b855a38cf7.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://cdn.animatecafe.jp/cafeweb/images/VMvPwVdCjrpWG7zlpZd7nra19Nssv3fP.jpg",
+          "full": "https://cdn.animatecafe.jp/cafeweb/images/VMvPwVdCjrpWG7zlpZd7nra19Nssv3fP.jpg",
+          "caption_ko": "메뉴 ①",
+          "source": "https://www.animatecafe.jp/event/ac000826_2",
+          "img_fb": "gfb/efb2b972d09817ca.webp",
+          "img_local": "img/efb2b972d09817ca.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://cdn.animatecafe.jp/cafeweb/images/bAqIjUQI4FWMlbUjcVAzB6cJcH3G3pp9.jpg",
+          "full": "https://cdn.animatecafe.jp/cafeweb/images/bAqIjUQI4FWMlbUjcVAzB6cJcH3G3pp9.jpg",
+          "caption_ko": "메뉴 ②",
+          "source": "https://www.animatecafe.jp/event/ac000826_2",
+          "img_fb": "gfb/d346ddd0814f7989.webp",
+          "img_local": "img/d346ddd0814f7989.webp"
+        }
+      ],
+      "gallery_source": "https://www.animatecafe.jp/event/ac000826_2",
+      "gallery_note": "애니메이트 카페 공식 페이지 이미지예요 (© 표기는 애니메이트 공식 그라테 페이지 기준)",
+      "evidence": [
+        {
+          "url": "https://www.animatecafe.jp/event/ac000826_2",
+          "tier": "official",
+          "quote": "【提供期間：2026/12/17～2026/12/24】 【提供期間：2026/12/25～2027/1/12】 (店舗開催期間 startsAt 2026-12-16T15:00:00Z / endsAt 2027-01-12T14:59:59Z) 〒810-8544 福岡県福岡市中央区天神2-1-1 福岡三越8階 ラシック福岡天神",
+          "checked": "2026-11-29"
+        },
+        {
+          "url": "https://www.animate.co.jp/gratte/54623/",
+          "tier": "official",
+          "quote": "©はせつ町民会／ユーリ!!! on ICE 製作委員会",
+          "checked": "2026-11-29"
+        }
+      ],
+      "thumb_small": "thumbs/76b37e4b6e7b6c97.webp",
+      "image_fb": "gfb/76b37e4b6e7b6c97.webp",
+      "image_local": "img/76b37e4b6e7b6c97.webp"
     }
   ]
 }
