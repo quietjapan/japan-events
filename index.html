@@ -46,7 +46,7 @@
 <script>try{if(localStorage.getItem("qj_map")!=="on")document.documentElement.classList.add("nomap")}catch(e){document.documentElement.classList.add("nomap")}</script>
 <link rel="alternate" type="application/rss+xml" title="오시카츠 재팬 · 새로 추가된 행사" href="rss.xml">
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="calendar.css">
+<link rel="stylesheet" href="calendar.css"><link rel="stylesheet" href="planner.css">
 <script>
 (function(){
   var KEY='qj_no_ga', ID='G-MJJ30C4082';
@@ -186,6 +186,7 @@
 <script src="extras.js"></script>
 <script src="rows.js"></script>
 <script src="declutter.js"></script>
+<script src="planner.js"></script>
 <script>(function(){var b=document.getElementById("qmenu"),p=document.getElementById("qmenup");if(!b)return;function t(o){p.hidden=!o;b.setAttribute("aria-expanded",o)}b.onclick=function(e){e.stopPropagation();t(p.hidden)};p.onclick=function(e){var x=e.target.closest("button[data-a]");if(!x)return;t(false);if(x.dataset.a==="fx")document.getElementById("fxbtn").click();else if(x.dataset.a==="visited")document.getElementById("visited").scrollIntoView({behavior:"smooth"});else scrollTo({top:0,behavior:"smooth"})};document.addEventListener("click",function(e){if(!p.hidden&&!p.contains(e.target))t(false)})})();</script>
 <script>(function(){if(matchMedia("(min-width:720px)").matches){[].forEach(function(id){var d=document.getElementById(id);if(d)d.open=true})}})();</script>
 </body></html>
