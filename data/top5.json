@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "range": [
-    "2026-11-21",
-    "2026-11-27"
+    "2026-11-22",
+    "2026-11-28"
   ],
   "metric": "open_detail(자세히 열람) 이벤트 수, 메인 사이트·본인 접속 제외",
   "items": [
@@ -10,8 +10,8 @@
       "match": "conan-diner",
       "title_ko": "명탐정 코난 다이너 (상설 콜라보 레스토랑)",
       "region": "tokyo",
-      "opens": 9,
-      "users": 6
+      "opens": 14,
+      "users": 9
     },
     {
       "match": "하이큐!! 네무라세타이 3 (가챠)",
@@ -63,6 +63,13 @@
       "users": 2
     },
     {
+      "match": "fukuoka-jujutsu-world-crossstore",
+      "title_ko": "JUJUTSU KAISEN WORLD 하카타 (주술회전)",
+      "region": "fukuoka",
+      "opens": 2,
+      "users": 1
+    },
+    {
       "match": "TV애니 『지박소년 하나코 군 2』 × DECOTTO by animate cafe",
       "title_ko": "TV애니 『지박소년 하나코 군 2』 × DECOTTO by animate cafe",
       "region": "tokyo",
@@ -74,13 +81,6 @@
       "title_ko": "나츠메 우인장 POP UP SHOP in TOWER RECORDS (신주쿠)",
       "region": "tokyo",
       "opens": 2,
-      "users": 1
-    },
-    {
-      "match": "fukuoka-jujutsu-world-crossstore",
-      "title_ko": "JUJUTSU KAISEN WORLD 하카타 (주술회전)",
-      "region": "fukuoka",
-      "opens": 1,
       "users": 1
     },
     {

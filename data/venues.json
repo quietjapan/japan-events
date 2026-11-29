@@ -1089,6 +1089,37 @@
       "lat": 34.665874,
       "lon": 135.519485,
       "source": "https://www.miyakohotels.ne.jp/osaka/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "サンリオアニメストア 池袋P'PARCO店",
+        "산리오 애니메 스토어 이케부쿠로 P'PARCO점"
+      ],
+      "address": "東京都豊島区東池袋1-50-35",
+      "lat": 35.731537,
+      "lon": 139.712387,
+      "source": "https://touken-ranbu.athree3pr.com/dai6dan/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "渋谷サクラステージ SHIBUYAサイド",
+        "キャラコレ",
+        "시부야 사쿠라 스테이지"
+      ],
+      "address": "東京都渋谷区桜丘町1-4",
+      "lat": 35.657001,
+      "lon": 139.702011,
+      "source": "https://marimocraft.co.jp/event/hmo1201/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "TOPPA!!! BASE AKIBA",
+        "エキュート秋葉原"
+      ],
+      "address": "東京都千代田区外神田1-17-6",
+      "lat": 35.698345,
+      "lon": 139.772522,
+      "source": "https://fan-xross-mall.com/lp/kusuriyanohitorigoto_toppa-base (GSI 주소검색)"
     }
   ]
 }
