@@ -1174,6 +1174,28 @@
       "lat": 35.717556,
       "lon": 139.775543,
       "source": "https://www.jp.square-enix.com/ff40th/exhibition/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "パセラボタワー",
+        "SQUARE ENIX Cafe & Shop SHINJUKU",
+        "스퀘어 에닉스 카페&숍 신주쿠"
+      ],
+      "address": "東京都新宿区新宿3-36-1 パセラボタワー",
+      "lat": 35.689774,
+      "lon": 139.701981,
+      "source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "アンダの森大阪天王寺タワー",
+        "SQUARE ENIX POP UP CAFE OSAKA",
+        "스퀘어 에닉스 팝업 카페 오사카"
+      ],
+      "address": "大阪府大阪市天王寺区悲田院町8-1 アンダの森大阪天王寺タワー3F",
+      "lat": 34.648239,
+      "lon": 135.516479,
+      "source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/square-enix-popup-cafe/ (GSI 주소검색)"
     }
   ]
 }
