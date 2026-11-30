@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "range": [
-    "2026-11-22",
-    "2026-11-28"
+    "2026-11-23",
+    "2026-11-29"
   ],
   "metric": "open_detail(자세히 열람) 이벤트 수, 메인 사이트·본인 접속 제외",
   "items": [
@@ -10,14 +10,14 @@
       "match": "conan-diner",
       "title_ko": "명탐정 코난 다이너 (상설 콜라보 레스토랑)",
       "region": "tokyo",
-      "opens": 14,
-      "users": 9
+      "opens": 17,
+      "users": 11
     },
     {
       "match": "하이큐!! 네무라세타이 3 (가챠)",
       "title_ko": "하이큐!! 네무라세타이 3 (가챠)",
       "region": "all",
-      "opens": 6,
+      "opens": 7,
       "users": 2
     },
     {
@@ -70,20 +70,6 @@
       "users": 1
     },
     {
-      "match": "TV애니 『지박소년 하나코 군 2』 × DECOTTO by animate cafe",
-      "title_ko": "TV애니 『지박소년 하나코 군 2』 × DECOTTO by animate cafe",
-      "region": "tokyo",
-      "opens": 2,
-      "users": 1
-    },
-    {
-      "match": "tokyo-natsume-popup-tower-shinjuku",
-      "title_ko": "나츠메 우인장 POP UP SHOP in TOWER RECORDS (신주쿠)",
-      "region": "tokyo",
-      "opens": 2,
-      "users": 1
-    },
-    {
       "match": "tokyo-kamiina-botan-popup-volks-akiba",
       "title_ko": "가미이나 보탄, 취한 모습은 백합의 꽃 POP UP SHOP (볼크스 아키하바라)",
       "region": "tokyo",
@@ -108,6 +94,20 @@
       "match": "tokyo-mahoyaku-stage-5th-exhibition-sunshine",
       "title_ko": "무대 『마법사의 약속』 5주년 전 ~Grand Wardrobe Exhibition & VR Theatre~ (이케부쿠로 선샤인시티)",
       "region": "tokyo",
+      "opens": 1,
+      "users": 1
+    },
+    {
+      "match": "tokyo-vintage-artisan-kitaya-20261212",
+      "title_ko": "시부야 키타야 공원 Vintage & Artisan Market",
+      "region": "tokyo",
+      "opens": 1,
+      "users": 1
+    },
+    {
+      "match": "1kuji-myhero48",
+      "title_ko": "이치방쿠지 나의 히어로 아카데미아 -그녀들의 이야기-",
+      "region": "all",
       "opens": 1,
       "users": 1
     }

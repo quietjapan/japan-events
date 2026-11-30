@@ -42,23 +42,6 @@
       "source_url": "https://www.shonenjump.com/j/jumpcalendar/2026/11/"
     },
     {
-      "title_ko": "가챠 홀로라이브 컬러풀 카라비나 모후싯포 마스코트",
-      "title_ja": "ホロライブ カラフルカラビナもふしっぽマスコット",
-      "category": "가챠",
-      "area": "전국",
-      "venue": "전국 캡슐 자판기",
-      "start": null,
-      "end": null,
-      "official_url": "https://www.gashapon.jp/products/detail.php?jan_code=4582770121773000",
-      "source_url": "https://www.gashapon.jp/products/detail.php?jan_code=4582770121773000",
-      "notes": "11/07 가챠 스케줄 단서. 공식 상품 페이지 발매 시기 '2026年11月未定' → 주차 확정 후 등록",
-      "pending_reason": "gashapon.jp 접속 실패로 발매일 재확인 못 함, 보류 유지 (2026-11-17)",
-      "checked_date": "2026-11-17",
-      "added": "2026-11-07",
-      "translation_check": true,
-      "price": "1회 500엔"
-    },
-    {
       "title_ko": "정반대인 너와 나 POP UP SHOP (난바CITY)",
       "title_ja": "TVアニメ『正反対な君と僕』POP UP SHOP 大阪",
       "category": "팝업스토어",
@@ -548,22 +531,6 @@
       "lon": 135.5008
     },
     {
-      "id": "tokyo-rayearth-cafe-princess-cafe",
-      "title_ko": "마법기사 레이어스 × 프린세스 카페 (도쿄/오사카)",
-      "title_ja": "魔法騎士レイアース × Princess Cafe",
-      "category": "콜라보카페",
-      "area": "도쿄",
-      "region": "tokyo",
-      "venue": "프린세스 카페 (도쿄·오사카)",
-      "start": "2026-12-19",
-      "end": null,
-      "official_url": "https://www.pripricafe.com/",
-      "source_url": "https://www.pripricafe.com/",
-      "checked_date": "2026-11-25",
-      "pending_reason": "프린세스 카페 공식 목록에 「2026.12/19~2027.1/11 東京・大阪 /2会場 詳細は近日公開」까지 게재, 점포명은 아직 미게재 (2026-11-25 재확인)",
-      "title_ko_source": "한국 정식 방영·출간 제목 (널리 쓰이는 공식 표기)"
-    },
-    {
       "id": "tokyo-aikatsu-style-popup-atre-akihabara",
       "title_ko": "아이카츠! 스타일 POP UP (아트레 아키하바라 캐릭터 팝 스토어 2호점)",
       "title_ja": "アイカツ!スタイル POP UP",
@@ -991,7 +958,26 @@
       "official_url": "https://onepiece-base.com/basecrew/chopper-party",
       "pending_reason": "공식 ONE PIECE BASE 페이지가 JS 화면이라 일시·장소 원문 미취득 (2026-11-29, collabo-cafe.com 대조 단서)",
       "checked_date": "2026-11-29"
+    },
+    {
+      "id": "tokyo-tenipuristo-dec-shinjuku-marui",
+      "title_ko": "테니프리스트 2026년 12월 (크리스마스, 신주쿠 마루이 아넥스)",
+      "title_ja": "テニプリスト 2026年12月",
+      "category": "팝업스토어",
+      "area": "도쿄",
+      "region": "tokyo",
+      "venue": "신주쿠 마루이 아넥스 1층",
+      "start": "2026-12-12",
+      "end": "2027-01-08",
+      "official_url": "https://www.movic.jp/shop/pages/25th-tenipuristo.aspx",
+      "source_url": "https://collabo-cafe.com/events/collabo/tenipuri-christmas-tenipuristo-shinjuku-marui-2026-2027/",
+      "checked_date": "2026-11-30",
+      "added": "2026-11-30",
+      "pending_reason": "무빅 공식 특설 페이지에 회장(신주쿠 마루이 아넥스 1F)만 텍스트, 12월 기간은 이미지로만 표기·마루이 공식 페이지는 JS라 원문 미취득 (2026-11-30, collabo-cafe.com 대조 단서)",
+      "map_query": "東京都新宿区新宿3-1-26",
+      "lat": 35.6901,
+      "lon": 139.706
     }
   ],
-  "base_date": "2026-11-28"
+  "base_date": "2026-11-30"
 }

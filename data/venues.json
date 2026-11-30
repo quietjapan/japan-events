@@ -1142,6 +1142,38 @@
       "lat": 35.661549,
       "lon": 139.740921,
       "source": "https://prtimes.jp/main/html/rd/p/000000335.000085936.html (GSI 주소검색, 1-3 블록 단위)"
+    },
+    {
+      "keys": [
+        "日比谷OKUROJI",
+        "히비야 OKUROJI"
+      ],
+      "address": "東京都千代田区内幸町1-7-1 日比谷OKUROJI",
+      "lat": 35.66959,
+      "lon": 139.758957,
+      "source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "EDITION88",
+        "東京デザインセンター",
+        "EDITION88 플래그십 숍"
+      ],
+      "address": "東京都品川区東五反田5-25-19 東京デザインセンター1階",
+      "lat": 35.627491,
+      "lon": 139.724457,
+      "source": "https://edition-88.com/blogs/blog/orangeroad-exhibit2026_gotanda (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "東京国立博物館",
+        "表慶館",
+        "도쿄국립박물관"
+      ],
+      "address": "東京都台東区上野公園13-9",
+      "lat": 35.717556,
+      "lon": 139.775543,
+      "source": "https://www.jp.square-enix.com/ff40th/exhibition/ (GSI 주소검색)"
     }
   ]
 }
