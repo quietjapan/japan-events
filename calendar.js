@@ -27,7 +27,7 @@
 <div class="calgrid">${WD.map((w,i)=>`<div class="calwd${i===0?" sun":i===6?" sat":""}">${w}</div>`).join("")}${cells.map((c,i)=>{if(!c)return`<div class="calc empty"></div>`;const a=by[c],d=+c.slice(8),wd=i%7;
   return`<button type="button" class="calc${c===TODAY?" today":""}${c===sel?" sel":""}${c<TODAY?" past":""}${wd===0?" sun":wd===6?" sat":""}" data-day="${c}" aria-label="${m+1}월 ${d}일 일정 ${a.length}건"><span class="cald">${d}</span>
 <span class="calev">${a.slice(0,MAX).map(o=>`<span class="calbar" style="--c:${col(o.e)}" data-i="${o.i}">${esc(o.e.title_ko)}</span>`).join("")}${a.length>MAX?`<span class="calmore">+${a.length-MAX}</span>`:""}</span>
-<span class="caldots">${a.slice(0,4).map(o=>`<i style="background:${col(o.e)}"></i>`).join("")}${a.length>4?`<em>+${a.length-4}</em>`:""}</span></button>`}).join("")}</div>
+<span class="caldots">${a.length?`<em class="caln">${a.length}</em>`:""}</span></button>`}).join("")}</div>
 <div class="calday" id="calday">${dayList()}</div>`}
   function dayList(){if(!sel)return`<p class="calhint">날짜를 누르면 그날 일정을 볼 수 있어요.</p>`;const d=new Date(+sel.slice(0,4),+sel.slice(5,7)-1,+sel.slice(8));
     const a0=ROWS.map((e,i)=>({e,i})).filter(o=>on(o.e,sel));const np=Math.max(1,Math.ceil(a0.length/DPER));dp=Math.min(dp,np-1);const a=a0.slice(dp*DPER,dp*DPER+DPER);

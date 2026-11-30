@@ -33,9 +33,9 @@
   .calc{min-height:48px;padding:3px;align-items:center}
   .cald{align-self:center}
   .calev{display:none}
-  .caldots{display:flex;flex-wrap:wrap;justify-content:center;gap:2px;align-items:center}
-  .caldots i{width:6px;height:6px;border-radius:50%;display:block}
-  .caldots em{font-size:9px;font-style:normal;color:var(--mute)}
+  .caldots{display:flex;justify-content:center;align-items:center}
+  .caldots i{display:none}
+  .caldots em,.caldots .caln{font-size:12.5px;font-style:normal;font-weight:700;color:var(--ink);line-height:1.2;min-width:1.15em;text-align:center}
 }
 /* 🗺️ 지도 보기 (map.js) */
 .qmap{margin:4px 0 24px}

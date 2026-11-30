@@ -1,4 +1,4 @@
-:root{--bg:#f6f1e7;--card:#fffdf8;--ink:#2b2622;--mute:#7a6f63;--line:#e6dccb;--accent:#b5523b;--soft:#efe6d6;--solid:#2b2622;--on-solid:#fff;--field:#fff;color-scheme:light}
+:root{--bg:#f6f1e7;--card:#fffdf8;--ink:#2b2622;--mute:#6f6559;--line:#e6dccb;--accent:#b5523b;--soft:#efe6d6;--solid:#2b2622;--on-solid:#fff;--field:#fff;color-scheme:light}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.5}
 .wrap{max-width:960px;margin:0 auto;padding:0 16px}
 .hd{background:var(--card);border-bottom:1px solid var(--line);padding:28px 0 18px}
@@ -28,7 +28,7 @@ dl{margin:6px 0 0;display:grid;grid-template-columns:56px 1fr;gap:3px 8px;font-s
 .btns a.sec{background:var(--soft);color:var(--ink)}.empty{color:var(--mute);text-align:center;padding:40px 0}
 .ft{font-size:12px;color:var(--mute);padding:32px 16px 40px}
 
-.b.cat{color:#fff}.c-pop{background:#e8590c!important}.c-cafe{background:#a0522d!important}.c-expo{background:#5f3dc4!important}.c-fest{background:#d6336c!important}.c-gacha{background:#1c7ed6!important}.c-kuji{background:#2b8a3e!important}.c-flea{background:#868e96!important}
+.b.cat{color:#fff}.c-pop{background:#b4530a!important}.c-cafe{background:#a0522d!important}.c-expo{background:#5f3dc4!important}.c-fest{background:#d6336c!important}.c-gacha{background:#1c7ed6!important}.c-kuji{background:#2b8a3e!important}.c-flea{background:#5a6168!important}
 
 .top{display:flex;gap:12px;align-items:flex-start}.tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
 .th{position:relative;flex:0 0 88px;height:88px;border-radius:10px;overflow:hidden;display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;font-weight:700;opacity:.92}
@@ -47,7 +47,7 @@ details.map{font-size:13px}details.map summary{cursor:pointer;color:var(--accent
 .pickwx{margin-top:6px}.pw{display:flex;gap:10px;align-items:center}.pi{font-size:30px}.ps{font-size:11px;color:#64748b}
 
 .sum{margin:8px 0 2px;padding:8px 10px;background:rgba(127,127,127,.08);border-radius:8px}.sum p{margin:2px 0 0;font-size:14px;line-height:1.5}.sumlbl{font-size:11px;color:var(--mute)}.sumlbl a{color:inherit}
-.ft .fb{display:inline-block;margin:0 0 12px;padding:10px 18px;border-radius:999px;background:#03c75a;color:#fff;font-weight:600;text-decoration:none}
+.ft .fb{display:inline-block;margin:0 0 12px;padding:10px 18px;border-radius:999px;background:#027a34;color:#fff;font-weight:600;text-decoration:none}
 .ft .fb:hover{opacity:.9}
 
 .dt{cursor:pointer}h2.dt:hover{text-decoration:underline}
@@ -165,7 +165,7 @@ details.map{font-size:13px}details.map summary{cursor:pointer;color:var(--accent
 [data-theme="dark"] .fxbtn:hover,[data-theme="dark"] .fxbtn[aria-expanded="true"]{background:var(--accent);color:#1b1713}
 [data-theme="dark"] .fxkeys .fk-eq{color:#1b1713}
 [data-theme="dark"] .btns button.more{background:#d9520a}
-[data-theme="dark"] .ft .fb{background:#03a64b}
+[data-theme="dark"] .ft .fb{background:#027a34}
 
 /* 모바일: 헤더 아이콘 토글, 플로팅 다크모드 버튼 숨김 */
 .hd .wrap{position:relative}
@@ -281,7 +281,7 @@ body.modal-open .fabs,body.modal-open .fxov{display:none!important}
 @media(max-width:600px){.pager{gap:3px}.pager .pg{min-width:38px;height:44px;padding:0 4px}.pager .pgdots{padding:0}}
 
 /* 컴팩트 카드 */
-.card{gap:8px}.card .tx{gap:3px}.card .ja{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card{gap:8px}.card .tx{gap:3px}.card .ja{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.35}
 .card h2.dt{cursor:pointer;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.35}
 .cmeta{list-style:none;margin:2px 0 0;padding:0;display:grid;gap:2px;font-size:14px}
 .cmeta li{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cmeta li .ci{display:inline-block;width:22px}.cmeta em{font-style:normal;color:var(--mute)}
@@ -453,7 +453,7 @@ body{-webkit-font-smoothing:antialiased;letter-spacing:-.005em}
 .b.sb-live{background:color-mix(in srgb,#2f9e6b 12%,var(--card));color:#2f7a52}
 [data-theme="dark"] .b.sb-end3{background:#3a1c22;color:#f29aaa}
 [data-theme="dark"] .b.sb-live{background:#1d2e25;color:#8fd4b0}
-.c-pop{background:#d9822b!important}
+.c-pop{background:#b4530a!important}
 /* 카드 전체 탭 */
 .card[data-i]{cursor:pointer;-webkit-tap-highlight-color:transparent}
 .card[data-i]:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
@@ -461,8 +461,8 @@ body{-webkit-font-smoothing:antialiased;letter-spacing:-.005em}
 .cgo{align-self:flex-end;font-size:13px;font-weight:700;color:var(--accent);margin-top:-2px}
 .card .bm{width:44px;height:44px}
 .card .top .tx{padding-right:46px}
-/* 넓은 화면 3열 */
-@media(min-width:1024px){.wrap{max-width:1180px}.list{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* 넓은 화면 2열(제목이 덜 잘리게) */
+@media(min-width:1024px){.wrap{max-width:1180px}.list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* 모바일: 큰 썸네일 · 짧은 카드 · 작은 메뉴 버튼 하나 */
 .qmenu,.qmenup{display:none}
 @media(max-width:640px){
@@ -531,3 +531,30 @@ body{-webkit-font-smoothing:antialiased;letter-spacing:-.005em}
 .wmsub{font-weight:600;margin-top:6px}
 [data-theme="dark"] .wm .wmk{background:linear-gradient(100deg,#ff8a5c,#f2b36b);-webkit-background-clip:text;background-clip:text}
 [data-theme="dark"] .wm .wma{box-shadow:none}
+
+/* 11/29 가독성: 상세 히어로는 이미지, 불투명 패널은 그 아래(장소·날짜·출처 포함) */
+.dcard{aspect-ratio:auto;justify-content:flex-start;background:var(--card);overflow:hidden}
+.dhero{position:relative;background:#2a2420;overflow:hidden}
+.dhero .dbg{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block}
+.dhero .dblur{position:absolute;inset:-20px;z-index:0}
+.dhero .dpill{position:absolute;top:0;left:0;right:0;margin:12px auto 0;width:fit-content;max-width:calc(100% - 32px);z-index:2}
+.dpanel{background:var(--card);color:var(--ink);z-index:2;margin:0;border-radius:0;padding:16px 16px 18px;box-shadow:none}
+[data-theme="dark"] .dpanel{background:var(--card);color:var(--ink)}
+.dcard.dfit .dhero .dbg{aspect-ratio:1;width:min(100%,300px);margin:64px auto 16px;object-fit:contain;height:auto;border-radius:10px}
+.dcard.dnoimg .dhero{background:var(--soft)}
+.dcard.dnoimg .dpill{position:relative;margin:16px auto 12px}
+.dcard.dnoimg .dpanel{border-top:1px solid var(--line)}
+
+/* 11/29 가독성: 폰 하단 플로팅 버튼이 본문·구독 바를 가리지 않게 */
+@media(max-width:1023px){
+  body{padding-bottom:80px}
+  .subs,.calday,.bplan,.qmap,#fbk,.ft{scroll-margin-bottom:80px}
+}
+@media(max-width:640px){
+  .ft{padding-bottom:24px}
+}
+
+/* 11/30: 모바일 다크모드 버튼에 글자 라벨 (아이콘만으로는 기능을 모름). PC 플로팅 버튼은 원래 글자가 있음 */
+@media(max-width:640px){
+  .themeicon{display:flex;position:static;top:auto;right:auto;width:auto;height:36px;min-height:36px;margin:0 0 8px auto;padding:0 12px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:-.02em;gap:4px;white-space:nowrap;line-height:1;z-index:3}
+}
