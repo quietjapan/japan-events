@@ -33992,15 +33992,15 @@
       "image_local": "img/1eb0d37a08f404ef.webp"
     },
     {
-      "checked_date": "2026-11-27",
-      "verified_at": "2026-11-27",
+      "checked_date": "2026-12-01",
+      "verified_at": "2026-12-01",
       "source_tier": "official",
       "translation_check": true,
       "added": "2026-11-27",
       "id": "tokyo-ranma-game-center-popup-magnet",
       "lead_source": "캘린더 대조(collabo-cafe.com) 후 공식 확인",
       "title_ko": "란마 1/2 \"GAME CENTER\" POP UP STORE (MAGNET by SHIBUYA109)",
-      "title_ja": "「らんま1/2」ポップアップストア “GAME CENTER”",
+      "title_ja": "TVアニメ「らんま1/2」\"GAME CENTER\" POP UP STORE powered by AIR TWOKYO",
       "category": "팝업스토어",
       "area": "도쿄",
       "region": "tokyo",
@@ -34010,12 +34010,12 @@
       "reservation": "불필요",
       "price": "",
       "official_url": "https://airtwokyo.com/blogs/news/ranma-popup",
-      "notes": "평일 11:00~20:00, 토·일·공휴일 10:30~20:00(시설 영업시간에 준함). 「게임센터」 테마 공간. 추가 정보는 후일 공개 예정",
+      "notes": "운영사(AIR TWOKYO) 공지: 평일 11:00~20:00, 토·일·공휴일 10:30~20:00(시설 영업시간에 준함). 애니 공식 사이트에는 10:00~21:00로 적혀 있어 서로 다르니 방문 전 AIR TWOKYO X(@AirTwokyo) 확인 권장. 란마 일행이 게임을 즐기는 새로 그린 일러스트 굿즈 판매 + 미니게임 체험: 굿즈 3,000엔(세금 포함) 이상 구매 시 코인 1개 → 회장 게임기에서 플레이. 1인 1회 구매(줄 다시 서기 포함 복수 구매 불가). 12/10 이후 기본 자유 입장 예정, 혼잡 시 입장 제한·정리권은 X로 공지. 가격·추가 정보는 후일 공개 예정",
       "map_query": "東京都渋谷区神南1-23-10",
       "lat": 35.6612,
       "lon": 139.6995,
       "thumbnail": "https://airtwokyo.com/cdn/shop/articles/KV_1200900_61ab965e-102e-4708-a584-d0f6528bca46.jpg",
-      "summary_ko": "『란마 1/2』 「게임센터」 테마 기간 한정 팝업이에요. 캐릭터들과 게임센터 같은 공간에서 굿즈를 즐길 수 있어요.",
+      "summary_ko": "『란마 1/2』 「게임센터」 테마 팝업이에요. 란마 일행이 게임을 즐기는 새 일러스트 굿즈를 팔고, 3,000엔 이상 사면 코인을 받아 회장 게임기로 미니게임을 할 수 있어요.",
       "source_url": "https://airtwokyo.com/blogs/news/ranma-popup",
       "summary_source": "https://airtwokyo.com/blogs/news/ranma-popup",
       "thumbnail_source": "https://airtwokyo.com/blogs/news/ranma-popup",
@@ -34025,11 +34025,46 @@
           "tier": "official",
           "quote": "■開催期間 2026年12月10日（木）～12月25日（金） ■開催場所 東京都渋谷区神南１丁目２３−１０ MAGNET by SHIBUYA109 5階",
           "checked": "2026-11-27"
+        },
+        {
+          "url": "https://ranma-pr.com/special/rub-lab-popup/",
+          "tier": "official",
+          "quote": "開催期間 2026年12月10日(木)～12月25日(金) 開催場所 MAGNET by SHIBUYA109 5F (東京都渋谷区神南1-23-10) 営業時間 10:00～21:00 乱馬たちがゲームを楽しむ姿を描いた、新作描きおろしイラストを使用したオリジナルグッズの販売に加え、ミニゲームを体験できるイベントもご用意しております。",
+          "checked": "2026-12-01"
+        },
+        {
+          "url": "https://airtwokyo.com/blogs/news/ranma-popup",
+          "tier": "official",
+          "quote": "■営業時間 【平日】11：00～20：00 【土・日・祝日】10：30～20：00 ※施設営業時間に準じます ■体験型ゲーム グッズを3,000円（税込）以上ご購入の方にコインを一枚お渡しいたします。 ・本ポップアップストアでは、お一人様1回限りのご購入とさせていただきます。",
+          "checked": "2026-12-01"
         }
       ],
       "thumb_small": "thumbs/da8a100f7c93e922.webp",
       "image_fb": "gfb/da8a100f7c93e922.webp",
-      "image_local": "img/da8a100f7c93e922.webp"
+      "image_local": "img/da8a100f7c93e922.webp",
+      "copyright": "©高橋留美子・小学館／「らんま1/2」製作委員会",
+      "gallery": [
+        {
+          "group": "공식 이미지",
+          "img": "https://ranma-pr.com/wp/wp-content/uploads/2026/11/ranma-rub-lab-popup.jpg",
+          "full": "https://ranma-pr.com/wp/wp-content/uploads/2026/11/ranma-rub-lab-popup.jpg",
+          "caption_ko": "애니 공식 사이트 고지 이미지",
+          "source": "https://ranma-pr.com/special/rub-lab-popup/",
+          "img_fb": "gfb/0e097ec668733b22.webp",
+          "img_local": "img/0e097ec668733b22.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://airtwokyo.com/cdn/shop/articles/KV_1200900_61ab965e-102e-4708-a584-d0f6528bca46.jpg",
+          "full": "https://airtwokyo.com/cdn/shop/articles/KV_1200900_61ab965e-102e-4708-a584-d0f6528bca46.jpg",
+          "caption_ko": "키 비주얼",
+          "source": "https://airtwokyo.com/blogs/news/ranma-popup",
+          "img_fb": "gfb/da8a100f7c93e922.webp",
+          "img_local": "img/da8a100f7c93e922.webp"
+        }
+      ],
+      "gallery_source": "https://airtwokyo.com/blogs/news/ranma-popup",
+      "gallery_note": "이미지는 공식 사이트 이미지(실제와 다를 수 있음)"
     },
     {
       "checked_date": "2026-11-27",
@@ -37307,8 +37342,8 @@
       "image_local": "img/934b8e36e8f19f5f.webp"
     },
     {
-      "checked_date": "2026-11-30",
-      "verified_at": "2026-11-30",
+      "checked_date": "2026-12-01",
+      "verified_at": "2026-12-01",
       "source_tier": "official",
       "translation_check": true,
       "added": "2026-11-30",
@@ -37329,7 +37364,7 @@
       "map_query": "東京都千代田区内幸町1丁目7-1 日比谷OKUROJI",
       "lat": 35.66959,
       "lon": 139.758957,
-      "notes": "11:00~20:00. 사전 WEB 예약제(예약금 1인 550엔, 예약 특전 브로마이드 전 6종 랜덤 1장, 11/27 17:00 예약 시작). 1인 1품 이상 주문. 레이어스 관련 상품 2,000엔 구매마다 포스트카드(전 8종) 랜덤 1장. 굿즈 예: 홀로그램 포스트카드 세트 880엔, 아크릴 스탠드 1,980엔, 트레이딩 카드 330엔(세금 포함)",
+      "notes": "11:00~20:00. 사전 WEB 예약제(예약금 1인 550엔, 예약 특전 브로마이드 전 6종 랜덤 1장, 11/27 17:00 예약 시작). 1인 1품 이상 주문. 레이어스 관련 상품 2,000엔 구매마다 포스트카드(전 8종) 랜덤 1장. 굿즈 예: 홀로그램 포스트카드 세트 880엔, 아크릴 스탠드 1,980엔, 트레이딩 카드 330엔(세금 포함) 1회 예약 최대 4명, 예약 시간 10분 전 도착, 합석 가능성 있음. 미니캐릭터 아크릴 스탠드 컴플리트 BOX 8,800엔.",
       "ny_hours": "12/31~1/3 휴관",
       "ny_hours_source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
       "summary_ko": "『마법기사 레이어스』 × 프린세스 카페 콜라보 카페예요. 신규 일러스트 굿즈와 콜라보 메뉴가 나오고, 사전 예약하면 브로마이드 특전을 줘요.",
@@ -37377,6 +37412,115 @@
           "source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
           "img_fb": "gfb/772856b4f679a20d.webp",
           "img_local": "img/772856b4f679a20d.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.pripricafe.com/event/cafe/img/item/rayearth_05.jpg",
+          "full": "https://www.pripricafe.com/event/cafe/img/item/rayearth_05.jpg",
+          "caption_ko": "홀로그램 포스트카드 세트 (4종 1세트)",
+          "price": "880엔 (세금 포함)",
+          "source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
+          "img_fb": "gfb/4d9b8081339c84e6.webp",
+          "img_local": "img/4d9b8081339c84e6.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.pripricafe.com/event/cafe/img/item/rayearth_04.jpg",
+          "full": "https://www.pripricafe.com/event/cafe/img/item/rayearth_04.jpg",
+          "caption_ko": "새로 그린 일러스트 네임 배지 (전 3종)",
+          "price": "770엔 (세금 포함)",
+          "source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
+          "img_fb": "gfb/5600f2933b93aaac.webp",
+          "img_local": "img/5600f2933b93aaac.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.pripricafe.com/event/cafe/img/item/rayearth_03.jpg",
+          "full": "https://www.pripricafe.com/event/cafe/img/item/rayearth_03.jpg",
+          "caption_ko": "새로 그린 일러스트 하트형 캔배지 (전 3종)",
+          "price": "660엔 (세금 포함)",
+          "source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
+          "img_fb": "gfb/ce9bc8124fa5a1cd.webp",
+          "img_local": "img/ce9bc8124fa5a1cd.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.pripricafe.com/event/cafe/img/item/rayearth_02.jpg",
+          "full": "https://www.pripricafe.com/event/cafe/img/item/rayearth_02.jpg",
+          "caption_ko": "새로 그린 일러스트 아크릴 키홀더 (전 3종)",
+          "price": "880엔 (세금 포함)",
+          "source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
+          "img_fb": "gfb/1cfc9648bdf2f4fb.webp",
+          "img_local": "img/1cfc9648bdf2f4fb.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.pripricafe.com/event/cafe/img/item/rayearth_01.jpg",
+          "full": "https://www.pripricafe.com/event/cafe/img/item/rayearth_01.jpg",
+          "caption_ko": "새로 그린 일러스트 아크릴 스탠드 (전 3종)",
+          "price": "1,980엔 (세금 포함)",
+          "source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
+          "img_fb": "gfb/8d2493a643f46bd4.webp",
+          "img_local": "img/8d2493a643f46bd4.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.pripricafe.com/event/cafe/img/item/rayearth_09.jpg",
+          "full": "https://www.pripricafe.com/event/cafe/img/item/rayearth_09.jpg",
+          "caption_ko": "클리어파일",
+          "price": "550엔 (세금 포함)",
+          "source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
+          "img_fb": "gfb/b766f0e26b8c3580.webp",
+          "img_local": "img/b766f0e26b8c3580.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.pripricafe.com/event/cafe/img/item/rayearth_07.jpg",
+          "full": "https://www.pripricafe.com/event/cafe/img/item/rayearth_07.jpg",
+          "caption_ko": "미니캐릭터 아크릴 키홀더 (전 8종)",
+          "price": "770엔 (세금 포함)",
+          "source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
+          "img_fb": "gfb/12bc33fde34057c1.webp",
+          "img_local": "img/12bc33fde34057c1.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.pripricafe.com/event/cafe/img/item/rayearth_06.jpg",
+          "full": "https://www.pripricafe.com/event/cafe/img/item/rayearth_06.jpg",
+          "caption_ko": "미니캐릭터 아크릴 스탠드 (랜덤 전 8종, 컴플리트 BOX 8,800엔)",
+          "price": "1,100엔 (세금 포함)",
+          "source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
+          "img_fb": "gfb/2ea3a6b89b6f3779.webp",
+          "img_local": "img/2ea3a6b89b6f3779.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.pripricafe.com/event/cafe/img/item/rayearth_08.jpg",
+          "full": "https://www.pripricafe.com/event/cafe/img/item/rayearth_08.jpg",
+          "caption_ko": "미니캐릭터 캔배지 (랜덤 전 8종)",
+          "price": "550엔 (세금 포함)",
+          "source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
+          "img_fb": "gfb/f59de0fdecef947f.webp",
+          "img_local": "img/f59de0fdecef947f.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.pripricafe.com/event/cafe/img/item/rayearth_10.jpg",
+          "full": "https://www.pripricafe.com/event/cafe/img/item/rayearth_10.jpg",
+          "caption_ko": "트레이딩 카드 (랜덤 전 14종)",
+          "price": "330엔 (세금 포함)",
+          "source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
+          "img_fb": "gfb/aa30957c1a8a68bf.webp",
+          "img_local": "img/aa30957c1a8a68bf.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://www.pripricafe.com/event/cafe/img/rayearth_camp2.webp",
+          "full": "https://www.pripricafe.com/event/cafe/img/rayearth_camp2.webp",
+          "caption_ko": "예약 특전 브로마이드 (전 6종 랜덤)",
+          "source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
+          "img_fb": "gfb/68529d9878351290.webp",
+          "img_local": "img/68529d9878351290.webp"
         }
       ],
       "gallery_source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
@@ -37387,6 +37531,12 @@
           "tier": "official",
           "quote": "■開催期間：2026年12月19日(土)～2027年1月11日(月・祝) ■開催場所：日比谷OKUROJI 東京都千代田区内幸町1丁目7-1 日比谷OKUROJI H05区画 / 12月31日（木）～1月3日（日）：休館",
           "checked": "2026-11-30"
+        },
+        {
+          "url": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
+          "tier": "official",
+          "quote": "※予約開始は11月27日(金) 17:00～からになります ■営業時間：11:00 ～ 20:00 ◆1名様につきご予約金550円(税込)をいただきます。 ◆1回のご予約につき最大4名まで予約可能です。 ミニキャラアクリルスタンド コンプリートBOX 8,800円(税込)",
+          "checked": "2026-12-01"
         }
       ],
       "thumb_small": "thumbs/e04544d6e7d22087.webp",
@@ -37394,8 +37544,8 @@
       "image_local": "img/e04544d6e7d22087.webp"
     },
     {
-      "checked_date": "2026-11-30",
-      "verified_at": "2026-11-30",
+      "checked_date": "2026-12-01",
+      "verified_at": "2026-12-01",
       "source_tier": "official",
       "translation_check": true,
       "added": "2026-11-30",
@@ -37416,7 +37566,7 @@
       "map_query": "大阪府枚方市岡東町19-1 プリンセスカフェ枚方モール店",
       "lat": 34.814617,
       "lon": 135.646179,
-      "notes": "11:00~20:00. 사전 WEB 예약제(예약금 1인 550엔, 예약 특전 브로마이드 전 6종 랜덤 1장, 11/27 17:00 예약 시작). 1인 1품 이상 주문. 레이어스 관련 상품 2,000엔 구매마다 포스트카드(전 8종) 랜덤 1장. 굿즈 예: 홀로그램 포스트카드 세트 880엔, 아크릴 스탠드 1,980엔, 트레이딩 카드 330엔(세금 포함)",
+      "notes": "11:00~20:00. 사전 WEB 예약제(예약금 1인 550엔, 예약 특전 브로마이드 전 6종 랜덤 1장, 11/27 17:00 예약 시작). 1인 1품 이상 주문. 레이어스 관련 상품 2,000엔 구매마다 포스트카드(전 8종) 랜덤 1장. 굿즈 예: 홀로그램 포스트카드 세트 880엔, 아크릴 스탠드 1,980엔, 트레이딩 카드 330엔(세금 포함) 1회 예약 최대 4명, 예약 시간 10분 전 도착, 합석 가능성 있음. 미니캐릭터 아크릴 스탠드 컴플리트 BOX 8,800엔.",
       "ny_hours": "12/31 18:00 폐점 · 1/1 휴관 · 1/2부터 통상 영업",
       "ny_hours_source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
       "summary_ko": "『마법기사 레이어스』 × 프린세스 카페 콜라보 카페 오사카(히라카타) 회장이에요. 신규 일러스트 굿즈와 콜라보 메뉴가 나오고, 사전 예약하면 브로마이드 특전을 줘요.",
@@ -37464,6 +37614,115 @@
           "source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
           "img_fb": "gfb/772856b4f679a20d.webp",
           "img_local": "img/772856b4f679a20d.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.pripricafe.com/event/cafe/img/item/rayearth_05.jpg",
+          "full": "https://www.pripricafe.com/event/cafe/img/item/rayearth_05.jpg",
+          "caption_ko": "홀로그램 포스트카드 세트 (4종 1세트)",
+          "price": "880엔 (세금 포함)",
+          "source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
+          "img_fb": "gfb/4d9b8081339c84e6.webp",
+          "img_local": "img/4d9b8081339c84e6.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.pripricafe.com/event/cafe/img/item/rayearth_04.jpg",
+          "full": "https://www.pripricafe.com/event/cafe/img/item/rayearth_04.jpg",
+          "caption_ko": "새로 그린 일러스트 네임 배지 (전 3종)",
+          "price": "770엔 (세금 포함)",
+          "source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
+          "img_fb": "gfb/5600f2933b93aaac.webp",
+          "img_local": "img/5600f2933b93aaac.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.pripricafe.com/event/cafe/img/item/rayearth_03.jpg",
+          "full": "https://www.pripricafe.com/event/cafe/img/item/rayearth_03.jpg",
+          "caption_ko": "새로 그린 일러스트 하트형 캔배지 (전 3종)",
+          "price": "660엔 (세금 포함)",
+          "source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
+          "img_fb": "gfb/ce9bc8124fa5a1cd.webp",
+          "img_local": "img/ce9bc8124fa5a1cd.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.pripricafe.com/event/cafe/img/item/rayearth_02.jpg",
+          "full": "https://www.pripricafe.com/event/cafe/img/item/rayearth_02.jpg",
+          "caption_ko": "새로 그린 일러스트 아크릴 키홀더 (전 3종)",
+          "price": "880엔 (세금 포함)",
+          "source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
+          "img_fb": "gfb/1cfc9648bdf2f4fb.webp",
+          "img_local": "img/1cfc9648bdf2f4fb.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.pripricafe.com/event/cafe/img/item/rayearth_01.jpg",
+          "full": "https://www.pripricafe.com/event/cafe/img/item/rayearth_01.jpg",
+          "caption_ko": "새로 그린 일러스트 아크릴 스탠드 (전 3종)",
+          "price": "1,980엔 (세금 포함)",
+          "source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
+          "img_fb": "gfb/8d2493a643f46bd4.webp",
+          "img_local": "img/8d2493a643f46bd4.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.pripricafe.com/event/cafe/img/item/rayearth_09.jpg",
+          "full": "https://www.pripricafe.com/event/cafe/img/item/rayearth_09.jpg",
+          "caption_ko": "클리어파일",
+          "price": "550엔 (세금 포함)",
+          "source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
+          "img_fb": "gfb/b766f0e26b8c3580.webp",
+          "img_local": "img/b766f0e26b8c3580.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.pripricafe.com/event/cafe/img/item/rayearth_07.jpg",
+          "full": "https://www.pripricafe.com/event/cafe/img/item/rayearth_07.jpg",
+          "caption_ko": "미니캐릭터 아크릴 키홀더 (전 8종)",
+          "price": "770엔 (세금 포함)",
+          "source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
+          "img_fb": "gfb/12bc33fde34057c1.webp",
+          "img_local": "img/12bc33fde34057c1.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.pripricafe.com/event/cafe/img/item/rayearth_06.jpg",
+          "full": "https://www.pripricafe.com/event/cafe/img/item/rayearth_06.jpg",
+          "caption_ko": "미니캐릭터 아크릴 스탠드 (랜덤 전 8종, 컴플리트 BOX 8,800엔)",
+          "price": "1,100엔 (세금 포함)",
+          "source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
+          "img_fb": "gfb/2ea3a6b89b6f3779.webp",
+          "img_local": "img/2ea3a6b89b6f3779.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.pripricafe.com/event/cafe/img/item/rayearth_08.jpg",
+          "full": "https://www.pripricafe.com/event/cafe/img/item/rayearth_08.jpg",
+          "caption_ko": "미니캐릭터 캔배지 (랜덤 전 8종)",
+          "price": "550엔 (세금 포함)",
+          "source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
+          "img_fb": "gfb/f59de0fdecef947f.webp",
+          "img_local": "img/f59de0fdecef947f.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.pripricafe.com/event/cafe/img/item/rayearth_10.jpg",
+          "full": "https://www.pripricafe.com/event/cafe/img/item/rayearth_10.jpg",
+          "caption_ko": "트레이딩 카드 (랜덤 전 14종)",
+          "price": "330엔 (세금 포함)",
+          "source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
+          "img_fb": "gfb/aa30957c1a8a68bf.webp",
+          "img_local": "img/aa30957c1a8a68bf.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://www.pripricafe.com/event/cafe/img/rayearth_camp2.webp",
+          "full": "https://www.pripricafe.com/event/cafe/img/rayearth_camp2.webp",
+          "caption_ko": "예약 특전 브로마이드 (전 6종 랜덤)",
+          "source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
+          "img_fb": "gfb/68529d9878351290.webp",
+          "img_local": "img/68529d9878351290.webp"
         }
       ],
       "gallery_source": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
@@ -37474,6 +37733,12 @@
           "tier": "official",
           "quote": "■開催期間：2026年12月19日(土)～2027年1月11日(月・祝) ■開催場所：プリンセスカフェ枚方モール店 大阪府枚方市岡東町19-1 2階 / 12月31日（木）：18:00閉店 1月1日（金）：休館",
           "checked": "2026-11-30"
+        },
+        {
+          "url": "https://www.pripricafe.com/event/cafe/rayearth_cafe.html",
+          "tier": "official",
+          "quote": "※予約開始は11月27日(金) 17:00～からになります ■営業時間：11:00 ～ 20:00 ◆1名様につきご予約金550円(税込)をいただきます。 ◆1回のご予約につき最大4名まで予約可能です。 ミニキャラアクリルスタンド コンプリートBOX 8,800円(税込)",
+          "checked": "2026-12-01"
         }
       ],
       "thumb_small": "thumbs/e04544d6e7d22087.webp",
@@ -38210,7 +38475,7 @@
       "official_url": "https://www.pripricafe.com/event/cafe/windreaker_202612.html",
       "source_url": "https://www.pripricafe.com/event/cafe/windreaker_202612.html",
       "reservation": "불필요 (첫날 12/4는 회장에 따라 LINE 정리권)",
-      "price": "굿즈 330~1,980엔 (세금 포함)",
+      "price": "굿즈 330~9,680엔 (세금 포함, 미니캐릭터 아크릴 스탠드 컴플리트 BOX 9,680엔 포함)",
       "copyright": "©にいさとる・講談社／WIND BREAKER Project",
       "thumbnail": "https://www.pripricafe.com/event/cafe/img/wb2612_tw.jpg",
       "thumbnail_source": "https://www.pripricafe.com/event/cafe/windreaker_202612.html",
@@ -38346,6 +38611,15 @@
           "source": "https://www.pripricafe.com/event/cafe/windreaker_202612.html",
           "img_fb": "gfb/b6af11be3c64a772.webp",
           "img_local": "img/b6af11be3c64a772.webp"
+        },
+        {
+          "group": "구매 특전 (공식)",
+          "img": "https://www.pripricafe.com/event/cafe/img/wb2612_camp.webp",
+          "full": "https://www.pripricafe.com/event/cafe/img/wb2612_camp.webp",
+          "caption_ko": "구매 특전 포스트카드 (2,000엔마다 1장)",
+          "source": "https://www.pripricafe.com/event/cafe/windreaker_202612.html",
+          "img_fb": "gfb/3aa5f8853c4cbb06.webp",
+          "img_local": "img/3aa5f8853c4cbb06.webp"
         }
       ],
       "gallery_source": "https://www.pripricafe.com/event/cafe/windreaker_202612.html",
@@ -38360,12 +38634,18 @@
       "map_query": "東京都千代田区有楽町2-10-1",
       "lat": 35.674953,
       "lon": 139.764359,
-      "notes": "영업 11:00~20:00. 12/4(금)은 LINE 정리권 (10:30부터 접수, 매장 1km 이내에서 발급), 그 외 날짜는 기본 자유 입장 예정(혼잡 시 정리권). 결제: 현금·신용카드·교통계 IC 등 (QR·바코드 결제 불가).",
+      "notes": "영업 11:00~20:00. 12/4(금)은 LINE 정리권 (10:30부터 접수, 매장 1km 이내에서 발급), 그 외 날짜는 기본 자유 입장 예정(혼잡 시 정리권). 결제: 현금·신용카드·교통계 IC 등 (QR·바코드 결제 불가). 『WIND BREAKER』 관련 상품 2,000엔(세금 포함)마다 포스트카드 랜덤 1장 (A 새로 그린 일러스트 6종 / B 미니캐릭터 8종 중 그룹 선택, 소진 시 종료).",
       "evidence": [
         {
           "url": "https://www.pripricafe.com/event/cafe/windreaker_202612.html",
           "tier": "official",
           "quote": "【東京交通会館開催】 開催期間 2026年12月4日(金)～12月17日(木) 住所 東京都千代田区有楽町2丁目10-1 東京交通会館 営業時間 OPEN 11:00 ～ CLOSE 20:00",
+          "checked": "2026-12-01"
+        },
+        {
+          "url": "https://www.pripricafe.com/event/cafe/windreaker_202612.html",
+          "tier": "official",
+          "quote": "ミニキャラ アクリルスタンド コンプリートBOX 9,680円(税込) / お買い上げ金額2,000円(税込)ごとに、A(描き下ろし)・B(ミニキャラ)から お好きなグループをお選びいただき、ポストカードをランダムで1枚プレゼント！",
           "checked": "2026-12-01"
         }
       ],
@@ -38387,7 +38667,7 @@
       "official_url": "https://www.pripricafe.com/event/cafe/windreaker_202612.html",
       "source_url": "https://www.pripricafe.com/event/cafe/windreaker_202612.html",
       "reservation": "불필요 (첫날 12/4는 회장에 따라 LINE 정리권)",
-      "price": "굿즈 330~1,980엔 (세금 포함)",
+      "price": "굿즈 330~9,680엔 (세금 포함, 미니캐릭터 아크릴 스탠드 컴플리트 BOX 9,680엔 포함)",
       "copyright": "©にいさとる・講談社／WIND BREAKER Project",
       "thumbnail": "https://www.pripricafe.com/event/cafe/img/wb2612_tw.jpg",
       "thumbnail_source": "https://www.pripricafe.com/event/cafe/windreaker_202612.html",
@@ -38523,6 +38803,15 @@
           "source": "https://www.pripricafe.com/event/cafe/windreaker_202612.html",
           "img_fb": "gfb/b6af11be3c64a772.webp",
           "img_local": "img/b6af11be3c64a772.webp"
+        },
+        {
+          "group": "구매 특전 (공식)",
+          "img": "https://www.pripricafe.com/event/cafe/img/wb2612_camp.webp",
+          "full": "https://www.pripricafe.com/event/cafe/img/wb2612_camp.webp",
+          "caption_ko": "구매 특전 포스트카드 (2,000엔마다 1장)",
+          "source": "https://www.pripricafe.com/event/cafe/windreaker_202612.html",
+          "img_fb": "gfb/3aa5f8853c4cbb06.webp",
+          "img_local": "img/3aa5f8853c4cbb06.webp"
         }
       ],
       "gallery_source": "https://www.pripricafe.com/event/cafe/windreaker_202612.html",
@@ -38537,12 +38826,18 @@
       "map_query": "大阪府枚方市岡東町19-1",
       "lat": 34.814617,
       "lon": 135.646179,
-      "notes": "영업 11:00~20:00. 12/4(금)은 LINE 정리권 (10:30부터 접수, 매장 1km 이내에서 발급), 그 외 날짜는 기본 자유 입장 예정(혼잡 시 정리권). 결제: 현금·신용카드.",
+      "notes": "영업 11:00~20:00. 12/4(금)은 LINE 정리권 (10:30부터 접수, 매장 1km 이내에서 발급), 그 외 날짜는 기본 자유 입장 예정(혼잡 시 정리권). 결제: 현금·신용카드. 『WIND BREAKER』 관련 상품 2,000엔(세금 포함)마다 포스트카드 랜덤 1장 (A 새로 그린 일러스트 6종 / B 미니캐릭터 8종 중 그룹 선택, 소진 시 종료).",
       "evidence": [
         {
           "url": "https://www.pripricafe.com/event/cafe/windreaker_202612.html",
           "tier": "official",
           "quote": "【枚方モール開催】 開催期間 2026年12月4日(金)～12月17日(木) 住所 大阪府枚方市岡東町１９−１ 枚方モール 営業時間 OPEN 11:00 ～ CLOSE 20:00",
+          "checked": "2026-12-01"
+        },
+        {
+          "url": "https://www.pripricafe.com/event/cafe/windreaker_202612.html",
+          "tier": "official",
+          "quote": "ミニキャラ アクリルスタンド コンプリートBOX 9,680円(税込) / お買い上げ金額2,000円(税込)ごとに、A(描き下ろし)・B(ミニキャラ)から お好きなグループをお選びいただき、ポストカードをランダムで1枚プレゼント！",
           "checked": "2026-12-01"
         }
       ],
@@ -38564,7 +38859,7 @@
       "official_url": "https://www.pripricafe.com/event/cafe/windreaker_202612.html",
       "source_url": "https://www.pripricafe.com/event/cafe/windreaker_202612.html",
       "reservation": "불필요 (첫날 12/4는 회장에 따라 LINE 정리권)",
-      "price": "굿즈 330~1,980엔 (세금 포함)",
+      "price": "굿즈 330~9,680엔 (세금 포함, 미니캐릭터 아크릴 스탠드 컴플리트 BOX 9,680엔 포함)",
       "copyright": "©にいさとる・講談社／WIND BREAKER Project",
       "thumbnail": "https://www.pripricafe.com/event/cafe/img/wb2612_tw.jpg",
       "thumbnail_source": "https://www.pripricafe.com/event/cafe/windreaker_202612.html",
@@ -38700,6 +38995,15 @@
           "source": "https://www.pripricafe.com/event/cafe/windreaker_202612.html",
           "img_fb": "gfb/b6af11be3c64a772.webp",
           "img_local": "img/b6af11be3c64a772.webp"
+        },
+        {
+          "group": "구매 특전 (공식)",
+          "img": "https://www.pripricafe.com/event/cafe/img/wb2612_camp.webp",
+          "full": "https://www.pripricafe.com/event/cafe/img/wb2612_camp.webp",
+          "caption_ko": "구매 특전 포스트카드 (2,000엔마다 1장)",
+          "source": "https://www.pripricafe.com/event/cafe/windreaker_202612.html",
+          "img_fb": "gfb/3aa5f8853c4cbb06.webp",
+          "img_local": "img/3aa5f8853c4cbb06.webp"
         }
       ],
       "gallery_source": "https://www.pripricafe.com/event/cafe/windreaker_202612.html",
@@ -38712,12 +39016,18 @@
       "region": "fukuoka",
       "venue": "TSUTAYA BOOKSTORE 마크이즈 후쿠오카 모모치 (MARK IS 후쿠오카 모모치 2층)",
       "map_query": "福岡県福岡市中央区地行浜2-2-1",
-      "notes": "영업 10:00~21:00. 기본 자유 입장 예정(혼잡 시 정리권). 결제: 현금·신용카드.",
+      "notes": "영업 10:00~21:00. 기본 자유 입장 예정(혼잡 시 정리권). 결제: 현금·신용카드. 『WIND BREAKER』 관련 상품 2,000엔(세금 포함)마다 포스트카드 랜덤 1장 (A 새로 그린 일러스트 6종 / B 미니캐릭터 8종 중 그룹 선택, 소진 시 종료).",
       "evidence": [
         {
           "url": "https://www.pripricafe.com/event/cafe/windreaker_202612.html",
           "tier": "official",
           "quote": "【TSUTAYA BOOKSTORE マークイズ福岡ももち開催】 開催期間 2026年12月4日(金)～12月17日(木) 住所 福岡県福岡市中央区地行浜２丁目２−１ ＭＡＲＫ ＩＳ 福岡ももち ２Ｆ 営業時間 OPEN 10:00 ～ CLOSE 21:00",
+          "checked": "2026-12-01"
+        },
+        {
+          "url": "https://www.pripricafe.com/event/cafe/windreaker_202612.html",
+          "tier": "official",
+          "quote": "ミニキャラ アクリルスタンド コンプリートBOX 9,680円(税込) / お買い上げ金額2,000円(税込)ごとに、A(描き下ろし)・B(ミニキャラ)から お好きなグループをお選びいただき、ポストカードをランダムで1枚プレゼント！",
           "checked": "2026-12-01"
         }
       ],
@@ -39425,6 +39735,176 @@
       "thumb_small": "thumbs/b21965d3569d44d8.webp",
       "image_fb": "gfb/b21965d3569d44d8.webp",
       "image_local": "img/b21965d3569d44d8.webp"
+    },
+    {
+      "checked_date": "2026-12-01",
+      "verified_at": "2026-12-01",
+      "source_tier": "official",
+      "translation_check": true,
+      "added": "2026-12-01",
+      "id": "fukuoka-nippon-sangoku-popup-hands-hakata",
+      "lead_source": "이로하 12/1 저녁 제보 (PR TIMES 본문 확인)",
+      "title_ko": "일본삼국 POP UP STORE (핸즈 하카타점)",
+      "title_ja": "『日本三國』POP UP STORE in ハンズ博多店",
+      "category": "팝업스토어",
+      "area": "후쿠오카",
+      "region": "fukuoka",
+      "venue": "핸즈 하카타점 5층 (JR 하카타 시티)",
+      "start": "2026-11-25",
+      "end": "2026-12-17",
+      "reservation": "불필요",
+      "price": "굿즈 550~5,500엔 (세금 포함)",
+      "official_url": "https://prtimes.jp/main/html/rd/p/000000698.000073415.html",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000698.000073415.html",
+      "map_query": "福岡県福岡市博多区博多駅中央街1-1 ハンズ博多店",
+      "lat": 33.589912,
+      "lon": 130.420395,
+      "notes": "10:00~20:00. 애니화 기념 「묘지의 화랑(墓場の画廊)」 오리지널 굿즈 판매: 티셔츠 2종 각 5,500엔, 아크릴 스탠드 전 7종 각 1,430엔, 데누구이 1,430엔, 콩접시 1,540엔, 다이라노 덴키 동전 지갑 1,980엔, 아크릴 키홀더 전 5종 각 880엔, 블라인드 캔배지 전 11종 각 550엔 등. 墓場の画廊 온라인 스토어에서도 취급.",
+      "summary_ko": "『일본삼국』 애니화 기념 팝업이에요. 주인공 미스미 아오테루와 다이라노 덴키 티셔츠, 아크릴 스탠드, 1.5등신 팬시 일러스트 키홀더 등 오리지널 굿즈를 팔아요.",
+      "summary_source": "https://prtimes.jp/main/html/rd/p/000000698.000073415.html",
+      "thumbnail": "https://prcdn.freetls.fastly.net/release_image/73415/698/73415-698-e7a54acf75b585721d2c22954717c5a7-724x1024.jpg",
+      "thumbnail_source": "https://prtimes.jp/main/html/rd/p/000000698.000073415.html",
+      "copyright": "©松木いっか／小学館／日本三國製作委員会",
+      "gallery": [
+        {
+          "group": "공식 이미지",
+          "img": "https://prcdn.freetls.fastly.net/release_image/73415/698/73415-698-e7a54acf75b585721d2c22954717c5a7-724x1024.jpg",
+          "full": "https://prcdn.freetls.fastly.net/release_image/73415/698/73415-698-e7a54acf75b585721d2c22954717c5a7-724x1024.jpg",
+          "caption_ko": "메인 비주얼",
+          "source": "https://prtimes.jp/main/html/rd/p/000000698.000073415.html",
+          "img_fb": "gfb/b450fa7e7cffddd2.webp",
+          "img_local": "img/b450fa7e7cffddd2.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://prcdn.freetls.fastly.net/release_image/73415/698/73415-698-5f2561a4179b3c817f1ba66d39b7fa9b-1000x1000.jpg",
+          "full": "https://prcdn.freetls.fastly.net/release_image/73415/698/73415-698-5f2561a4179b3c817f1ba66d39b7fa9b-1000x1000.jpg",
+          "caption_ko": "일본삼국 티셔츠 (M~XXL)",
+          "price": "5,500엔 (세금 포함)",
+          "source": "https://prtimes.jp/main/html/rd/p/000000698.000073415.html",
+          "img_fb": "gfb/d737f17ad71cc9a3.webp",
+          "img_local": "img/d737f17ad71cc9a3.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://prcdn.freetls.fastly.net/release_image/73415/698/73415-698-ae296f250154d4cb036fdb469897f7c0-1000x1000.jpg",
+          "full": "https://prcdn.freetls.fastly.net/release_image/73415/698/73415-698-ae296f250154d4cb036fdb469897f7c0-1000x1000.jpg",
+          "caption_ko": "다이라노 덴키 티셔츠 (M~XXL)",
+          "price": "5,500엔 (세금 포함)",
+          "source": "https://prtimes.jp/main/html/rd/p/000000698.000073415.html",
+          "img_fb": "gfb/871207ff57702546.webp",
+          "img_local": "img/871207ff57702546.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://prcdn.freetls.fastly.net/release_image/73415/698/73415-698-566476ea50ad7c3bb111a8f3d4ca3d5a-768x768.jpg",
+          "full": "https://prcdn.freetls.fastly.net/release_image/73415/698/73415-698-566476ea50ad7c3bb111a8f3d4ca3d5a-768x768.jpg",
+          "caption_ko": "아크릴 스탠드 (전 7종)",
+          "price": "각 1,430엔 (세금 포함)",
+          "source": "https://prtimes.jp/main/html/rd/p/000000698.000073415.html",
+          "img_fb": "gfb/9380c04a226189e0.webp",
+          "img_local": "img/9380c04a226189e0.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://prcdn.freetls.fastly.net/release_image/73415/698/73415-698-25697292b666ad177f7c6c88afb5bab7-768x768.jpg",
+          "full": "https://prcdn.freetls.fastly.net/release_image/73415/698/73415-698-25697292b666ad177f7c6c88afb5bab7-768x768.jpg",
+          "caption_ko": "데누구이(수건)",
+          "price": "1,430엔 (세금 포함)",
+          "source": "https://prtimes.jp/main/html/rd/p/000000698.000073415.html",
+          "img_fb": "gfb/81350e625b4dae9d.webp",
+          "img_local": "img/81350e625b4dae9d.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://prcdn.freetls.fastly.net/release_image/73415/698/73415-698-b0f1ecf75284058440e30713a0bbe5f9-768x768.jpg",
+          "full": "https://prcdn.freetls.fastly.net/release_image/73415/698/73415-698-b0f1ecf75284058440e30713a0bbe5f9-768x768.jpg",
+          "caption_ko": "콩접시 (φ105mm)",
+          "price": "1,540엔 (세금 포함)",
+          "source": "https://prtimes.jp/main/html/rd/p/000000698.000073415.html",
+          "img_fb": "gfb/2b8ecc55824ad0fe.webp",
+          "img_local": "img/2b8ecc55824ad0fe.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://prcdn.freetls.fastly.net/release_image/73415/698/73415-698-0686fc377c1ac98f93d7ad3499a73aef-768x768.jpg",
+          "full": "https://prcdn.freetls.fastly.net/release_image/73415/698/73415-698-0686fc377c1ac98f93d7ad3499a73aef-768x768.jpg",
+          "caption_ko": "다이라노 덴키 동전 지갑",
+          "price": "1,980엔 (세금 포함)",
+          "source": "https://prtimes.jp/main/html/rd/p/000000698.000073415.html",
+          "img_fb": "gfb/5f4e6abc1ebb85f1.webp",
+          "img_local": "img/5f4e6abc1ebb85f1.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://prcdn.freetls.fastly.net/release_image/73415/698/73415-698-e9a6739bdf17e04d212d54dd222fa1ab-768x768.jpg",
+          "full": "https://prcdn.freetls.fastly.net/release_image/73415/698/73415-698-e9a6739bdf17e04d212d54dd222fa1ab-768x768.jpg",
+          "caption_ko": "클리어파일 (전 2종)",
+          "price": "각 550엔 (세금 포함)",
+          "source": "https://prtimes.jp/main/html/rd/p/000000698.000073415.html",
+          "img_fb": "gfb/a946f23adb49684f.webp",
+          "img_local": "img/a946f23adb49684f.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://prcdn.freetls.fastly.net/release_image/73415/698/73415-698-a9b1516a7043a8e135c91b20b615bf74-768x768.jpg",
+          "full": "https://prcdn.freetls.fastly.net/release_image/73415/698/73415-698-a9b1516a7043a8e135c91b20b615bf74-768x768.jpg",
+          "caption_ko": "아크릴 키홀더 (전 5종)",
+          "price": "각 880엔 (세금 포함)",
+          "source": "https://prtimes.jp/main/html/rd/p/000000698.000073415.html",
+          "img_fb": "gfb/bd1e11bb50abc10c.webp",
+          "img_local": "img/bd1e11bb50abc10c.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://prcdn.freetls.fastly.net/release_image/73415/698/73415-698-2a44aa710faf09edfd28f7eab03d29b2-768x768.jpg",
+          "full": "https://prcdn.freetls.fastly.net/release_image/73415/698/73415-698-2a44aa710faf09edfd28f7eab03d29b2-768x768.jpg",
+          "caption_ko": "포스트카드 3장 세트",
+          "price": "660엔 (세금 포함)",
+          "source": "https://prtimes.jp/main/html/rd/p/000000698.000073415.html",
+          "img_fb": "gfb/25e665fac7de15ad.webp",
+          "img_local": "img/25e665fac7de15ad.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://prcdn.freetls.fastly.net/release_image/73415/698/73415-698-add5dec5f361f30daf549baba6f7475f-768x768.jpg",
+          "full": "https://prcdn.freetls.fastly.net/release_image/73415/698/73415-698-add5dec5f361f30daf549baba6f7475f-768x768.jpg",
+          "caption_ko": "방수 스티커 (전 3종)",
+          "price": "각 550엔 (세금 포함)",
+          "source": "https://prtimes.jp/main/html/rd/p/000000698.000073415.html",
+          "img_fb": "gfb/436898eac0b89889.webp",
+          "img_local": "img/436898eac0b89889.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://prcdn.freetls.fastly.net/release_image/73415/698/73415-698-6fd91247e3a5d5d5345370b4ef2530a9-768x768.jpg",
+          "full": "https://prcdn.freetls.fastly.net/release_image/73415/698/73415-698-6fd91247e3a5d5d5345370b4ef2530a9-768x768.jpg",
+          "caption_ko": "블라인드 캔배지 (랜덤 전 11종)",
+          "price": "각 550엔 (세금 포함)",
+          "source": "https://prtimes.jp/main/html/rd/p/000000698.000073415.html",
+          "img_fb": "gfb/772011cd3432f377.webp",
+          "img_local": "img/772011cd3432f377.webp"
+        }
+      ],
+      "gallery_source": "https://prtimes.jp/main/html/rd/p/000000698.000073415.html",
+      "gallery_note": "주최사(CRAZY BUMP) 보도자료 이미지예요 (실제와 다를 수 있음)",
+      "evidence": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000698.000073415.html",
+          "tier": "official",
+          "quote": "【『日本三國』POP UP STORE in ハンズ博多店】 期間 2026年11月25日(水) ～ 12月17日(木) 時間 10:00〜20:00 会場 ハンズ博多店5階 所在地 〒812-0012 福岡県福岡市博多区博多駅中央街１−１ 1～5F",
+          "checked": "2026-12-01"
+        },
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000698.000073415.html",
+          "tier": "official",
+          "quote": "日本三國 Tシャツ／5,500円(税込) アクリルスタンド 全7種／各1,430円(税込) ブラインド缶バッジ 全11種／各550円(税込)",
+          "checked": "2026-12-01"
+        }
+      ],
+      "thumb_small": "thumbs/b450fa7e7cffddd2.webp",
+      "image_fb": "gfb/b450fa7e7cffddd2.webp",
+      "image_local": "img/b450fa7e7cffddd2.webp"
     }
   ]
 }

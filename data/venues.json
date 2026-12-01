@@ -1232,6 +1232,17 @@
       "lat": 34.70188,
       "lon": 135.49634,
       "source": "https://www.capcom.co.jp/amusement/brands/capcomcafe-ikebukuro/topics/3265/"
+    },
+    {
+      "keys": [
+        "ハンズ博多店",
+        "핸즈 하카타점",
+        "Hands Hakata"
+      ],
+      "address": "福岡県福岡市博多区博多駅中央街1-1",
+      "lat": 33.589912,
+      "lon": 130.420395,
+      "source": "https://prtimes.jp/main/html/rd/p/000000698.000073415.html (GSI 주소검색)"
     }
   ]
 }
