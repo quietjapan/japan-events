@@ -10,6 +10,25 @@ GAL = ("gallery", "gallery_note", "gallery_source", "gallery_more")
 def main():
     d = json.loads((ROOT / "events.json").read_text())
     gdir = ROOT / "gal"; gdir.mkdir(exist_ok=True)
+    # 해외 신청 배지: data/overseas.json을 합쳐, 메인→테스트 데이터 복사가 events.json 필드를 지워도 빌드 후 다시 붙습니다.
+    ovp = ROOT / "data" / "overseas.json"
+    if ovp.exists():
+        ovitems = json.loads(ovp.read_text()).get("items") or []
+        by_id = {x["id"]: x for x in ovitems if x.get("id")}
+        def ov_match(e):
+            if e.get("id") and e["id"] in by_id:
+                return by_id[e["id"]]
+            for x in ovitems:
+                m = x.get("match") or {}
+                if m.get("title_ko") and e.get("title_ko") == m["title_ko"]:
+                    ou, mu = (e.get("official_url") or "").rstrip("/"), (m.get("official_url") or "").rstrip("/")
+                    if not mu or ou == mu:
+                        return x
+            return None
+        for e in d["events"]:
+            hit = ov_match(e)
+            if hit:
+                e["overseas"] = {k: hit[k] for k in ("status", "source", "quote") if hit.get(k)}
     keep = set(); lite = []
     for e in d["events"]:
         x = {k: v for k, v in e.items() if k not in DROP and k not in GAL}

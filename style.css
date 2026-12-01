@@ -558,3 +558,17 @@ body{-webkit-font-smoothing:antialiased;letter-spacing:-.005em}
 @media(max-width:640px){
   .themeicon{display:flex;position:static;top:auto;right:auto;width:auto;height:36px;min-height:36px;margin:0 0 8px auto;padding:0 12px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:-.02em;gap:4px;white-space:nowrap;line-height:1;z-index:3}
 }
+
+
+/* 12/1: 해외 예약·추첨 배지. 흰 글자 + 어두운 배경(라이트·다크 모두 대비 4.5:1 이상) */
+.b.ov{color:#fff;font-weight:700}
+.b.ov-ok{background:#0d5c3d!important}
+.b.ov-phone{background:#7a2e12!important}
+
+
+/* 12/1: 상세 요약·메모 행간·문단 간격. 문장 줄바꿈은 app.js fmtProse */
+.dsum,.dmeta .note,#magintro p{line-height:1.7;word-break:keep-all;overflow-wrap:anywhere}
+.dsum p,.dmeta .note p{margin:0 0 .7em}
+.dsum p:last-child,.dmeta .note p:last-child{margin-bottom:0}
+#magintro p{margin:2px 0 0}
+#magintro .magsub{margin-top:10px}
