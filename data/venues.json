@@ -1196,6 +1196,42 @@
       "lat": 34.648239,
       "lon": 135.516479,
       "source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/square-enix-popup-cafe/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "HEPナビオ",
+        "HEP NAVIO",
+        "HEP 나비오",
+        "THEキャラCAFE HEPナビオ店"
+      ],
+      "address": "大阪府大阪市北区角田町7-10",
+      "lat": 34.7028,
+      "lon": 135.49979,
+      "source": "https://www.the-chara.com/blog/?p=125666"
+    },
+    {
+      "keys": [
+        "マークイズ福岡ももち",
+        "MARK IS 福岡ももち",
+        "마크이즈 후쿠오카 모모치",
+        "MARK IS 후쿠오카 모모치"
+      ],
+      "address": "福岡県福岡市中央区地行浜2-2-1",
+      "lat": 33.59434,
+      "lon": 130.36241,
+      "source": "https://www.pripricafe.com/event/cafe/windreaker_202612.html"
+    },
+    {
+      "keys": [
+        "カプコンカフェ 梅田店",
+        "캡콤 스토어&카페 우메다점",
+        "ルクア サウス",
+        "LUCUA SOUTH"
+      ],
+      "address": "大阪府大阪市北区梅田3-1-1",
+      "lat": 34.70188,
+      "lon": 135.49634,
+      "source": "https://www.capcom.co.jp/amusement/brands/capcomcafe-ikebukuro/topics/3265/"
     }
   ]
 }

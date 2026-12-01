@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-01",
   "range": [
-    "2026-11-23",
-    "2026-11-29"
+    "2026-11-24",
+    "2026-11-30"
   ],
   "metric": "open_detail(자세히 열람) 이벤트 수, 메인 사이트·본인 접속 제외",
   "items": [
@@ -10,19 +10,12 @@
       "match": "conan-diner",
       "title_ko": "명탐정 코난 다이너 (상설 콜라보 레스토랑)",
       "region": "tokyo",
-      "opens": 17,
-      "users": 11
+      "opens": 20,
+      "users": 12
     },
     {
       "match": "하이큐!! 네무라세타이 3 (가챠)",
       "title_ko": "하이큐!! 네무라세타이 3 (가챠)",
-      "region": "all",
-      "opens": 7,
-      "users": 2
-    },
-    {
-      "match": "all-gacha-harrypotter-wand-collection-ps",
-      "title_ko": "해리 포터 마법 지팡이 컬렉션 ~해리 포터와 마법사의 돌~ (가챠)",
       "region": "all",
       "opens": 4,
       "users": 2
@@ -35,79 +28,44 @@
       "users": 1
     },
     {
-      "match": "tokyo-chiikawa-clinic-ginza",
-      "title_ko": "치이카와 클리닉 (긴자 미라이 뮤지엄)",
-      "region": "tokyo",
-      "opens": 3,
-      "users": 1
-    },
-    {
-      "match": "tokyo-chiikawa-clinic-tokyoeki",
-      "title_ko": "치이카와 클리닉 (도쿄역 일번가 이치방 플라자)",
-      "region": "tokyo",
-      "opens": 3,
-      "users": 1
-    },
-    {
-      "match": "「명탐정 코난 다이너」 개업 기념 POP UP SHOP (시부야 스트림)",
-      "title_ko": "「명탐정 코난 다이너」 개업 기념 POP UP SHOP (시부야 스트림)",
-      "region": "tokyo",
-      "opens": 2,
-      "users": 2
-    },
-    {
-      "match": "tokyo-jjk-neon-collection-shinjuku-marui-annex",
-      "title_ko": "주술회전 사멸회유 네온 컬렉션 POP UP SHOP (신주쿠 마루이 아넥스)",
-      "region": "tokyo",
-      "opens": 2,
-      "users": 2
-    },
-    {
       "match": "fukuoka-jujutsu-world-crossstore",
       "title_ko": "JUJUTSU KAISEN WORLD 하카타 (주술회전)",
       "region": "fukuoka",
-      "opens": 2,
-      "users": 1
-    },
-    {
-      "match": "tokyo-kamiina-botan-popup-volks-akiba",
-      "title_ko": "가미이나 보탄, 취한 모습은 백합의 꽃 POP UP SHOP (볼크스 아키하바라)",
-      "region": "tokyo",
       "opens": 1,
       "users": 1
     },
     {
-      "match": "명탐정 코난 규코토 2 (가챠)",
-      "title_ko": "명탐정 코난 규코토 2 (가챠)",
+      "match": "kuji-harrypotter6",
+      "title_ko": "이치방쿠지 해리 포터 ～Welcome to Hogwarts～",
       "region": "all",
       "opens": 1,
       "users": 1
     },
     {
-      "match": "tokyo-meitantei-precure-cafe-sweetspara-shinjuku",
-      "title_ko": "명탐정 프리큐어! × 스위츠 파라다이스 콜라보 카페 (신주쿠 마루이 아넥스)",
+      "match": "jujutsu-yomiuriland-2026",
+      "title_ko": "주술회전 「사멸회유」 × 요미우리랜드·HANA·BIYORI 콜라보",
       "region": "tokyo",
       "opens": 1,
       "users": 1
     },
     {
-      "match": "tokyo-mahoyaku-stage-5th-exhibition-sunshine",
-      "title_ko": "무대 『마법사의 약속』 5주년 전 ~Grand Wardrobe Exhibition & VR Theatre~ (이케부쿠로 선샤인시티)",
+      "match": "tokyo-chiikawa-clinic-ginza",
+      "title_ko": "치이카와 클리닉 (긴자 미라이 뮤지엄)",
       "region": "tokyo",
       "opens": 1,
       "users": 1
     },
     {
-      "match": "tokyo-vintage-artisan-kitaya-20261212",
-      "title_ko": "시부야 키타야 공원 Vintage & Artisan Market",
-      "region": "tokyo",
-      "opens": 1,
-      "users": 1
-    },
-    {
-      "match": "1kuji-myhero48",
-      "title_ko": "이치방쿠지 나의 히어로 아카데미아 -그녀들의 이야기-",
+      "match": "all-gacha-harrypotter-wand-collection-ps",
+      "title_ko": "해리 포터 마법 지팡이 컬렉션 ~해리 포터와 마법사의 돌~ (가챠)",
       "region": "all",
+      "opens": 1,
+      "users": 1
+    },
+    {
+      "match": "tokyo-hinatazaka46-cafe-shinjuku-dishup",
+      "title_ko": "히나타자카46 CAFE 2026 (신주쿠 DISH UP)",
+      "region": "tokyo",
       "opens": 1,
       "users": 1
     }
