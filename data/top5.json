@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "range": [
-    "2026-11-24",
-    "2026-11-30"
+    "2026-11-25",
+    "2026-12-01"
   ],
   "metric": "open_detail(자세히 열람) 이벤트 수, 메인 사이트·본인 접속 제외",
   "items": [
@@ -17,7 +17,7 @@
       "match": "하이큐!! 네무라세타이 3 (가챠)",
       "title_ko": "하이큐!! 네무라세타이 3 (가챠)",
       "region": "all",
-      "opens": 4,
+      "opens": 6,
       "users": 2
     },
     {
@@ -28,9 +28,30 @@
       "users": 1
     },
     {
+      "match": "tokyo-rilakkuma-haikyu-popup-harajuku",
+      "title_ko": "리락쿠마×하이큐!! POP UP STORE (베이스야드 도쿄 하라주쿠점)",
+      "region": "tokyo",
+      "opens": 2,
+      "users": 2
+    },
+    {
       "match": "fukuoka-jujutsu-world-crossstore",
       "title_ko": "JUJUTSU KAISEN WORLD 하카타 (주술회전)",
       "region": "fukuoka",
+      "opens": 1,
+      "users": 1
+    },
+    {
+      "match": "tokyo-yumeiro-patissiere-popup-yurakucho-marui",
+      "title_ko": "꿈빛 파티시엘 POP UP SHOP in 마루이 (유라쿠초)",
+      "region": "tokyo",
+      "opens": 1,
+      "users": 1
+    },
+    {
+      "match": "tokyo-lovelive-sunshine-popup-hmv-shibuya",
+      "title_ko": "러브라이브! 선샤인!!×HMV POP UP SHOP (HMV&BOOKS 시부야)",
+      "region": "tokyo",
       "opens": 1,
       "users": 1
     },
@@ -42,6 +63,13 @@
       "users": 1
     },
     {
+      "match": "tokyo-frieren-winter-journey-boxcafe",
+      "title_ko": "장송의 프리렌 Cafe ~Winter Journey~ (신주쿠)",
+      "region": "tokyo",
+      "opens": 1,
+      "users": 1
+    },
+    {
       "match": "jujutsu-yomiuriland-2026",
       "title_ko": "주술회전 「사멸회유」 × 요미우리랜드·HANA·BIYORI 콜라보",
       "region": "tokyo",
@@ -49,8 +77,22 @@
       "users": 1
     },
     {
+      "match": "tokyo-chiikawa-tokyobanana-popup-ueno",
+      "title_ko": "치이카와 × 도쿄바나나 POP UP STORE (JR 우에노역)",
+      "region": "tokyo",
+      "opens": 1,
+      "users": 1
+    },
+    {
       "match": "tokyo-chiikawa-clinic-ginza",
       "title_ko": "치이카와 클리닉 (긴자 미라이 뮤지엄)",
+      "region": "tokyo",
+      "opens": 1,
+      "users": 1
+    },
+    {
+      "match": "chiikawa-park-xmas-2026",
+      "title_ko": "치이카와 파크 크리스마스 (이케부쿠로 선샤인시티)",
       "region": "tokyo",
       "opens": 1,
       "users": 1

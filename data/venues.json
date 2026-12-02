@@ -1243,6 +1243,49 @@
       "lat": 33.589912,
       "lon": 130.420395,
       "source": "https://prtimes.jp/main/html/rd/p/000000698.000073415.html (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "キュープラザ原宿",
+        "큐플라자 하라주쿠",
+        "BOX cafe&space キュープラザ原宿店"
+      ],
+      "address": "東京都渋谷区神宮前6-28-6",
+      "lat": 35.666981,
+      "lon": 139.704132,
+      "source": "https://haikyu-ball.ltr-online.com/lp/haikyu-ball-s004 (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "KITTE大阪",
+        "KITTE 오사카",
+        "BOX cafe&space ＫＩＴＴＥ OSAKA 2号店"
+      ],
+      "address": "大阪府大阪市北区梅田3-2-2",
+      "lat": 34.700523,
+      "lon": 135.494797,
+      "source": "https://haikyu-ball.ltr-online.com/lp/haikyu-ball-s022 (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "&HOTEL HAKATA",
+        "THEN; (&HOTEL HAKATA",
+        "THEN; 하카타"
+      ],
+      "address": "福岡県福岡市博多区冷泉町9-6",
+      "lat": 33.594677,
+      "lon": 130.411575,
+      "source": "https://kusuriya-hihocafe.ltr-online.com/lp/kusuriya-hihocafe-s039 (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "BOX cafe&space HEP FIVE",
+        "BOX cafe&space HEP FIVE점"
+      ],
+      "address": "大阪府大阪市北区角田町5-15",
+      "lat": 34.703846,
+      "lon": 135.499634,
+      "source": "https://kusuriya-hihocafe.ltr-online.com/lp/kusuriya-hihocafe-s019 (GSI 주소검색)"
     }
   ]
 }
