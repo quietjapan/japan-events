@@ -363,7 +363,10 @@
       "notes": "공식 X 「POP-UP STORE 2026.12.02 (WED) – 12.08 (TUE) SHIBUYA PARCO 6F」",
       "pending_reason": "공식 웹/PARCO 이벤트 페이지 미확보(공식 X·기사만), 보류 (2026-11-19)",
       "thumbnail": "https://pbs.twimg.com/profile_images/2120015605625667584/ty5H1qC2_400x400.jpg",
-      "thumbnail_source": "https://x.com/PARAPPAFRIENDS"
+      "thumbnail_source": "https://x.com/PARAPPAFRIENDS",
+      "map_query": "東京都渋谷区宇田川町15-1 渋谷PARCO",
+      "lat": 35.662212,
+      "lon": 139.699203
     },
     {
       "checked_date": "2026-11-19",
@@ -1037,21 +1040,6 @@
       "official_url": "https://pomeranianmochi.com/",
       "source_url": "https://x.com/PomeranianMochi",
       "pending_reason": "공식 사이트 본문에 카페 기간·회장 텍스트 미취득(공식 X만, 롯폰기 12/7~12/18) (2026-12-01, collabo-cafe.com 대조 단서)"
-    },
-    {
-      "title_ko": "지로리 POP UP STORE (후쿠오카)",
-      "title_ja": "ジロリ ポップアップストア in 福岡",
-      "category": "팝업스토어",
-      "area": "후쿠오카",
-      "region": "fukuoka",
-      "start": "2026-12-03",
-      "end": "2026-12-14",
-      "official_url": "https://x.com/jirori_official",
-      "source_url": "https://collabo-cafe.com/events/collabo/jirori-hunter-hunter-bleach-gintama-reborn-haikyuu-heroaca-golden-kamuy-jujutsu-kaisen-boukyaku-battery-chainsaw-man-kaiju-no8-sakamoto-days-frieren-keroro-gunsou-pop-up-store-fukuoka-2026/",
-      "pending_reason": "기간·회장이 공식 X 게시물에만 있고 공식 웹페이지 원문 미확인 (2026-12-03, collabo-cafe.com 대조 단서)",
-      "checked_date": "2026-12-03",
-      "lead_source": "collabo-cafe.com 대조",
-      "translation_check": true
     },
     {
       "title_ko": "골든 카무이 PLAZA (타워레코드 시부야점·아베노 로프트)",

@@ -1308,6 +1308,28 @@
       "lat": 35.69178,
       "lon": 139.70077,
       "source": "https://eeo.today/pr/shinepost-shinjuku/ (JR 신주쿠역 GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "渋谷PARCO",
+        "시부야 PARCO",
+        "시부야 파르코",
+        "THE GUEST CAFE BY PARCO 渋谷"
+      ],
+      "address": "東京都渋谷区宇田川町15-1 渋谷PARCO",
+      "lat": 35.662212,
+      "lon": 139.699203,
+      "source": "https://jojo-portal.com/news/info/689/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "タワーレコード福岡パルコ店",
+        "타워레코드 후쿠오카 파르코점"
+      ],
+      "address": "福岡県福岡市中央区天神2-11-1 福岡パルコ6F",
+      "lat": 33.59042,
+      "lon": 130.398895,
+      "source": "https://x.com/jirori_official/status/2128136630884270537 (GSI 주소검색)"
     }
   ]
 }

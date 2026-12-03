@@ -41837,6 +41837,726 @@
       "thumb_small": "thumbs/f594b2e6e1fead8c.webp",
       "image_fb": "gfb/f594b2e6e1fead8c.webp",
       "image_local": "img/f594b2e6e1fead8c.webp"
+    },
+    {
+      "checked_date": "2026-12-03",
+      "verified_at": "2026-12-03",
+      "source_tier": "official",
+      "translation_check": true,
+      "added": "2026-12-03",
+      "lead_source": "이로하 12/3 저녁 제보 (1kuji.com 공식 확인)",
+      "id": "kuji-bocchitherock5",
+      "title_ko": "이치방쿠지 애니 「봇치 더 록!」 VOLUME 5",
+      "title_ja": "一番くじ アニメ「ぼっち・ざ・ろっく！」VOLUME ５",
+      "category": "쿠지",
+      "area": "전국",
+      "region": "all",
+      "venue": "이치방쿠지 ONLINE·이치방쿠지 공식숍",
+      "start": "2027-01-08",
+      "end": null,
+      "reservation": "불필요",
+      "price": "1회 890엔",
+      "official_url": "https://1kuji.com/products/bocchitherock5",
+      "source_url": "https://1kuji.com/products/bocchitherock5",
+      "thumbnail": "https://assets.1kuji.com/uploads/product/top_banner/10732/be1de5a0-ac8a-4e69-be73-85e81567aa4e.webp",
+      "thumbnail_source": "https://1kuji.com/products/bocchitherock5",
+      "thumb_kind": "product",
+      "copyright": "©はまじあき／芳文社・アニプレックス",
+      "notes": "매장 발매: 2027년 1월 8일(금)부터 순차 발매 예정. 취급점: 이치방쿠지 ONLINE·이치방쿠지 공식숍. 공식 페이지에는 「온라인 판매 준비 중」으로만 나와 있어 온라인 오픈 일시는 아직 없습니다. 매장 사정에 따라 취급이 없거나 시기가 다를 수 있고, 소진 시 종료예요. 라인업은 A~D·라스트원 모두 1/7 Gracemaster 피규어예요.",
+      "summary_ko": "『봇치 더 록!』 이치방쿠지 VOLUME 5예요. A~D상은 고토 히토리·이지치 니지카·야마다 료·키타 이쿠요, 라스트원상은 히로이 키쿠리의 1/7 피규어예요. 1회 890엔, 2027년 1월 8일부터 순차 발매예요.",
+      "summary_source": "https://1kuji.com/products/bocchitherock5",
+      "gallery_source": "https://1kuji.com/products/bocchitherock5",
+      "gallery_note": "이미지는 이치방쿠지 공식 이미지(실제와 다를 수 있음)",
+      "gallery": [
+        {
+          "group": "A상",
+          "img": "https://assets.1kuji.com/uploads/product_item/image/106997/109dd71d-434d-4074-a8ac-541c3fe771af.webp",
+          "full": "https://assets.1kuji.com/uploads/product_item/image/106997/109dd71d-434d-4074-a8ac-541c3fe771af.webp",
+          "caption_ko": "고토 히토리 피규어 1/7 Gracemaster",
+          "caption_ja": "A賞 後藤ひとり フィギュア 1/7 Gracemaster",
+          "source": "https://1kuji.com/products/bocchitherock5",
+          "size": "크기 약 21cm",
+          "kinds": "전 1종",
+          "img_fb": "gfb/1d2cd4d8bb470f19.webp",
+          "img_local": "img/1d2cd4d8bb470f19.webp"
+        },
+        {
+          "group": "B상",
+          "img": "https://assets.1kuji.com/uploads/product_item/image/106998/622987c5-df4c-4fe3-9b47-6f1325cc2e07.webp",
+          "full": "https://assets.1kuji.com/uploads/product_item/image/106998/622987c5-df4c-4fe3-9b47-6f1325cc2e07.webp",
+          "caption_ko": "이지치 니지카 피규어 1/7 Gracemaster",
+          "caption_ja": "B賞 伊地知虹夏 フィギュア 1/7 Gracemaster",
+          "source": "https://1kuji.com/products/bocchitherock5",
+          "size": "크기 약 21cm",
+          "kinds": "전 1종",
+          "img_fb": "gfb/2a8931d034cb3098.webp",
+          "img_local": "img/2a8931d034cb3098.webp"
+        },
+        {
+          "group": "C상",
+          "img": "https://assets.1kuji.com/uploads/product_item/image/106999/1cabb092-ce3e-4319-b2e5-ebf978a755b6.webp",
+          "full": "https://assets.1kuji.com/uploads/product_item/image/106999/1cabb092-ce3e-4319-b2e5-ebf978a755b6.webp",
+          "caption_ko": "야마다 료 피규어 1/7 Gracemaster",
+          "caption_ja": "C賞 山田リョウ フィギュア 1/7 Gracemaster",
+          "source": "https://1kuji.com/products/bocchitherock5",
+          "size": "크기 약 22cm",
+          "kinds": "전 1종",
+          "img_fb": "gfb/78c881e8fcaeb1c7.webp",
+          "img_local": "img/78c881e8fcaeb1c7.webp"
+        },
+        {
+          "group": "D상",
+          "img": "https://assets.1kuji.com/uploads/product_item/image/107000/65670409-510c-49b6-8e58-682f35c5eec7.webp",
+          "full": "https://assets.1kuji.com/uploads/product_item/image/107000/65670409-510c-49b6-8e58-682f35c5eec7.webp",
+          "caption_ko": "키타 이쿠요 피규어 1/7 Gracemaster",
+          "caption_ja": "D賞 喜多郁代 フィギュア 1/7 Gracemaster",
+          "source": "https://1kuji.com/products/bocchitherock5",
+          "size": "크기 약 21cm",
+          "kinds": "전 1종",
+          "img_fb": "gfb/3a92424e94985af6.webp",
+          "img_local": "img/3a92424e94985af6.webp"
+        },
+        {
+          "group": "라스트원상",
+          "img": "https://assets.1kuji.com/uploads/product_item/image/107001/023b323a-e859-4327-b66a-b9769e9f1308.webp",
+          "full": "https://assets.1kuji.com/uploads/product_item/image/107001/023b323a-e859-4327-b66a-b9769e9f1308.webp",
+          "caption_ko": "히로이 키쿠리 피규어 1/7 Gracemaster",
+          "caption_ja": "ラストワン賞 廣井きくり フィギュア 1/7 Gracemaster",
+          "source": "https://1kuji.com/products/bocchitherock5",
+          "size": "크기 약 22cm",
+          "img_fb": "gfb/f61d99bab77dfda5.webp",
+          "img_local": "img/f61d99bab77dfda5.webp"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://1kuji.com/products/bocchitherock5",
+          "tier": "official",
+          "quote": "店頭販売：2027年01月08日(金)より順次発売予定 ■メーカー希望小売価格：1回890円(税10％込) ■取扱店：一番くじONLINE、一番くじ公式ショップ オンライン販売準備中",
+          "checked": "2026-12-03"
+        },
+        {
+          "url": "https://1kuji.com/products/bocchitherock5",
+          "tier": "official",
+          "quote": "A賞 後藤ひとり フィギュア 1/7 Gracemaster ■全1種 ■サイズ：約21cm / B賞 伊地知虹夏 / C賞 山田リョウ / D賞 喜多郁代 / ラストワン賞 廣井きくり フィギュア 1/7 Gracemaster ■サイズ：約22cm",
+          "checked": "2026-12-03"
+        }
+      ],
+      "thumb_small": "thumbs/e4908baadbe2f960.webp",
+      "image_fb": "gfb/e4908baadbe2f960.webp",
+      "image_local": "img/e4908baadbe2f960.webp"
+    },
+    {
+      "checked_date": "2026-12-03",
+      "verified_at": "2026-12-03",
+      "source_tier": "official",
+      "translation_check": true,
+      "added": "2026-12-03",
+      "lead_source": "이로하 12/3 저녁 제보 (공식 X 원문 확인)",
+      "id": "fukuoka-jirori-plaza-tower-parco",
+      "title_ko": "지로리 PLAZA (타워레코드 후쿠오카 파르코점)",
+      "title_ja": "ジロリPLAZA タワーレコード福岡パルコ会場",
+      "category": "팝업스토어",
+      "area": "후쿠오카",
+      "region": "fukuoka",
+      "venue": "타워레코드 후쿠오카 파르코점 (후쿠오카 PARCO 본관 6층)",
+      "start": "2026-12-03",
+      "end": "2026-12-14",
+      "reservation": "불필요",
+      "price": "",
+      "official_url": "https://x.com/jirori_official/status/2128136630884270537",
+      "source_url": "https://x.com/TOWER_Fukuoka/status/2128384449939411191",
+      "map_query": "福岡県福岡市中央区天神2-11-1 福岡パルコ",
+      "lat": 33.59042,
+      "lon": 130.398895,
+      "notes": "지로리 오리지널 캐릭터 굿즈와, 각 작품 PLAZA 행사에서 나온 지로리 굿즈를 판매해요 (헌터×헌터, BLEACH 천년혈전편, 은혼, 리본, 하이큐!!, 히로아카, 골든 카무이, 주술회전, 망각 배터리, 체인소 맨, 괴수 8호, 사카모토 데이즈, 장송의 프리렌, 케로로 軍曹 등). 포토 스팟 있음. 구매하면 지로리 오리지널 캐릭터 특제 미니 카드(전 13종)를 랜덤 1장 줘요. 품절될 수 있어요. 영업시간은 공식 이벤트 안내에 없어요. 가격도 공식에서 아직 공개되지 않았어요.",
+      "summary_ko": "『지로리』 시리즈 팝업이에요. 오리지널 캐릭터 굿즈와 여러 작품 PLAZA에서 나왔던 지로리 굿즈를 모아서 팔고, 사면 특제 미니 카드를 랜덤으로 한 장 줘요.",
+      "summary_source": "https://x.com/jirori_official/status/2128136630884270537",
+      "thumbnail": "https://pbs.twimg.com/media/HYio-8ebwAAXi3P.jpg?name=orig",
+      "thumbnail_source": "https://x.com/jirori_official/status/2128136630884270537",
+      "gallery_source": "https://x.com/jirori_official/status/2128136630884270537",
+      "gallery_note": "이미지는 공식 X(@jirori_official, @TOWER_Fukuoka) 이미지예요(실제와 다를 수 있음)",
+      "gallery": [
+        {
+          "group": "공식 이미지",
+          "img": "https://pbs.twimg.com/media/HYio-8ebwAAXi3P.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYio-8ebwAAXi3P.jpg?name=orig",
+          "caption_ko": "회장 세트 (개최 전 사진)",
+          "source": "https://x.com/jirori_official/status/2128136630884270537",
+          "img_fb": "gfb/5b481b4090774b43.webp",
+          "img_local": "img/5b481b4090774b43.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://pbs.twimg.com/media/HYmKTiwbQAA10_e.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYmKTiwbQAA10_e.jpg?name=orig",
+          "caption_ko": "개최 당일 회장 (타워레코드 후쿠오카 파르코점)",
+          "source": "https://x.com/TOWER_Fukuoka/status/2128384449939411191",
+          "img_fb": "gfb/d4922baf08f3f14e.webp",
+          "img_local": "img/d4922baf08f3f14e.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://pbs.twimg.com/media/HYXSWmZa8AAnHFB.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYXSWmZa8AAnHFB.jpg?name=orig",
+          "caption_ko": "개최 안내 비주얼",
+          "source": "https://x.com/jirori_official/status/2127341883957342527",
+          "img_fb": "gfb/1235722871baf112.webp",
+          "img_local": "img/1235722871baf112.webp"
+        },
+        {
+          "group": "구매 특전 (공식)",
+          "img": "https://pbs.twimg.com/media/HYNOTCiaQAA3TfS.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYNOTCiaQAA3TfS.jpg?name=orig",
+          "caption_ko": "구매 특전 특제 미니 카드 (전 13종 랜덤)",
+          "source": "https://x.com/jirori_official/status/2126873800859935220",
+          "img_fb": "gfb/679bdbc6c7f8c467.webp",
+          "img_local": "img/679bdbc6c7f8c467.webp"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://x.com/jirori_official/status/2121181294918848602",
+          "tier": "official",
+          "quote": "POP UP STORE #ジロリPLAZA タワーレコード2店舗で開催決定！ タワーレコード 福岡パルコ店：2026/12/3(木)～12/14(月)",
+          "checked": "2026-12-03"
+        },
+        {
+          "url": "https://x.com/jirori_official/status/2128136630884270537",
+          "tier": "official",
+          "quote": "会期：12/3(木)～12/14(月) 会場：福岡パルコ6階 タワーレコード福岡パルコ店 ジロリオリジナルキャラクターのグッズや各作品のプラザ催事を中心に展開していたジロリグッズも多数販売！ フォトスポットもご用意しております！",
+          "checked": "2026-12-03"
+        },
+        {
+          "url": "https://x.com/TOWER_Fukuoka/status/2128384449939411191",
+          "tier": "official",
+          "quote": "#ジロリPLAZA 本日よりスタート 12月3日(木)〜12月14日(月) オリジナルキャラクターグッズや 各作品のプラザ催事展開グッズなど 多数取り扱い中です 店頭ではフォトスポットも ご用意しております",
+          "checked": "2026-12-03"
+        },
+        {
+          "url": "https://x.com/jirori_official/status/2126873800859935220",
+          "tier": "official",
+          "quote": "ジロリPLAZAで商品をお買い上げいただいた方にノベルティをプレゼント！ ジロリのオリジナルキャラクターがデザインされた特製ミニカード！ 全13種の中からランダムで1枚配布いたします。 会期：12/3(木)～12/14(月) 会場：タワーレコード福岡パルコ店",
+          "checked": "2026-12-03"
+        }
+      ],
+      "thumb_small": "thumbs/5b481b4090774b43.webp",
+      "image_fb": "gfb/5b481b4090774b43.webp",
+      "image_local": "img/5b481b4090774b43.webp"
+    },
+    {
+      "checked_date": "2026-12-03",
+      "verified_at": "2026-12-03",
+      "source_tier": "official",
+      "translation_check": true,
+      "added": "2026-12-03",
+      "lead_source": "이로하 12/3 저녁 제보 (공식 포털·카페 공식 X 확인)",
+      "title_ja": "ジョジョの奇妙な冒険 The Animation CAFE BY PARCO vol.1",
+      "category": "콜라보카페",
+      "official_url": "https://jojo-portal.com/news/info/689/",
+      "source_url": "https://x.com/THEGUEST_sby/status/2127962990758776962",
+      "copyright": "©荒木飛呂彦&LUCKY LAND COMMUNICATIONS/集英社・ジョジョの奇妙な冒険THE ANIMATION PROJECT",
+      "thumbnail": "https://jojo-portal.com/wp-content/uploads/2026/11/img_parco-jojocafe_1130_01-1.jpg",
+      "thumbnail_source": "https://jojo-portal.com/news/info/689/",
+      "gallery": [
+        {
+          "group": "공식 이미지",
+          "img": "https://jojo-portal.com/wp-content/uploads/2026/11/img_parco-jojocafe_1130_01-1.jpg",
+          "full": "https://jojo-portal.com/wp-content/uploads/2026/11/img_parco-jojocafe_1130_01-1.jpg",
+          "caption_ko": "키 비주얼",
+          "source": "https://jojo-portal.com/news/info/689/",
+          "img_fb": "gfb/774e81a486ed43c4.webp",
+          "img_local": "img/774e81a486ed43c4.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://jojo-portal.com/wp-content/uploads/2026/11/img_parco-jojocafe_1130_02-1.jpg",
+          "full": "https://jojo-portal.com/wp-content/uploads/2026/11/img_parco-jojocafe_1130_02-1.jpg",
+          "caption_ko": "새로 그린 일러스트",
+          "source": "https://jojo-portal.com/news/info/689/",
+          "img_fb": "gfb/63a177ccebff7d56.webp",
+          "img_local": "img/63a177ccebff7d56.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://jojo-portal.com/wp-content/uploads/2026/11/img_parco-jojocafe_1130_03-1.jpg",
+          "full": "https://jojo-portal.com/wp-content/uploads/2026/11/img_parco-jojocafe_1130_03-1.jpg",
+          "caption_ko": "공식 안내 비주얼",
+          "source": "https://jojo-portal.com/news/info/689/",
+          "img_fb": "gfb/d3315424e10304e3.webp",
+          "img_local": "img/d3315424e10304e3.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://jojo-portal.com/wp-content/uploads/2026/11/img_parco-jojocafe_1130_04-1.jpg",
+          "full": "https://jojo-portal.com/wp-content/uploads/2026/11/img_parco-jojocafe_1130_04-1.jpg",
+          "caption_ko": "오리지널 굿즈 일부",
+          "source": "https://jojo-portal.com/news/info/689/",
+          "img_fb": "gfb/ab49198fe0b549ee.webp",
+          "img_local": "img/ab49198fe0b549ee.webp"
+        },
+        {
+          "group": "예약 안내 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgLT2Ia8AAKWZu.png?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgLT2Ia8AAKWZu.png?name=orig",
+          "caption_ko": "로손 티켓 예약 일정표",
+          "source": "https://x.com/THEGUEST_sby/status/2127963458511741364",
+          "img_fb": "gfb/50b8f4e99592440e.webp",
+          "img_local": "img/50b8f4e99592440e.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgMf16aUAEvDYj.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgMf16aUAEvDYj.jpg?name=orig",
+          "caption_ko": "「지금까지 먹은 빵의 개수를 기억하고 있나?」 로스트비프 2,090엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/dfe502560a28bfb1.webp",
+          "img_local": "img/dfe502560a28bfb1.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgMiY9bgAAbLjo.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgMiY9bgAAbLjo.jpg?name=orig",
+          "caption_ko": "깨어난 기둥의 남자들 ~돌가면 라이스와 세 전사의 멕시칸 어소트~ 1,870엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/64e0d96c6ba21ab1.webp",
+          "img_local": "img/64e0d96c6ba21ab1.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgMkx1bEAAhi5v.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgMkx1bEAAhi5v.jpg?name=orig",
+          "caption_ko": "THE WORLD 시간을 멈추는 2색 카레 1,980엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/5a400d1de674b43f.webp",
+          "img_local": "img/5a400d1de674b43f.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgMmQnbEAABL_F.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgMmQnbEAABL_F.jpg?name=orig",
+          "caption_ko": "뇨호! 자이로의 아보카도 치즈 버거 1,980엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/398230af198f961c.webp",
+          "img_local": "img/398230af198f961c.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgNoTFbMAAV7A6.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgNoTFbMAAV7A6.jpg?name=orig",
+          "caption_ko": "선라이트 옐로 오버드라이브 퐁당 쇼콜라 1,870엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/70699f7939d39b1b.webp",
+          "img_local": "img/70699f7939d39b1b.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgNp-1bMAE09sX.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgNp-1bMAE09sX.jpg?name=orig",
+          "caption_ko": "조셉과 시저의 이어받는 파문 파르페 1,870엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/de48c978ba2ea748.webp",
+          "img_local": "img/de48c978ba2ea748.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgNrmibYAAYcix.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgNrmibYAAYcix.jpg?name=orig",
+          "caption_ko": "이기(Iggy)의 사막풍 커피 팬케이크 1,870엔 (각 회장 첫날~1/24)",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/040ebf36bf3b4708.webp",
+          "img_local": "img/040ebf36bf3b4708.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgNttPa0AAC-qO.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgNttPa0AAC-qO.jpg?name=orig",
+          "caption_ko": "바닐라 아이스의 암흑 디저트 플레이트 1,650엔 (1/25~각 회장 종료일)",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/7ea4caf174314342.webp",
+          "img_local": "img/7ea4caf174314342.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgNviHa0AA2sqy.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgNviHa0AA2sqy.jpg?name=orig",
+          "caption_ko": "죠니의 우아한 일요일(슬로 선데이) 1,870엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/6b231f3888b9cff7.webp",
+          "img_local": "img/6b231f3888b9cff7.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgOZzYakAAP5Aw.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgOZzYakAAP5Aw.jpg?name=orig",
+          "caption_ko": "조나단의 북풍 상그리아(논알코올) 1,100엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/f4681d4268bfa908.webp",
+          "img_local": "img/f4681d4268bfa908.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgOblFa4AAiLyg.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgOblFa4AAiLyg.jpg?name=orig",
+          "caption_ko": "카즈의 생각을 그만둔 아이스 커피 990엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/e01da5328c494757.webp",
+          "img_local": "img/e01da5328c494757.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgOdPkbsAAbbju.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgOdPkbsAAbbju.jpg?name=orig",
+          "caption_ko": "카쿄인의 레로레로 크림소다 990엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/cf5ba3e3b3f39a5e.webp",
+          "img_local": "img/cf5ba3e3b3f39a5e.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgOe3GaAAAmlhV.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgOe3GaAAAmlhV.jpg?name=orig",
+          "caption_ko": "아브둘의 크로스파이어 허리케인 소다 990엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/f8183af61e7c313f.webp",
+          "img_local": "img/f8183af61e7c313f.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgOhWGbgAEd2lk.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgOhWGbgAEd2lk.jpg?name=orig",
+          "caption_ko": "디에고의 기분 상쾌 셰이크 1,210엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/25d9101e99678faa.webp",
+          "img_local": "img/25d9101e99678faa.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgPDyXbUAEcue5.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgPDyXbUAEcue5.jpg?name=orig",
+          "caption_ko": "여기는 만원이다 티라미수 1,100엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/a6c0f6c85d59299c.webp",
+          "img_local": "img/a6c0f6c85d59299c.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgPFjka0AAxoBV.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgPFjka0AAxoBV.jpg?name=orig",
+          "caption_ko": "보인고의 예언 수프 880엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/42a7d9ebc94c87ce.webp",
+          "img_local": "img/42a7d9ebc94c87ce.webp"
+        }
+      ],
+      "gallery_source": "https://jojo-portal.com/news/info/689/",
+      "gallery_note": "이미지는 죠죠 공식 포털 및 THE GUEST CAFE 공식 X 이미지예요(실제와 다를 수 있음)",
+      "price": "예약 정리권 330엔 + 메뉴 880~2,090엔 (세금 포함) · 굿즈 330~5,940엔",
+      "summary_ko": "『죠죠의 기묘한 모험』 애니메이션 콜라보 카페예요. 명장면을 테마로 한 메뉴와 새로 그린 일러스트 굿즈가 나오고, 로손 티켓으로 예약하면 입장과 클리어 카드 특전을 우선으로 받아요.",
+      "summary_source": "https://jojo-portal.com/news/info/689/",
+      "ny_hours": "1/1·1/2 휴관",
+      "ny_hours_source": "https://jojo-portal.com/news/info/689/",
+      "id": "tokyo-jojo-cafe-parco-shibuya",
+      "title_ko": "죠죠의 기묘한 모험 The Animation CAFE BY PARCO vol.1 (시부야 PARCO)",
+      "area": "도쿄",
+      "region": "tokyo",
+      "venue": "THE GUEST CAFE BY PARCO 시부야 PARCO점 (시부야 PARCO 6층)",
+      "start": "2026-12-19",
+      "end": "2027-03-01",
+      "reservation": "사전 예약 우선 (로손 티켓 「노벨티 포함 카페 예약 정리권」 전자티켓 330엔, 선착순). 예약하면 티켓풍 박 클리어 카드(전 12종) 랜덤 1장. 전매분이 남으면 당일 좌석 정리권이 나올 수 있고, 전매가 매진되면 당일권은 없어요. 시부야 예약: https://l-tike.com/jojo_cafe01_tokyo/",
+      "map_query": "東京都渋谷区宇田川町15-1 渋谷PARCO",
+      "lat": 35.662212,
+      "lon": 139.699203,
+      "notes": "10:00~21:00 (푸드 L.O. 20:00 / 드링크 L.O. 20:30). 1/1·1/2 휴관. 전기(12/19~1/24) 예약은 12/6 12:00~, 후기(1/25~3/1)는 1/9 12:00~, 각 이용일 2일 전까지. vol.1은 『팬텀 블러드』『배틀 경향』『스타더스트 크루세이더스』에 『스틸 볼 런』을 더한 4작품. 메뉴 1품마다 오리지널 코스터 랜덤 1장. 사이드(티라미수·예언 수프)는 단품 주문 불가(푸드 또는 디저트와 함께). 이기 팬케이크는 각 회장 첫날~1/24(런천매트 포함), 바닐라 아이스 디저트는 1/25~종료일. 굿즈숍 병설(카페를 이용하지 않아도 이용 가능, 기본 자유 입장). 굿즈 2,200엔 이상이면 오리지널 쇼퍼 1장(1인 1장, 소진 시 종료). 일부 메뉴의 대형 POP는 가져갈 수 없고, 카레·수프용 오리지널 스푼은 굿즈숍에서 판매 예정. 카페 공식 사이트는 점검 중이라 자세한 내용은 공식 X와 로손 티켓을 보세요. 시부야점만 연말연시 일부 날짜(12/19·20·26~29, 1/3) 16:00까지 굿즈숍 사전 예약제(신청 시작 12/12 17:00, 페이지는 추후 안내). 16:00 이후는 기본 자유 입장. 당일 카페 이용객은 굿즈 예약 없이 우선 이용 가능.",
+      "evidence": [
+        {
+          "url": "https://jojo-portal.com/news/info/689/",
+          "tier": "official",
+          "quote": "「ジョジョの奇妙な冒険 The Animation CAFE BY PARCO vol.1」を、渋谷、心斎橋、名古屋各PARCOの「THE GUEST CAFE BY PARCO」3店舗にて、期間限定オープン 今回のvol.1は『ファントムブラッド』『戦闘潮流』『スターダストクルセイダース』に『スティール・ボール・ラン』を加えた4作品 本カフェのご利用は「ノベルティ付きカフェ予約整理券(電子チケット)」をお持ちのお客様を優先",
+          "checked": "2026-12-03"
+        },
+        {
+          "url": "https://x.com/THEGUEST_sby/status/2127963458511741364",
+          "tier": "official",
+          "quote": "カフェのご利用は「ノベルティ付きカフェ予約整理券【電子チケット】330円(税込)」をお持ちのお客様を優先でご案内いたします。 予約特典として「チケット風箔押しクリアカード（全12種）」をランダムで1枚 一般発売日（先着）：渋谷 2026/12/6(日) 12:00、心斎橋 2026/12/12(土) 12:00 ～各2日前まで",
+          "checked": "2026-12-03"
+        },
+        {
+          "url": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "tier": "official",
+          "quote": "「おまえは今まで食ったパンの枚数をおぼえているのか？」ローストビーフ ¥2,090 (税込) / 目覚めし柱の男たち ¥1,870 / THE WORLD 時を止める2色カレー ¥1,980 / ニョホ！ジャイロのアボガドチーズバーガー ¥1,980 / ボインゴの予言スープ ¥880",
+          "checked": "2026-12-03"
+        },
+        {
+          "url": "https://jojo-portal.com/news/info/689/",
+          "tier": "official",
+          "quote": "【東京・渋谷会場】 THE GUEST CAFE BY PARCO 渋谷PARCO店（渋谷PARCO 6F） 2026年12月19日（土）～ 2027年3月1日（月） ※1/1、1/2は休館 ＜営業時間＞ 10:00～21:00 （FOOD L.O. 20:00／DRINK L.O. 20:30）",
+          "checked": "2026-12-03"
+        },
+        {
+          "url": "https://x.com/THEGUEST_sby/status/2127976604953657739",
+          "tier": "official",
+          "quote": "渋谷PARCO店は、年末年始期間において混雑が予想されるため、一部日程をグッズショップ事前予約制 予約対象日程 12/19(土)、12/20(日)、12/26(土)、12/27(日)、12/28(月)、12/29(火)、1/3(日) 各日16:00まで 申込開始日 12/12(土)17:00～",
+          "checked": "2026-12-03"
+        }
+      ],
+      "thumb_small": "thumbs/774e81a486ed43c4.webp",
+      "image_fb": "gfb/774e81a486ed43c4.webp",
+      "image_local": "img/774e81a486ed43c4.webp"
+    },
+    {
+      "checked_date": "2026-12-03",
+      "verified_at": "2026-12-03",
+      "source_tier": "official",
+      "translation_check": true,
+      "added": "2026-12-03",
+      "lead_source": "이로하 12/3 저녁 제보 (공식 포털·카페 공식 X 확인)",
+      "title_ja": "ジョジョの奇妙な冒険 The Animation CAFE BY PARCO vol.1",
+      "category": "콜라보카페",
+      "official_url": "https://jojo-portal.com/news/info/689/",
+      "source_url": "https://x.com/THEGUEST_sby/status/2127962990758776962",
+      "copyright": "©荒木飛呂彦&LUCKY LAND COMMUNICATIONS/集英社・ジョジョの奇妙な冒険THE ANIMATION PROJECT",
+      "thumbnail": "https://jojo-portal.com/wp-content/uploads/2026/11/img_parco-jojocafe_1130_01-1.jpg",
+      "thumbnail_source": "https://jojo-portal.com/news/info/689/",
+      "gallery": [
+        {
+          "group": "공식 이미지",
+          "img": "https://jojo-portal.com/wp-content/uploads/2026/11/img_parco-jojocafe_1130_01-1.jpg",
+          "full": "https://jojo-portal.com/wp-content/uploads/2026/11/img_parco-jojocafe_1130_01-1.jpg",
+          "caption_ko": "키 비주얼",
+          "source": "https://jojo-portal.com/news/info/689/",
+          "img_fb": "gfb/774e81a486ed43c4.webp",
+          "img_local": "img/774e81a486ed43c4.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://jojo-portal.com/wp-content/uploads/2026/11/img_parco-jojocafe_1130_02-1.jpg",
+          "full": "https://jojo-portal.com/wp-content/uploads/2026/11/img_parco-jojocafe_1130_02-1.jpg",
+          "caption_ko": "새로 그린 일러스트",
+          "source": "https://jojo-portal.com/news/info/689/",
+          "img_fb": "gfb/63a177ccebff7d56.webp",
+          "img_local": "img/63a177ccebff7d56.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://jojo-portal.com/wp-content/uploads/2026/11/img_parco-jojocafe_1130_03-1.jpg",
+          "full": "https://jojo-portal.com/wp-content/uploads/2026/11/img_parco-jojocafe_1130_03-1.jpg",
+          "caption_ko": "공식 안내 비주얼",
+          "source": "https://jojo-portal.com/news/info/689/",
+          "img_fb": "gfb/d3315424e10304e3.webp",
+          "img_local": "img/d3315424e10304e3.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://jojo-portal.com/wp-content/uploads/2026/11/img_parco-jojocafe_1130_04-1.jpg",
+          "full": "https://jojo-portal.com/wp-content/uploads/2026/11/img_parco-jojocafe_1130_04-1.jpg",
+          "caption_ko": "오리지널 굿즈 일부",
+          "source": "https://jojo-portal.com/news/info/689/",
+          "img_fb": "gfb/ab49198fe0b549ee.webp",
+          "img_local": "img/ab49198fe0b549ee.webp"
+        },
+        {
+          "group": "예약 안내 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgLT2Ia8AAKWZu.png?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgLT2Ia8AAKWZu.png?name=orig",
+          "caption_ko": "로손 티켓 예약 일정표",
+          "source": "https://x.com/THEGUEST_sby/status/2127963458511741364",
+          "img_fb": "gfb/50b8f4e99592440e.webp",
+          "img_local": "img/50b8f4e99592440e.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgMf16aUAEvDYj.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgMf16aUAEvDYj.jpg?name=orig",
+          "caption_ko": "「지금까지 먹은 빵의 개수를 기억하고 있나?」 로스트비프 2,090엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/dfe502560a28bfb1.webp",
+          "img_local": "img/dfe502560a28bfb1.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgMiY9bgAAbLjo.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgMiY9bgAAbLjo.jpg?name=orig",
+          "caption_ko": "깨어난 기둥의 남자들 ~돌가면 라이스와 세 전사의 멕시칸 어소트~ 1,870엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/64e0d96c6ba21ab1.webp",
+          "img_local": "img/64e0d96c6ba21ab1.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgMkx1bEAAhi5v.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgMkx1bEAAhi5v.jpg?name=orig",
+          "caption_ko": "THE WORLD 시간을 멈추는 2색 카레 1,980엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/5a400d1de674b43f.webp",
+          "img_local": "img/5a400d1de674b43f.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgMmQnbEAABL_F.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgMmQnbEAABL_F.jpg?name=orig",
+          "caption_ko": "뇨호! 자이로의 아보카도 치즈 버거 1,980엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/398230af198f961c.webp",
+          "img_local": "img/398230af198f961c.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgNoTFbMAAV7A6.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgNoTFbMAAV7A6.jpg?name=orig",
+          "caption_ko": "선라이트 옐로 오버드라이브 퐁당 쇼콜라 1,870엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/70699f7939d39b1b.webp",
+          "img_local": "img/70699f7939d39b1b.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgNp-1bMAE09sX.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgNp-1bMAE09sX.jpg?name=orig",
+          "caption_ko": "조셉과 시저의 이어받는 파문 파르페 1,870엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/de48c978ba2ea748.webp",
+          "img_local": "img/de48c978ba2ea748.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgNrmibYAAYcix.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgNrmibYAAYcix.jpg?name=orig",
+          "caption_ko": "이기(Iggy)의 사막풍 커피 팬케이크 1,870엔 (각 회장 첫날~1/24)",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/040ebf36bf3b4708.webp",
+          "img_local": "img/040ebf36bf3b4708.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgNttPa0AAC-qO.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgNttPa0AAC-qO.jpg?name=orig",
+          "caption_ko": "바닐라 아이스의 암흑 디저트 플레이트 1,650엔 (1/25~각 회장 종료일)",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/7ea4caf174314342.webp",
+          "img_local": "img/7ea4caf174314342.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgNviHa0AA2sqy.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgNviHa0AA2sqy.jpg?name=orig",
+          "caption_ko": "죠니의 우아한 일요일(슬로 선데이) 1,870엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/6b231f3888b9cff7.webp",
+          "img_local": "img/6b231f3888b9cff7.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgOZzYakAAP5Aw.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgOZzYakAAP5Aw.jpg?name=orig",
+          "caption_ko": "조나단의 북풍 상그리아(논알코올) 1,100엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/f4681d4268bfa908.webp",
+          "img_local": "img/f4681d4268bfa908.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgOblFa4AAiLyg.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgOblFa4AAiLyg.jpg?name=orig",
+          "caption_ko": "카즈의 생각을 그만둔 아이스 커피 990엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/e01da5328c494757.webp",
+          "img_local": "img/e01da5328c494757.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgOdPkbsAAbbju.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgOdPkbsAAbbju.jpg?name=orig",
+          "caption_ko": "카쿄인의 레로레로 크림소다 990엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/cf5ba3e3b3f39a5e.webp",
+          "img_local": "img/cf5ba3e3b3f39a5e.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgOe3GaAAAmlhV.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgOe3GaAAAmlhV.jpg?name=orig",
+          "caption_ko": "아브둘의 크로스파이어 허리케인 소다 990엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/f8183af61e7c313f.webp",
+          "img_local": "img/f8183af61e7c313f.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgOhWGbgAEd2lk.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgOhWGbgAEd2lk.jpg?name=orig",
+          "caption_ko": "디에고의 기분 상쾌 셰이크 1,210엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/25d9101e99678faa.webp",
+          "img_local": "img/25d9101e99678faa.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgPDyXbUAEcue5.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgPDyXbUAEcue5.jpg?name=orig",
+          "caption_ko": "여기는 만원이다 티라미수 1,100엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/a6c0f6c85d59299c.webp",
+          "img_local": "img/a6c0f6c85d59299c.webp"
+        },
+        {
+          "group": "콜라보 메뉴 (공식)",
+          "img": "https://pbs.twimg.com/media/HYgPFjka0AAxoBV.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYgPFjka0AAxoBV.jpg?name=orig",
+          "caption_ko": "보인고의 예언 수프 880엔",
+          "source": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "img_fb": "gfb/42a7d9ebc94c87ce.webp",
+          "img_local": "img/42a7d9ebc94c87ce.webp"
+        }
+      ],
+      "gallery_source": "https://jojo-portal.com/news/info/689/",
+      "gallery_note": "이미지는 죠죠 공식 포털 및 THE GUEST CAFE 공식 X 이미지예요(실제와 다를 수 있음)",
+      "price": "예약 정리권 330엔 + 메뉴 880~2,090엔 (세금 포함) · 굿즈 330~5,940엔",
+      "summary_ko": "『죠죠의 기묘한 모험』 애니메이션 콜라보 카페예요. 명장면을 테마로 한 메뉴와 새로 그린 일러스트 굿즈가 나오고, 로손 티켓으로 예약하면 입장과 클리어 카드 특전을 우선으로 받아요.",
+      "summary_source": "https://jojo-portal.com/news/info/689/",
+      "ny_hours": "1/1·1/2 휴관",
+      "ny_hours_source": "https://jojo-portal.com/news/info/689/",
+      "id": "osaka-jojo-cafe-parco-shinsaibashi",
+      "title_ko": "죠죠의 기묘한 모험 The Animation CAFE BY PARCO vol.1 (신사이바시 PARCO)",
+      "area": "오사카",
+      "region": "osaka",
+      "venue": "THE GUEST CAFE BY PARCO 신사이바시 PARCO점 (신사이바시 PARCO 6층)",
+      "start": "2026-12-24",
+      "end": "2027-02-23",
+      "reservation": "사전 예약 우선 (로손 티켓 「노벨티 포함 카페 예약 정리권」 전자티켓 330엔, 선착순). 예약하면 티켓풍 박 클리어 카드(전 12종) 랜덤 1장. 전매분이 남으면 당일 좌석 정리권이 나올 수 있고, 전매가 매진되면 당일권은 없어요. 신사이바시 예약: https://l-tike.com/jojo_cafe01_osaka/",
+      "map_query": "大阪府大阪市中央区心斎橋筋1丁目8-3 心斎橋PARCO",
+      "lat": 34.6745,
+      "lon": 135.5012,
+      "notes": "10:00~20:00 (푸드 L.O. 19:00 / 드링크 L.O. 19:30). 1/1·1/2 휴관. 전기(12/24~1/24) 예약은 12/12 12:00~, 후기(1/25~2/23)는 1/10 12:00~, 각 이용일 2일 전까지. vol.1은 『팬텀 블러드』『배틀 경향』『스타더스트 크루세이더스』에 『스틸 볼 런』을 더한 4작품. 메뉴 1품마다 오리지널 코스터 랜덤 1장. 사이드(티라미수·예언 수프)는 단품 주문 불가(푸드 또는 디저트와 함께). 이기 팬케이크는 각 회장 첫날~1/24(런천매트 포함), 바닐라 아이스 디저트는 1/25~종료일. 굿즈숍 병설(카페를 이용하지 않아도 이용 가능, 기본 자유 입장). 굿즈 2,200엔 이상이면 오리지널 쇼퍼 1장(1인 1장, 소진 시 종료). 일부 메뉴의 대형 POP는 가져갈 수 없고, 카레·수프용 오리지널 스푼은 굿즈숍에서 판매 예정. 카페 공식 사이트는 점검 중이라 자세한 내용은 공식 X와 로손 티켓을 보세요.",
+      "evidence": [
+        {
+          "url": "https://jojo-portal.com/news/info/689/",
+          "tier": "official",
+          "quote": "「ジョジョの奇妙な冒険 The Animation CAFE BY PARCO vol.1」を、渋谷、心斎橋、名古屋各PARCOの「THE GUEST CAFE BY PARCO」3店舗にて、期間限定オープン 今回のvol.1は『ファントムブラッド』『戦闘潮流』『スターダストクルセイダース』に『スティール・ボール・ラン』を加えた4作品 本カフェのご利用は「ノベルティ付きカフェ予約整理券(電子チケット)」をお持ちのお客様を優先",
+          "checked": "2026-12-03"
+        },
+        {
+          "url": "https://x.com/THEGUEST_sby/status/2127963458511741364",
+          "tier": "official",
+          "quote": "カフェのご利用は「ノベルティ付きカフェ予約整理券【電子チケット】330円(税込)」をお持ちのお客様を優先でご案内いたします。 予約特典として「チケット風箔押しクリアカード（全12種）」をランダムで1枚 一般発売日（先着）：渋谷 2026/12/6(日) 12:00、心斎橋 2026/12/12(土) 12:00 ～各2日前まで",
+          "checked": "2026-12-03"
+        },
+        {
+          "url": "https://x.com/THEGUEST_sby/status/2127964716375130330",
+          "tier": "official",
+          "quote": "「おまえは今まで食ったパンの枚数をおぼえているのか？」ローストビーフ ¥2,090 (税込) / 目覚めし柱の男たち ¥1,870 / THE WORLD 時を止める2色カレー ¥1,980 / ニョホ！ジャイロのアボガドチーズバーガー ¥1,980 / ボインゴの予言スープ ¥880",
+          "checked": "2026-12-03"
+        },
+        {
+          "url": "https://jojo-portal.com/news/info/689/",
+          "tier": "official",
+          "quote": "【大阪・心斎橋会場】 THE GUEST CAFE BY PARCO 心斎橋PARCO店（心斎橋PARCO 6F） 2026年12月24日（木）～ 2027年2月23日 (火祝) ※1/1、1/2は休館 <営業時間> 10:00～20:00 （FOOD L.O. 19:00、DRINK L.O. 19:30）",
+          "checked": "2026-12-03"
+        }
+      ],
+      "thumb_small": "thumbs/774e81a486ed43c4.webp",
+      "image_fb": "gfb/774e81a486ed43c4.webp",
+      "image_local": "img/774e81a486ed43c4.webp"
     }
   ]
 }
