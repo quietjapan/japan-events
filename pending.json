@@ -562,7 +562,7 @@
       "official_url": "https://peachpit2525.jp/",
       "source_url": "https://peachpit2525.jp/",
       "checked_date": "2026-11-21",
-      "pending_reason": "공식 사이트 뉴스에 아직 시부야 GRAND FINALE 개요 미게재 (2026-11-21, collabo-cafe.com 대조 단서)",
+      "pending_reason": "공식 사이트 뉴스에 아직 시부야 GRAND FINALE 개요 미게재 (2026-11-21, collabo-cafe.com 대조 단서) [12/3 재확인: 공식 뉴스에 시부야 GRAND FINALE 여전히 미게재]",
       "translation_check": true
     },
     {
@@ -623,21 +623,6 @@
       "lon": 139.7712
     },
     {
-      "title_ko": "코도모노 오모차 POP UP STORE in 로프트 vol.2",
-      "title_ja": "こどものおもちゃ POP UP STORE in ロフト vol.2",
-      "category": "팝업스토어",
-      "area": "도쿄",
-      "region": "tokyo",
-      "start": "2026-12-04",
-      "end": null,
-      "official_url": "https://x.com/AMNIBUS",
-      "source_url": "https://collabo-cafe.com/events/collabo/kodocha-muffler-jacket-popup-loft-vol2-2026/",
-      "pending_reason": "개최 로프트 점포·점포별 기간 후일 공지(주최 AMNIBUS), 보류 (2026-11-24, collabo-cafe.com 대조 단서)",
-      "checked_date": "2026-11-24",
-      "lead_source": "collabo-cafe.com 대조",
-      "translation_check": true
-    },
-    {
       "title_ko": "반지의 제왕 25주년 POP-UP STORE (캐널시티 하카타)",
       "title_ja": "ロード・オブ・ザ・リング ポップアップストア",
       "category": "팝업스토어",
@@ -680,7 +665,7 @@
       "end": "2027-01-11",
       "official_url": "https://www.igport-onlinestore.com/pages/shingeki_saikyou202611",
       "source_url": "https://www.igport-onlinestore.com/pages/shingeki_saikyou202611",
-      "pending_reason": "IG Port 공식 특설 페이지 본문에 기간·회장 텍스트 없음(이미지/JS). 11/30 속보 예정 (2026-11-25)"
+      "pending_reason": "IG Port 공식 특설 페이지 본문에 기간·회장 텍스트 없음(이미지/JS). 11/30 속보 예정 (2026-11-25) [12/3 재확인: IG Port 공식 스토어 403]"
     },
     {
       "checked_date": "2026-11-25",
@@ -1052,6 +1037,81 @@
       "official_url": "https://pomeranianmochi.com/",
       "source_url": "https://x.com/PomeranianMochi",
       "pending_reason": "공식 사이트 본문에 카페 기간·회장 텍스트 미취득(공식 X만, 롯폰기 12/7~12/18) (2026-12-01, collabo-cafe.com 대조 단서)"
+    },
+    {
+      "title_ko": "지로리 POP UP STORE (후쿠오카)",
+      "title_ja": "ジロリ ポップアップストア in 福岡",
+      "category": "팝업스토어",
+      "area": "후쿠오카",
+      "region": "fukuoka",
+      "start": "2026-12-03",
+      "end": "2026-12-14",
+      "official_url": "https://x.com/jirori_official",
+      "source_url": "https://collabo-cafe.com/events/collabo/jirori-hunter-hunter-bleach-gintama-reborn-haikyuu-heroaca-golden-kamuy-jujutsu-kaisen-boukyaku-battery-chainsaw-man-kaiju-no8-sakamoto-days-frieren-keroro-gunsou-pop-up-store-fukuoka-2026/",
+      "pending_reason": "기간·회장이 공식 X 게시물에만 있고 공식 웹페이지 원문 미확인 (2026-12-03, collabo-cafe.com 대조 단서)",
+      "checked_date": "2026-12-03",
+      "lead_source": "collabo-cafe.com 대조",
+      "translation_check": true
+    },
+    {
+      "title_ko": "골든 카무이 PLAZA (타워레코드 시부야점·아베노 로프트)",
+      "title_ja": "ゴールデンカムイPLAZA",
+      "category": "팝업스토어",
+      "area": "도쿄",
+      "region": "tokyo",
+      "start": "2026-12-29",
+      "end": "2027-02-18",
+      "official_url": "https://x.com/kamuy_PLAZA",
+      "source_url": "https://collabo-cafe.com/events/collabo/goldenkamuy-plaza-popup-sapporo-shibuya-abeno-2026-2027/",
+      "pending_reason": "회장별 기간이 공식 X에만 있고 공식 웹페이지 원문 미확인 (2026-12-03, collabo-cafe.com 대조 단서)",
+      "checked_date": "2026-12-03",
+      "lead_source": "collabo-cafe.com 대조",
+      "translation_check": true
+    },
+    {
+      "title_ko": "마법의 자매 룰룻릴리 「모아·완스모아」 POP UP STORE in 로프트 (우메다 로프트부터 순회)",
+      "title_ja": "魔法の姉妹ルルットリリィ POP UP STORE in ロフト",
+      "category": "팝업스토어",
+      "area": "오사카",
+      "region": "osaka",
+      "start": "2026-12-25",
+      "end": "2027-04-29",
+      "official_url": "https://luluttolilly.com/",
+      "source_url": "https://collabo-cafe.com/events/collabo/luluttolilly-moa-wansumoa-popup-loft-2026/",
+      "pending_reason": "공식 사이트 본문에 로프트 회장·기간 텍스트 미취득(공식 X만) (2026-12-03, collabo-cafe.com 대조 단서)",
+      "checked_date": "2026-12-03",
+      "lead_source": "collabo-cafe.com 대조",
+      "translation_check": true
+    },
+    {
+      "title_ko": "꿈빛 파티시엘 POP UP STORE in 로프트 (전국 4곳)",
+      "title_ja": "夢色パティシエール POP UP STORE in ロフト",
+      "category": "팝업스토어",
+      "area": "도쿄",
+      "region": "tokyo",
+      "start": "2026-12-12",
+      "end": "2027-01-11",
+      "official_url": "https://x.com/AMNIBUS",
+      "source_url": "https://collabo-cafe.com/events/collabo/yumepati-pop-up-store-loft-2026/",
+      "pending_reason": "점포·기간이 주최 AMNIBUS X 이미지에만 있고 공식 웹페이지 미확인 (2026-12-03, collabo-cafe.com 대조 단서)",
+      "checked_date": "2026-12-03",
+      "lead_source": "collabo-cafe.com 대조",
+      "translation_check": true
+    },
+    {
+      "title_ko": "도베와 노라 POP UP STORE ~개가 준 다정한 세계로~ (하카타 등 5도시 순회)",
+      "title_ja": "ドベとノラ POP UP STORE ～犬がくれた優しい世界へ。～",
+      "category": "팝업스토어",
+      "area": "후쿠오카",
+      "region": "fukuoka",
+      "start": "2026-12-02",
+      "end": "2027-02-07",
+      "official_url": "https://store.kadokawa.co.jp/shop/e/eti0807/",
+      "source_url": "https://collabo-cafe.com/events/collabo/dobe-to-nora-yasashii-sekai-popup-store-5venues-2026/",
+      "pending_reason": "KADOKAWA 공식 스토어 페이지 본문(JS)에서 회장·기간 텍스트 미취득 (2026-12-03, collabo-cafe.com 대조 단서)",
+      "checked_date": "2026-12-03",
+      "lead_source": "collabo-cafe.com 대조",
+      "translation_check": true
     }
   ],
   "base_date": "2026-11-30"

@@ -1286,6 +1286,28 @@
       "lat": 34.703846,
       "lon": 135.499634,
       "source": "https://kusuriya-hihocafe.ltr-online.com/lp/kusuriya-hihocafe-s019 (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "あみあみ秋葉原フィギュアタワー店",
+        "아미아미 아키하바라 피규어 타워점",
+        "東京都千代田区外神田1-15-3"
+      ],
+      "address": "東京都千代田区外神田1-15-3",
+      "lat": 35.69801,
+      "lon": 139.77142,
+      "source": "http://realstore.amiami.jp/shop/shop2.html (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "新宿マーケットスペース",
+        "신주쿠 마켓 스페이스",
+        "JR新宿駅中央東口"
+      ],
+      "address": "東京都新宿区新宿3-38-1 (JR新宿駅中央東口改札外)",
+      "lat": 35.69178,
+      "lon": 139.70077,
+      "source": "https://eeo.today/pr/shinepost-shinjuku/ (JR 신주쿠역 GSI 주소검색)"
     }
   ]
 }
