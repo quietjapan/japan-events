@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "range": [
-    "2026-11-26",
-    "2026-12-02"
+    "2026-11-27",
+    "2026-12-03"
   ],
   "metric": "open_detail(자세히 열람) 이벤트 수, 메인 사이트·본인 접속 제외",
   "items": [
@@ -10,8 +10,8 @@
       "match": "conan-diner",
       "title_ko": "명탐정 코난 다이너 (상설 콜라보 레스토랑)",
       "region": "tokyo",
-      "opens": 22,
-      "users": 13
+      "opens": 17,
+      "users": 11
     },
     {
       "match": "하이큐!! 네무라세타이 3 (가챠)",
@@ -24,14 +24,7 @@
       "match": "fukuoka-jujutsu-world-crossstore",
       "title_ko": "JUJUTSU KAISEN WORLD 하카타 (주술회전)",
       "region": "fukuoka",
-      "opens": 3,
-      "users": 1
-    },
-    {
-      "match": "MAPPA EXPO 15주년",
-      "title_ko": "MAPPA EXPO 15주년",
-      "region": "tokyo",
-      "opens": 3,
+      "opens": 4,
       "users": 1
     },
     {
@@ -40,6 +33,20 @@
       "region": "tokyo",
       "opens": 2,
       "users": 2
+    },
+    {
+      "match": "chiikawa-park-xmas-2026",
+      "title_ko": "치이카와 파크 크리스마스 (이케부쿠로 선샤인시티)",
+      "region": "tokyo",
+      "opens": 2,
+      "users": 2
+    },
+    {
+      "match": "tokyo-ginpachi3z-popup-tvtokyo-honpo-tokyo",
+      "title_ko": "3학년 Z반 긴파치 선생 POP UP SHOP (테레토 혼포 도쿄역점)",
+      "region": "tokyo",
+      "opens": 1,
+      "users": 1
     },
     {
       "match": "tokyo-yumeiro-patissiere-popup-yurakucho-marui",
@@ -56,22 +63,8 @@
       "users": 1
     },
     {
-      "match": "kuji-harrypotter6",
-      "title_ko": "이치방쿠지 해리 포터 ～Welcome to Hogwarts～",
-      "region": "all",
-      "opens": 1,
-      "users": 1
-    },
-    {
       "match": "tokyo-frieren-winter-journey-boxcafe",
       "title_ko": "장송의 프리렌 Cafe ~Winter Journey~ (신주쿠)",
-      "region": "tokyo",
-      "opens": 1,
-      "users": 1
-    },
-    {
-      "match": "jujutsu-yomiuriland-2026",
-      "title_ko": "주술회전 「사멸회유」 × 요미우리랜드·HANA·BIYORI 콜라보",
       "region": "tokyo",
       "opens": 1,
       "users": 1
@@ -91,16 +84,9 @@
       "users": 1
     },
     {
-      "match": "chiikawa-park-xmas-2026",
-      "title_ko": "치이카와 파크 크리스마스 (이케부쿠로 선샤인시티)",
+      "match": "tokyo-shugochara-20th-genga-ten-solamachi",
+      "title_ko": "캐릭캐릭 체인지(しゅごキャラ！) 20주년 기념 원화전 ~The Unlocked Sparkle~ (도쿄 소라마치)",
       "region": "tokyo",
-      "opens": 1,
-      "users": 1
-    },
-    {
-      "match": "all-gacha-harrypotter-wand-collection-ps",
-      "title_ko": "해리 포터 마법 지팡이 컬렉션 ~해리 포터와 마법사의 돌~ (가챠)",
-      "region": "all",
       "opens": 1,
       "users": 1
     },

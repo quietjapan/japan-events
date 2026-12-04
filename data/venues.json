@@ -1330,6 +1330,36 @@
       "lat": 33.59042,
       "lon": 130.398895,
       "source": "https://x.com/jirori_official/status/2128136630884270537 (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "YURAKUCHO MUSEUM",
+        "유라쿠초 뮤지엄"
+      ],
+      "address": "東京都千代田区丸の内3-5-1",
+      "lat": 35.676849,
+      "lon": 139.76387,
+      "source": "https://uo10.jp/outline/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "きゃらドリ!! 秋葉原店",
+        "캬라도리!! 아키하바라점"
+      ],
+      "address": "東京都千代田区外神田4-3-10 シャトンビル1F",
+      "lat": 35.700531,
+      "lon": 139.772095,
+      "source": "https://charadri.com/event/theghostintheshell2701 (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "きゃらドリ!! 大阪日本橋店",
+        "캬라도리!! 오사카 닛폰바시점"
+      ],
+      "address": "大阪府大阪市浪速区日本橋西1-1-18 安田西ビル1F",
+      "lat": 34.660892,
+      "lon": 135.504166,
+      "source": "https://charadri.com/event/theghostintheshell2701 (GSI 주소검색)"
     }
   ]
 }
