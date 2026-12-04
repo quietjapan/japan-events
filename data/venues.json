@@ -1360,6 +1360,19 @@
       "lat": 34.660892,
       "lon": 135.504166,
       "source": "https://charadri.com/event/theghostintheshell2701 (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "なんばCITY",
+        "난바 CITY",
+        "난바시티",
+        "POP UP NEXT",
+        "ポップアップネクスト"
+      ],
+      "address": "大阪府大阪市中央区難波5-1-60 なんばCITY",
+      "lat": 34.664921,
+      "lon": 135.501114,
+      "source": "https://www.nippon-animation.co.jp/news/event/20614/ (GSI 주소검색)"
     }
   ]
 }

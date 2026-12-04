@@ -16491,33 +16491,45 @@
       "ny_hours_source": "https://ao-eva.exhibit.jp/outline/osaka/"
     },
     {
-      "reservation": "",
-      "price": "",
-      "notes": "",
-      "checked_date": "2026-10-26",
+      "reservation": "불필요",
+      "price": "굿즈 440~2,200엔 (세금 포함)",
+      "notes": "10:00~21:00, 최종일(12/20)은 20:00까지. 도쿄(10/23~11/5, 종료)·오사카 난바 로프트(11/19~12/3, 종료)에 이은 순회 3번째 회장. 라인업 일부(산리오 공식, 세금 포함): 인형 전 6종 각 2,200엔, 아크릴 스탠드 키홀더 랜덤 전 12종 990엔, 아크릴 클립 전 6종 각 880엔, 캔뱃지 랜덤 전 6종 550엔, 다이컷 스티커 전 14종 각 440엔, 4컷 카드 랜덤 전 12종 440엔. 통판도 운영 중(하피폽 공식).",
+      "checked_date": "2026-12-04",
       "source_tier": "official",
-      "verified_at": "2026-10-26",
+      "verified_at": "2026-12-04",
       "title_ko": "뿌요뿌요 × 하피단V POPUP STORE (후쿠오카)",
-      "title_ja": "ぷよぷよxはぴだんぶい POPUP STORE",
+      "title_ja": "ぷよぷよ×はぴだんぶい POPUP STORE",
       "category": "팝업스토어",
       "area": "후쿠오카",
       "region": "fukuoka",
-      "venue": "라라포트 후쿠오카 로프트 (2F)",
+      "venue": "라라포트 후쿠오카 로프트 특설회장 (라라포트 후쿠오카 2층)",
       "start": "2026-12-10",
       "end": "2026-12-20",
       "official_url": "https://hapi-pop.com/PH/",
       "map_query": "福岡県福岡市博多区那珂6-23-1",
       "thumbnail": "https://hapi-pop.com/PH/assets/images/mainimg_pc.png",
       "image_fit": "contain",
-      "summary_ko": "「뿌요뿌요」와 산리오 남자아이 유닛 「하피단V」(포차코·턱시도샘 등) 콜라보 굿즈 팝업이에요. 도쿄→오사카→후쿠오카 순으로 순회해요.",
-      "source_url": "https://hapi-pop.com/PH/",
-      "summary_source": "https://hapi-pop.com/PH/",
+      "summary_ko": "「뿌요뿌요」와 산리오 남자아이 유닛 「하피단V」(포차코·턱시도샘 등) 콜라보 굿즈 팝업이에요. 도쿄·오사카에 이어 후쿠오카 라라포트 로프트에서 열려요.",
+      "source_url": "https://puyo.sega.jp/portal/topics/event/20261013_009106/",
+      "summary_source": "https://puyo.sega.jp/portal/topics/event/20261013_009106/",
       "evidence": [
+        {
+          "url": "https://puyo.sega.jp/portal/topics/event/20261013_009106/",
+          "tier": "official",
+          "quote": "ららぽーと福岡ロフト ららぽーと福岡 2F 開催期間 2026年12月10日（木）～20日（日） 営業時間 10時～21時 ※最終日は20時閉場",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.sanrio.co.jp/news/spots/hv-puyopuyo-pop-up-20261015/",
+          "tier": "official",
+          "quote": "開催場所 ららぽーと福岡ロフト特設会場 （福岡県福岡市博多区那珂6-23-1 ららぽーと福岡2F） 開催期間 12月10日（木）〜12月20日（日） 開催時間 10:00～21:00 ※最終日は20:00まで ぬいぐるみ（全6種） 各2,200円 アクリルスタンドキーホルダー（全12種・ランダム） 990円 ダイカットステッカー（全14種） 各440円",
+          "checked": "2026-12-04"
+        },
         {
           "url": "https://hapi-pop.com/PH/",
           "tier": "official",
-          "quote": "東京 2026年10月23日(金)〜11月5日(木) 東京駅一番街 東京キャラクターストリートB1F G階段下ワゴン 大阪 2026年11月19日(木)〜12月3日(木) なんばロフト なんばパークス 5F 福岡 2026年12月10日(木)〜12月20日(日) ららぽーと福岡ロフト ららぽーと福岡 2F",
-          "checked": "2026-10-26"
+          "quote": "福岡 2026年12月10日(木)〜12月20日(日) ららぽーと福岡ロフト ららぽーと福岡 2F",
+          "checked": "2026-12-04"
         }
       ],
       "thumbnail_source": "https://hapi-pop.com/PH/",
@@ -16527,7 +16539,40 @@
       "image_local": "img/7029fe24369eb14f.webp",
       "added": "2026-10-26",
       "lat": 33.56498,
-      "lon": 130.43869
+      "lon": 130.43869,
+      "id": "fukuoka-puyo-hapidanvui-popup-lalaport-loft",
+      "copyright": "©SEGA ©'26 SANRIO CO., LTD. APPR. NO. L672655",
+      "gallery": [
+        {
+          "group": "공식 이미지",
+          "img": "https://hapi-pop.com/PH/assets/images/mainimg_pc.png",
+          "full": "https://hapi-pop.com/PH/assets/images/mainimg_pc.png",
+          "caption_ko": "키 비주얼",
+          "source": "https://hapi-pop.com/PH/",
+          "img_fb": "gfb/7029fe24369eb14f.webp",
+          "img_local": "img/7029fe24369eb14f.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://hapi-pop.com/PH/assets/images/lineup_pc.png",
+          "full": "https://hapi-pop.com/PH/assets/images/lineup_pc.png",
+          "caption_ko": "상품 라인업",
+          "source": "https://hapi-pop.com/PH/",
+          "img_fb": "gfb/7629b1337d1c0f5e.webp",
+          "img_local": "img/7629b1337d1c0f5e.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://puyo.sega.jp/portal/upload_images/event_261013_01_01.webp",
+          "full": "https://puyo.sega.jp/portal/upload_images/event_261013_01_01.webp",
+          "caption_ko": "콜라보 비주얼",
+          "source": "https://puyo.sega.jp/portal/topics/event/20261013_009106/",
+          "img_fb": "gfb/6852cef77621f111.webp",
+          "img_local": "img/6852cef77621f111.webp"
+        }
+      ],
+      "gallery_source": "https://hapi-pop.com/PH/",
+      "gallery_note": "이미지는 하피폽·뿌요뿌요 공식 이미지예요(실제와 다를 수 있음)"
     },
     {
       "title_ko": "원피스 「원피의 열매」 제27해전 (가챠)",
@@ -29410,8 +29455,8 @@
       "image_local": "img/e25ed154e0cc5cca.webp"
     },
     {
-      "checked_date": "2026-11-23",
-      "verified_at": "2026-11-23",
+      "checked_date": "2026-12-04",
+      "verified_at": "2026-12-04",
       "source_tier": "official",
       "translation_check": true,
       "added": "2026-11-23",
@@ -29425,11 +29470,11 @@
       "venue": "신주쿠 마루이 아넥스 6층 캘린더리움6",
       "start": "2026-12-04",
       "end": "2026-12-20",
-      "reservation": "",
+      "reservation": "12/4·12/5는 사전 추첨 입장권 우선. 12/4는 12:00경부터 정리권 없이 자유 입장 예정(혼잡 시 입장 규제·정리권, 시각은 앞뒤될 수 있음. 상품 확보를 약속하지 않음)",
       "price": "",
       "official_url": "https://jujutsukaisen.jp/news/20261116_01.php",
       "source_url": "https://www.0101.co.jp/405/info/index.html?contents_id=1215",
-      "notes": "평일 11:00~19:00, 토·일 10:30~19:00. 네온 테마 새 일러스트(이타도리·마키·하카리·키라라·히구루마) 굿즈. 입장 방법은 매장 홈페이지에서 추후 안내. 이후 하카타 마루이(12/26~1/10)·난바 마루이(2027/1/22~31) 순회",
+      "notes": "평일 11:00~19:00, 토·일 10:30~19:00. 네온 테마 새 일러스트(이타도리·마키·하카리·키라라·히구루마) 굿즈와 미니캐릭터 신작, 구매 특전 있음. 12/4(금)·12/5(토)는 사전 추첨 입장권이 우선(접수 11/20 12:00~11/23 23:59, 이미 종료). 12/4는 마루이 공식 X 기준 12:00경부터 정리권 없이 자유 입장 예정. 이후 하카타 마루이(12/26~1/10)·난바 마루이(2027/1/22~31) 순회. 가격은 공식에서 확인하지 못함.",
       "map_query": "東京都新宿区新宿3-1-26",
       "summary_ko": "『주술회전』 사멸회유 네온 시리즈 새 일러스트 굿즈 팝업이에요. 신주쿠를 시작으로 하카타·난바 마루이를 돌아요.",
       "summary_source": "https://jujutsukaisen.jp/news/20261116_01.php",
@@ -29440,19 +29485,71 @@
         {
           "url": "https://jujutsukaisen.jp/news/20261116_01.php",
           "tier": "official",
-          "quote": "◆開催日程 新宿マルイアネックス：12/4(金)～12/20(日) 博多マルイ：12/26(土)～1/10(日) なんばマルイ：27/1/22(金)～1/31(日)",
-          "checked": "2026-11-23"
+          "quote": "◆開催日程 新宿マルイアネックス：12/4(金)～12/20(日) 博多マルイ：12/26(土)～1/10(日) なんばマルイ：27/1/22(金)～1/31(日) 大好評『ネオンシリーズ』より、描き下ろしイラストを使用した新作グッズが多数登場予定！ また、ミニキャラシリーズの新グッズ販売や、購入特典などお楽しみ企画をご用意！",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://x.com/marui_shinjuku/status/2128681541555703983",
+          "tier": "official",
+          "quote": "＜フリー入場について＞ 本日12/4(金)12時～を予定しております。 事前抽選入場チケットをお持ちのお客様は優先でご入場いただけます。 ※混雑状況により、入場規制や整理券を配布いたします。※お時間が前後する場合がございます。 ※商品の確保をお約束するものではございません。",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://x.com/marui_shinjuku/status/2123604876605501910",
+          "tier": "official",
+          "quote": "12/4(金)、12/5(土)の事前予約(抽選)のお申込みがまもなくスタートいたします。 期間：11/20(金) 12:00～11/23(月・祝) 23:59分まで",
+          "checked": "2026-12-04"
         }
       ],
       "lat": 35.6901,
       "lon": 139.706,
       "thumb_small": "thumbs/30c387e88343cd26.webp",
       "image_fb": "gfb/30c387e88343cd26.webp",
-      "image_local": "img/30c387e88343cd26.webp"
+      "image_local": "img/30c387e88343cd26.webp",
+      "gallery": [
+        {
+          "group": "공식 이미지",
+          "img": "https://jujutsukaisen.jp/news/images/20261116_01_01.jpg",
+          "full": "https://jujutsukaisen.jp/news/images/20261116_01_01.jpg",
+          "caption_ko": "키 비주얼",
+          "source": "https://jujutsukaisen.jp/news/20261116_01.php",
+          "img_fb": "gfb/30c387e88343cd26.webp",
+          "img_local": "img/30c387e88343cd26.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://jujutsukaisen.jp/news/images/20261116_01_02.jpg",
+          "full": "https://jujutsukaisen.jp/news/images/20261116_01_02.jpg",
+          "caption_ko": "공식 안내 비주얼",
+          "source": "https://jujutsukaisen.jp/news/20261116_01.php",
+          "img_fb": "gfb/2ca6cb8b609ae4a0.webp",
+          "img_local": "img/2ca6cb8b609ae4a0.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://jujutsukaisen.jp/news/images/20261116_01_03.jpg",
+          "full": "https://jujutsukaisen.jp/news/images/20261116_01_03.jpg",
+          "caption_ko": "공식 안내 비주얼",
+          "source": "https://jujutsukaisen.jp/news/20261116_01.php",
+          "img_fb": "gfb/4129856c05c76462.webp",
+          "img_local": "img/4129856c05c76462.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://pbs.twimg.com/media/HYckaJMa8AE72Sd.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYckaJMa8AE72Sd.jpg?name=orig",
+          "caption_ko": "네온 컬렉션 신규 일러스트",
+          "source": "https://x.com/animejujutsu/status/2128655532819099910",
+          "img_fb": "gfb/8c2bcb96a9c0a202.webp",
+          "img_local": "img/8c2bcb96a9c0a202.webp"
+        }
+      ],
+      "gallery_source": "https://jujutsukaisen.jp/news/20261116_01.php",
+      "gallery_note": "이미지는 주술회전 애니 공식 사이트·공식 X 이미지예요(실제와 다를 수 있음)"
     },
     {
-      "checked_date": "2026-11-23",
-      "verified_at": "2026-11-23",
+      "checked_date": "2026-12-04",
+      "verified_at": "2026-12-04",
       "source_tier": "official",
       "translation_check": true,
       "added": "2026-11-23",
@@ -29470,7 +29567,7 @@
       "price": "",
       "official_url": "https://jujutsukaisen.jp/news/20261116_01.php",
       "source_url": "https://www.0101.co.jp/405/info/index.html?contents_id=1215",
-      "notes": "네온 테마 새 일러스트(이타도리·마키·하카리·키라라·히구루마) 굿즈. 입장 방법은 매장 홈페이지에서 추후 안내. 신주쿠(12/4~20)에 이은 순회 2번째 회장",
+      "notes": "네온 테마 새 일러스트(이타도리·마키·하카리·키라라·히구루마) 굿즈와 미니캐릭터 신작, 구매 특전 있음. 입장 방법은 매장 홈페이지에서 안내. 신주쿠(12/4~20)에 이은 순회 2번째 회장. 가격은 공식에서 확인하지 못함.",
       "map_query": "福岡県福岡市博多区博多駅中央街9-1",
       "summary_ko": "『주술회전』 사멸회유 네온 시리즈 새 일러스트 굿즈 팝업이에요. 신주쿠에 이어 하카타 마루이에서 열려요.",
       "summary_source": "https://jujutsukaisen.jp/news/20261116_01.php",
@@ -29481,15 +29578,55 @@
         {
           "url": "https://jujutsukaisen.jp/news/20261116_01.php",
           "tier": "official",
-          "quote": "◆開催日程 新宿マルイアネックス：12/4(金)～12/20(日) 博多マルイ：12/26(土)～1/10(日) なんばマルイ：27/1/22(金)～1/31(日)",
-          "checked": "2026-11-23"
+          "quote": "◆開催日程 新宿マルイアネックス：12/4(金)～12/20(日) 博多マルイ：12/26(土)～1/10(日) なんばマルイ：27/1/22(金)～1/31(日) 大好評『ネオンシリーズ』より、描き下ろしイラストを使用した新作グッズが多数登場予定！ また、ミニキャラシリーズの新グッズ販売や、購入特典などお楽しみ企画をご用意！",
+          "checked": "2026-12-04"
         }
       ],
       "lat": 33.58884,
       "lon": 130.419357,
       "thumb_small": "thumbs/30c387e88343cd26.webp",
       "image_fb": "gfb/30c387e88343cd26.webp",
-      "image_local": "img/30c387e88343cd26.webp"
+      "image_local": "img/30c387e88343cd26.webp",
+      "gallery": [
+        {
+          "group": "공식 이미지",
+          "img": "https://jujutsukaisen.jp/news/images/20261116_01_01.jpg",
+          "full": "https://jujutsukaisen.jp/news/images/20261116_01_01.jpg",
+          "caption_ko": "키 비주얼",
+          "source": "https://jujutsukaisen.jp/news/20261116_01.php",
+          "img_fb": "gfb/30c387e88343cd26.webp",
+          "img_local": "img/30c387e88343cd26.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://jujutsukaisen.jp/news/images/20261116_01_02.jpg",
+          "full": "https://jujutsukaisen.jp/news/images/20261116_01_02.jpg",
+          "caption_ko": "공식 안내 비주얼",
+          "source": "https://jujutsukaisen.jp/news/20261116_01.php",
+          "img_fb": "gfb/2ca6cb8b609ae4a0.webp",
+          "img_local": "img/2ca6cb8b609ae4a0.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://jujutsukaisen.jp/news/images/20261116_01_03.jpg",
+          "full": "https://jujutsukaisen.jp/news/images/20261116_01_03.jpg",
+          "caption_ko": "공식 안내 비주얼",
+          "source": "https://jujutsukaisen.jp/news/20261116_01.php",
+          "img_fb": "gfb/4129856c05c76462.webp",
+          "img_local": "img/4129856c05c76462.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://pbs.twimg.com/media/HYckaJMa8AE72Sd.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYckaJMa8AE72Sd.jpg?name=orig",
+          "caption_ko": "네온 컬렉션 신규 일러스트",
+          "source": "https://x.com/animejujutsu/status/2128655532819099910",
+          "img_fb": "gfb/8c2bcb96a9c0a202.webp",
+          "img_local": "img/8c2bcb96a9c0a202.webp"
+        }
+      ],
+      "gallery_source": "https://jujutsukaisen.jp/news/20261116_01.php",
+      "gallery_note": "이미지는 주술회전 애니 공식 사이트·공식 X 이미지예요(실제와 다를 수 있음)"
     },
     {
       "checked_date": "2026-11-23",
@@ -42974,6 +43111,357 @@
       "thumb_small": "thumbs/f4b5b133f0763d83.webp",
       "image_fb": "gfb/f4b5b133f0763d83.webp",
       "image_local": "img/f4b5b133f0763d83.webp"
+    },
+    {
+      "id": "osaka-jjk-neon-collection-namba-marui",
+      "title_ko": "주술회전 사멸회유 네온 컬렉션 POP UP SHOP (난바 마루이)",
+      "title_ja": "アニメ『呪術廻戦』死滅回游 ネオンコレクション POP UP SHOP in OIOI",
+      "category": "팝업스토어",
+      "area": "오사카",
+      "region": "osaka",
+      "venue": "난바 마루이 5층 이벤트 스페이스",
+      "start": "2027-01-22",
+      "end": "2027-01-31",
+      "official_url": "https://jujutsukaisen.jp/news/20261116_01.php",
+      "source_url": "https://www.0101.co.jp/405/info/index.html?contents_id=1215",
+      "checked_date": "2026-12-04",
+      "translation_check": true,
+      "map_query": "大阪府大阪市中央区難波3-8-9",
+      "lat": 34.6655,
+      "lon": 135.5008,
+      "verified_at": "2026-12-04",
+      "source_tier": "official",
+      "added": "2026-12-04",
+      "lead_source": "이로하 12/4 저녁 제보 (pending 재확인 후 게시)",
+      "reservation": "",
+      "price": "",
+      "copyright": "©芥見下々／集英社・呪術廻戦製作委員会",
+      "thumbnail": "https://jujutsukaisen.jp/news/images/20261116_01_01.jpg",
+      "thumbnail_source": "https://jujutsukaisen.jp/news/20261116_01.php",
+      "summary_ko": "『주술회전』 사멸회유 네온 시리즈 새 일러스트 굿즈 팝업이에요. 신주쿠·하카타에 이어 난바 마루이에서 열려요.",
+      "summary_source": "https://jujutsukaisen.jp/news/20261116_01.php",
+      "notes": "네온 테마 새 일러스트(이타도리·마키·하카리·키라라·히구루마) 굿즈와 미니캐릭터 신작, 구매 특전 있음. 입장 방법은 매장 홈페이지에서 안내. 순회 3번째 회장(신주쿠 12/4~20, 하카타 12/26~1/10). 가격은 공식에서 확인하지 못함.",
+      "gallery": [
+        {
+          "group": "공식 이미지",
+          "img": "https://jujutsukaisen.jp/news/images/20261116_01_01.jpg",
+          "full": "https://jujutsukaisen.jp/news/images/20261116_01_01.jpg",
+          "caption_ko": "키 비주얼",
+          "source": "https://jujutsukaisen.jp/news/20261116_01.php",
+          "img_fb": "gfb/30c387e88343cd26.webp",
+          "img_local": "img/30c387e88343cd26.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://jujutsukaisen.jp/news/images/20261116_01_02.jpg",
+          "full": "https://jujutsukaisen.jp/news/images/20261116_01_02.jpg",
+          "caption_ko": "공식 안내 비주얼",
+          "source": "https://jujutsukaisen.jp/news/20261116_01.php",
+          "img_fb": "gfb/2ca6cb8b609ae4a0.webp",
+          "img_local": "img/2ca6cb8b609ae4a0.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://jujutsukaisen.jp/news/images/20261116_01_03.jpg",
+          "full": "https://jujutsukaisen.jp/news/images/20261116_01_03.jpg",
+          "caption_ko": "공식 안내 비주얼",
+          "source": "https://jujutsukaisen.jp/news/20261116_01.php",
+          "img_fb": "gfb/4129856c05c76462.webp",
+          "img_local": "img/4129856c05c76462.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://pbs.twimg.com/media/HYckaJMa8AE72Sd.jpg?name=orig",
+          "full": "https://pbs.twimg.com/media/HYckaJMa8AE72Sd.jpg?name=orig",
+          "caption_ko": "네온 컬렉션 신규 일러스트",
+          "source": "https://x.com/animejujutsu/status/2128655532819099910",
+          "img_fb": "gfb/8c2bcb96a9c0a202.webp",
+          "img_local": "img/8c2bcb96a9c0a202.webp"
+        }
+      ],
+      "gallery_source": "https://jujutsukaisen.jp/news/20261116_01.php",
+      "gallery_note": "이미지는 주술회전 애니 공식 사이트·공식 X 이미지예요(실제와 다를 수 있음)",
+      "evidence": [
+        {
+          "url": "https://jujutsukaisen.jp/news/20261116_01.php",
+          "tier": "official",
+          "quote": "◆開催日程 新宿マルイアネックス：12/4(金)～12/20(日) 博多マルイ：12/26(土)～1/10(日) なんばマルイ：27/1/22(金)～1/31(日) 大好評『ネオンシリーズ』より、描き下ろしイラストを使用した新作グッズが多数登場予定！ また、ミニキャラシリーズの新グッズ販売や、購入特典などお楽しみ企画をご用意！",
+          "checked": "2026-12-04"
+        }
+      ],
+      "thumb_small": "thumbs/30c387e88343cd26.webp",
+      "image_fb": "gfb/30c387e88343cd26.webp",
+      "image_local": "img/30c387e88343cd26.webp"
+    },
+    {
+      "checked_date": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "source_tier": "official",
+      "translation_check": true,
+      "added": "2026-12-04",
+      "lead_source": "이로하 12/4 저녁 제보 (공식 확인)",
+      "id": "tokyo-osomatsu-popup-medicos-shinjuku",
+      "title_ko": "TV 애니 「오소마츠 상」 POP UP SHOP (MEDICOS SHOP 신주쿠)",
+      "title_ja": "TVアニメ「おそ松さん」POP UP SHOP",
+      "category": "팝업스토어",
+      "area": "도쿄",
+      "region": "tokyo",
+      "venue": "MEDICOS SHOP 신주쿠 (신주쿠 마루이 아넥스 2층)",
+      "start": "2026-12-01",
+      "end": "2026-12-14",
+      "reservation": "불필요 (전 일정 자유 입장 예정, 혼잡 시 정리권)",
+      "price": "관련 상품 1,000엔(세금 포함)마다 특전 클리어 카드 1장 · 3,000엔마다 회장 한정 일러스트 카드 1장",
+      "official_url": "https://www.medicos-e.net/newsdetail/osomatsusan_2026/",
+      "source_url": "https://www.medicos-e.net/newsdetail/osomatsusan_2026/",
+      "map_query": "東京都新宿区新宿3-1-26 新宿マルイアネックス",
+      "lat": 35.6901,
+      "lon": 139.706,
+      "notes": "전 일정 자유 입장 예정. 혼잡하면 정리권 등 입장 제한이 있을 수 있고, 그때는 메디코스 종합 X(@medicos_et_02)에서 안내해요. 「속박 남친(束縛彼氏)」 테마 새로 그린 일러스트 굿즈·등신대 패널. 1인 1회계 품목당 5개(BOX는 5BOX, 랜덤 단품은 종류 수×5개)까지. 관련 상품 1,000엔(세금 포함)마다 특전 클리어 카드 전 6종 랜덤 1장, 3,000엔마다 회장 한정 일러스트 카드 1장(소진 시 종료, 그림은 고를 수 없음). 회장 한정 OSMO 스탬프는 기간 중 회장 전용 단말에서 직접 만들어야 해요. 사후 통판은 MEDICOS ONLINE SHOP에서 예정(클리어 카드 특전 포함, 상세는 추후). 코스프레 복장은 입장 거절될 수 있어요. 【정정】공식 고지 이미지에서 도쿄·오사카 회장 한정 특전 그림이 바뀌어 있었어요. 올바른 배부는 도쿄 A그림, 오사카 B그림. 12/1~12/2에 A그림을 받아 B그림으로 교환하고 싶으면 메디코스 문의(접수 12/2~2027/1/24, 평일 10:00~17:00, 제목 「TVアニメ「おそ松さん」会場限定特典交換について」, 영수증 사진 첨부).",
+      "summary_ko": "『오소마츠 상』 팝업이에요. 「속박 남친」 테마로 새로 그린 여섯 쌍둥이 일러스트 굿즈와 등신대 패널이 있고, 사면 클리어 카드 특전을 줘요.",
+      "summary_source": "https://www.medicos-e.net/newsdetail/osomatsusan_2026/",
+      "thumbnail": "https://www.medicos-e.net/wp-content/uploads/2026/11/KV.jpg",
+      "thumbnail_source": "https://www.medicos-e.net/newsdetail/osomatsusan_2026/",
+      "copyright": "©赤塚不二夫／おそ松さん製作委員会",
+      "gallery": [
+        {
+          "group": "공식 이미지",
+          "img": "https://www.medicos-e.net/wp-content/uploads/2026/11/KV.jpg",
+          "full": "https://www.medicos-e.net/wp-content/uploads/2026/11/KV.jpg",
+          "caption_ko": "키 비주얼 (속박 남친 테마 새로 그린 일러스트)",
+          "source": "https://www.medicos-e.net/newsdetail/osomatsusan_2026/",
+          "img_fb": "gfb/198fce488fdcbf5c.webp",
+          "img_local": "img/198fce488fdcbf5c.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.medicos-e.net/wp-content/uploads/2026/11/374daf55ec1415d962636d03d5460d0e.jpg",
+          "full": "https://www.medicos-e.net/wp-content/uploads/2026/11/374daf55ec1415d962636d03d5460d0e.jpg",
+          "caption_ko": "오리지널 굿즈",
+          "source": "https://www.medicos-e.net/newsdetail/osomatsusan_2026/",
+          "img_fb": "gfb/5bd1e647a8ecb18e.webp",
+          "img_local": "img/5bd1e647a8ecb18e.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://www.medicos-e.net/wp-content/uploads/2026/11/102f181f9aa7ed549a2a1e222252fa5b.jpg",
+          "full": "https://www.medicos-e.net/wp-content/uploads/2026/11/102f181f9aa7ed549a2a1e222252fa5b.jpg",
+          "caption_ko": "OSMO 스탬프 (회장 한정)",
+          "source": "https://www.medicos-e.net/newsdetail/osomatsusan_2026/",
+          "img_fb": "gfb/ce4aa92e7c923e3a.webp",
+          "img_local": "img/ce4aa92e7c923e3a.webp"
+        },
+        {
+          "group": "구매 특전 (공식)",
+          "img": "https://www.medicos-e.net/wp-content/uploads/2026/11/7e6eaab3c19f74d2d013a93ad6f2069b.jpg",
+          "full": "https://www.medicos-e.net/wp-content/uploads/2026/11/7e6eaab3c19f74d2d013a93ad6f2069b.jpg",
+          "caption_ko": "특전 클리어 카드 (전 6종 랜덤, 1,000엔마다 1장)",
+          "source": "https://www.medicos-e.net/newsdetail/osomatsusan_2026/",
+          "img_fb": "gfb/94677cd8720918d5.webp",
+          "img_local": "img/94677cd8720918d5.webp"
+        },
+        {
+          "group": "구매 특전 (공식)",
+          "img": "https://www.medicos-e.net/wp-content/uploads/2026/11/06620b2ddc30941dd979046f50bbc73e.jpg",
+          "full": "https://www.medicos-e.net/wp-content/uploads/2026/11/06620b2ddc30941dd979046f50bbc73e.jpg",
+          "caption_ko": "회장 한정 특전 일러스트 카드 (3,000엔마다 1장. 고지 이미지의 도쿄/오사카 그림이 바뀌어 있었음. 올바른 배부는 도쿄 A그림·오사카 B그림)",
+          "source": "https://www.medicos-e.net/newsdetail/osomatsusan_2026/",
+          "img_fb": "gfb/3126adc3b0f2b4a9.webp",
+          "img_local": "img/3126adc3b0f2b4a9.webp"
+        }
+      ],
+      "gallery_source": "https://www.medicos-e.net/newsdetail/osomatsusan_2026/",
+      "gallery_note": "이미지는 메디코스 공식 페이지 이미지예요(실제와 다를 수 있음)",
+      "evidence": [
+        {
+          "url": "https://www.medicos-e.net/newsdetail/osomatsusan_2026/",
+          "tier": "official",
+          "quote": "＜東京会場＞【開催期間】2026年12月1日(火)～2026年12月14日(月)【開催場所】MEDICOS SHOP新宿（新宿マルイ アネックス2F） ＜大阪会場＞【開催期間】2027年1月16日(土)～2027年1月24日(日)【開催場所】アベノラクバス（あべの Hoop） 期間中、TVアニメ「おそ松さん」関連商品を1,000円（税込）お買い上げごとに特典クリアカード（全6種）をランダムで1枚プレゼント",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.medicos-e.net/newsdetail/osomatsusan_2026/",
+          "tier": "official",
+          "quote": "［お詫びとお知らせ］告知画像において、東京会場限定特典と大阪会場限定特典の絵柄が入れ替わった状態で掲載してしまっていた 【誤】東京会場配布：B絵柄 大阪会場配布：A絵柄 【正】東京会場配布：A絵柄 大阪会場配布：B絵柄 お問い合わせ受付期間 2026年12月2日（水）～2027年1月24日(日) 交換対象となるご購入日 2026年12月1日（火）～2026年12月2日（水）",
+          "checked": "2026-12-04"
+        }
+      ],
+      "thumb_small": "thumbs/198fce488fdcbf5c.webp",
+      "image_fb": "gfb/198fce488fdcbf5c.webp",
+      "image_local": "img/198fce488fdcbf5c.webp"
+    },
+    {
+      "checked_date": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "source_tier": "official",
+      "translation_check": true,
+      "added": "2026-12-04",
+      "lead_source": "이로하 12/4 저녁 제보 (공식 확인)",
+      "id": "osaka-osomatsu-popup-abeno-rakubasu",
+      "title_ko": "TV 애니 「오소마츠 상」 POP UP SHOP (아베노 라쿠바스)",
+      "title_ja": "TVアニメ「おそ松さん」POP UP SHOP",
+      "category": "팝업스토어",
+      "area": "오사카",
+      "region": "osaka",
+      "venue": "아베노 라쿠바스 (아베노 Hoop)",
+      "start": "2027-01-16",
+      "end": "2027-01-24",
+      "reservation": "확인되지 않음 (아베노 라쿠바스 특설 페이지 순차 공개)",
+      "price": "관련 상품 1,000엔(세금 포함)마다 특전 클리어 카드 1장 · 3,000엔마다 회장 한정 일러스트 카드 1장",
+      "official_url": "https://www.medicos-e.net/newsdetail/osomatsusan_2026/",
+      "source_url": "https://www.medicos-e.net/newsdetail/osomatsusan_2026/",
+      "map_query": "あべのHoop アベノラクバス",
+      "lat": 34.6451,
+      "lon": 135.5137,
+      "notes": "입장 방법은 아베노 라쿠바스 특설 페이지에서 안내(순차 공개). 「속박 남친(束縛彼氏)」 테마 새로 그린 일러스트 굿즈·등신대 패널. 1인 1회계 품목당 5개(BOX는 5BOX, 랜덤 단품은 종류 수×5개)까지. 관련 상품 1,000엔(세금 포함)마다 특전 클리어 카드 전 6종 랜덤 1장, 3,000엔마다 회장 한정 일러스트 카드 1장(소진 시 종료, 그림은 고를 수 없음). 회장 한정 OSMO 스탬프는 기간 중 회장 전용 단말에서 직접 만들어야 해요. 사후 통판은 MEDICOS ONLINE SHOP에서 예정(클리어 카드 특전 포함, 상세는 추후). 코스프레 복장은 입장 거절될 수 있어요. 【정정】공식 고지 이미지에서 도쿄·오사카 회장 한정 특전 그림이 바뀌어 있었어요. 올바른 배부는 도쿄 A그림, 오사카 B그림. 12/1~12/2에 A그림을 받아 B그림으로 교환하고 싶으면 메디코스 문의(접수 12/2~2027/1/24, 평일 10:00~17:00, 제목 「TVアニメ「おそ松さん」会場限定特典交換について」, 영수증 사진 첨부).",
+      "summary_ko": "『오소마츠 상』 팝업 오사카 회장이에요. 「속박 남친」 테마로 새로 그린 여섯 쌍둥이 일러스트 굿즈와 등신대 패널이 있고, 사면 클리어 카드 특전을 줘요.",
+      "summary_source": "https://www.medicos-e.net/newsdetail/osomatsusan_2026/",
+      "thumbnail": "https://www.medicos-e.net/wp-content/uploads/2026/11/KV.jpg",
+      "thumbnail_source": "https://www.medicos-e.net/newsdetail/osomatsusan_2026/",
+      "copyright": "©赤塚不二夫／おそ松さん製作委員会",
+      "gallery": [
+        {
+          "group": "공식 이미지",
+          "img": "https://www.medicos-e.net/wp-content/uploads/2026/11/KV.jpg",
+          "full": "https://www.medicos-e.net/wp-content/uploads/2026/11/KV.jpg",
+          "caption_ko": "키 비주얼 (속박 남친 테마 새로 그린 일러스트)",
+          "source": "https://www.medicos-e.net/newsdetail/osomatsusan_2026/",
+          "img_fb": "gfb/198fce488fdcbf5c.webp",
+          "img_local": "img/198fce488fdcbf5c.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.medicos-e.net/wp-content/uploads/2026/11/374daf55ec1415d962636d03d5460d0e.jpg",
+          "full": "https://www.medicos-e.net/wp-content/uploads/2026/11/374daf55ec1415d962636d03d5460d0e.jpg",
+          "caption_ko": "오리지널 굿즈",
+          "source": "https://www.medicos-e.net/newsdetail/osomatsusan_2026/",
+          "img_fb": "gfb/5bd1e647a8ecb18e.webp",
+          "img_local": "img/5bd1e647a8ecb18e.webp"
+        },
+        {
+          "group": "공식 이미지",
+          "img": "https://www.medicos-e.net/wp-content/uploads/2026/11/102f181f9aa7ed549a2a1e222252fa5b.jpg",
+          "full": "https://www.medicos-e.net/wp-content/uploads/2026/11/102f181f9aa7ed549a2a1e222252fa5b.jpg",
+          "caption_ko": "OSMO 스탬프 (회장 한정)",
+          "source": "https://www.medicos-e.net/newsdetail/osomatsusan_2026/",
+          "img_fb": "gfb/ce4aa92e7c923e3a.webp",
+          "img_local": "img/ce4aa92e7c923e3a.webp"
+        },
+        {
+          "group": "구매 특전 (공식)",
+          "img": "https://www.medicos-e.net/wp-content/uploads/2026/11/7e6eaab3c19f74d2d013a93ad6f2069b.jpg",
+          "full": "https://www.medicos-e.net/wp-content/uploads/2026/11/7e6eaab3c19f74d2d013a93ad6f2069b.jpg",
+          "caption_ko": "특전 클리어 카드 (전 6종 랜덤, 1,000엔마다 1장)",
+          "source": "https://www.medicos-e.net/newsdetail/osomatsusan_2026/",
+          "img_fb": "gfb/94677cd8720918d5.webp",
+          "img_local": "img/94677cd8720918d5.webp"
+        },
+        {
+          "group": "구매 특전 (공식)",
+          "img": "https://www.medicos-e.net/wp-content/uploads/2026/11/06620b2ddc30941dd979046f50bbc73e.jpg",
+          "full": "https://www.medicos-e.net/wp-content/uploads/2026/11/06620b2ddc30941dd979046f50bbc73e.jpg",
+          "caption_ko": "회장 한정 특전 일러스트 카드 (3,000엔마다 1장. 고지 이미지의 도쿄/오사카 그림이 바뀌어 있었음. 올바른 배부는 도쿄 A그림·오사카 B그림)",
+          "source": "https://www.medicos-e.net/newsdetail/osomatsusan_2026/",
+          "img_fb": "gfb/3126adc3b0f2b4a9.webp",
+          "img_local": "img/3126adc3b0f2b4a9.webp"
+        }
+      ],
+      "gallery_source": "https://www.medicos-e.net/newsdetail/osomatsusan_2026/",
+      "gallery_note": "이미지는 메디코스 공식 페이지 이미지예요(실제와 다를 수 있음)",
+      "evidence": [
+        {
+          "url": "https://www.medicos-e.net/newsdetail/osomatsusan_2026/",
+          "tier": "official",
+          "quote": "＜東京会場＞【開催期間】2026年12月1日(火)～2026年12月14日(月)【開催場所】MEDICOS SHOP新宿（新宿マルイ アネックス2F） ＜大阪会場＞【開催期間】2027年1月16日(土)～2027年1月24日(日)【開催場所】アベノラクバス（あべの Hoop） 期間中、TVアニメ「おそ松さん」関連商品を1,000円（税込）お買い上げごとに特典クリアカード（全6種）をランダムで1枚プレゼント",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.medicos-e.net/newsdetail/osomatsusan_2026/",
+          "tier": "official",
+          "quote": "［お詫びとお知らせ］告知画像において、東京会場限定特典と大阪会場限定特典の絵柄が入れ替わった状態で掲載してしまっていた 【誤】東京会場配布：B絵柄 大阪会場配布：A絵柄 【正】東京会場配布：A絵柄 大阪会場配布：B絵柄 お問い合わせ受付期間 2026年12月2日（水）～2027年1月24日(日) 交換対象となるご購入日 2026年12月1日（火）～2026年12月2日（水）",
+          "checked": "2026-12-04"
+        }
+      ],
+      "thumb_small": "thumbs/198fce488fdcbf5c.webp",
+      "image_fb": "gfb/198fce488fdcbf5c.webp",
+      "image_local": "img/198fce488fdcbf5c.webp"
+    },
+    {
+      "checked_date": "2026-12-04",
+      "verified_at": "2026-12-04",
+      "source_tier": "official",
+      "translation_check": true,
+      "added": "2026-12-04",
+      "lead_source": "이로하 12/4 저녁 제보 (공식 확인)",
+      "id": "osaka-kojikoji-xmas-party-popup-namba-city",
+      "title_ko": "코지코지 Xmas Party POP UP SHOP (난바 CITY)",
+      "title_ja": "コジコジ Xmas Party POP UP SHOP",
+      "category": "팝업스토어",
+      "area": "오사카",
+      "region": "osaka",
+      "venue": "난바 CITY 본관 지하 1층 POP UP NEXT",
+      "start": "2026-12-02",
+      "end": "2026-12-23",
+      "reservation": "불필요",
+      "price": "2,000엔(세금 포함) 이상 구매 시 오리지널 포스트카드 1장 (1회계 1장, 소진 시 종료)",
+      "official_url": "https://www.nippon-animation.co.jp/news/event/20614/",
+      "source_url": "https://cojicoji.site/news/002863.html",
+      "map_query": "大阪府大阪市中央区難波5-1-60 なんばCITY",
+      "lat": 34.664921,
+      "lon": 135.501114,
+      "notes": "11:00~21:00 (예고 없이 바뀔 수 있음). 『치비 마루코 짱』·『코지코지』 관련 상품을 팔아요. 2,000엔(세금 포함) 이상 사면 오리지널 포스트카드를 1회계에 1장 줘요(소진 시 종료).",
+      "summary_ko": "난바 CITY에서 열리는 『코지코지』 크리스마스 팝업이에요. 치비 마루코 짱·코지코지 상품을 팔고, 2,000엔 이상 사면 오리지널 포스트카드를 한 장 줘요.",
+      "summary_source": "https://www.nippon-animation.co.jp/news/event/20614/",
+      "thumbnail": "https://cojicoji.site/news/images/cojixmas_namba_KV2_1200.jpg",
+      "thumbnail_source": "https://cojicoji.site/news/002863.html",
+      "copyright": "©さくらプロダクション / 日本アニメーション",
+      "gallery": [
+        {
+          "group": "공식 이미지",
+          "img": "https://cojicoji.site/news/images/cojixmas_namba_KV2_1200.jpg",
+          "full": "https://cojicoji.site/news/images/cojixmas_namba_KV2_1200.jpg",
+          "caption_ko": "키 비주얼",
+          "source": "https://cojicoji.site/news/002863.html",
+          "img_fb": "gfb/dcf0eaef051d5b5b.webp",
+          "img_local": "img/dcf0eaef051d5b5b.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://cojicoji.site/news/images/cojixmas_namba_lineup_1200.jpg",
+          "full": "https://cojicoji.site/news/images/cojixmas_namba_lineup_1200.jpg",
+          "caption_ko": "상품 라인업",
+          "source": "https://cojicoji.site/news/002863.html",
+          "img_fb": "gfb/be03e6f6d732bb2f.webp",
+          "img_local": "img/be03e6f6d732bb2f.webp"
+        },
+        {
+          "group": "구매 특전 (공식)",
+          "img": "https://cojicoji.site/news/images/cojixmas_namba_nov_1200.jpg",
+          "full": "https://cojicoji.site/news/images/cojixmas_namba_nov_1200.jpg",
+          "caption_ko": "구매 특전 오리지널 포스트카드 (2,000엔 이상, 1회계 1장)",
+          "source": "https://cojicoji.site/news/002863.html",
+          "img_fb": "gfb/3c4a39f9b055a050.webp",
+          "img_local": "img/3c4a39f9b055a050.webp"
+        }
+      ],
+      "gallery_source": "https://cojicoji.site/news/002863.html",
+      "gallery_note": "이미지는 코지코지 공식 사이트 이미지예요(실제와 다를 수 있음)",
+      "evidence": [
+        {
+          "url": "https://www.nippon-animation.co.jp/news/event/20614/",
+          "tier": "official",
+          "quote": "期間 2026年12月2日（水）～12月23日（水） 会場 なんばCITY 本館地下1F POP UP NEXT 営業時間 11:00〜21:00 税込2,000円以上お買い上げのお客様に、オリジナルポストカードを1枚プレゼントいたします。※1会計につき1枚のお渡しとなります。 同ショップでは、『ちびまる子ちゃん』や『コジコジ』の関連商品を多数取り揃えて販売いたします。",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://cojicoji.site/news/002863.html",
+          "tier": "official",
+          "quote": "©さくらプロダクション / 日本アニメーション",
+          "checked": "2026-12-04"
+        }
+      ],
+      "thumb_small": "thumbs/dcf0eaef051d5b5b.webp",
+      "image_fb": "gfb/dcf0eaef051d5b5b.webp",
+      "image_local": "img/dcf0eaef051d5b5b.webp"
     }
   ]
 }
