@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "range": [
-    "2026-11-27",
-    "2026-12-03"
+    "2026-11-28",
+    "2026-12-04"
   ],
   "metric": "open_detail(자세히 열람) 이벤트 수, 메인 사이트·본인 접속 제외",
   "items": [
@@ -10,20 +10,20 @@
       "match": "conan-diner",
       "title_ko": "명탐정 코난 다이너 (상설 콜라보 레스토랑)",
       "region": "tokyo",
-      "opens": 17,
-      "users": 11
-    },
-    {
-      "match": "하이큐!! 네무라세타이 3 (가챠)",
-      "title_ko": "하이큐!! 네무라세타이 3 (가챠)",
-      "region": "all",
-      "opens": 5,
-      "users": 2
+      "opens": 18,
+      "users": 12
     },
     {
       "match": "fukuoka-jujutsu-world-crossstore",
       "title_ko": "JUJUTSU KAISEN WORLD 하카타 (주술회전)",
       "region": "fukuoka",
+      "opens": 4,
+      "users": 1
+    },
+    {
+      "match": "하이큐!! 네무라세타이 3 (가챠)",
+      "title_ko": "하이큐!! 네무라세타이 3 (가챠)",
+      "region": "all",
       "opens": 4,
       "users": 1
     },
@@ -49,6 +49,13 @@
       "users": 1
     },
     {
+      "match": "tokyo-jujutsu-sunshine-city-prince-hotel",
+      "title_ko": "TV애니 『주술회전』 × 선샤인시티 프린스호텔",
+      "region": "tokyo",
+      "opens": 1,
+      "users": 1
+    },
+    {
       "match": "tokyo-yumeiro-patissiere-popup-yurakucho-marui",
       "title_ko": "꿈빛 파티시엘 POP UP SHOP in 마루이 (유라쿠초)",
       "region": "tokyo",
@@ -58,6 +65,20 @@
     {
       "match": "tokyo-lovelive-sunshine-popup-hmv-shibuya",
       "title_ko": "러브라이브! 선샤인!!×HMV POP UP SHOP (HMV&BOOKS 시부야)",
+      "region": "tokyo",
+      "opens": 1,
+      "users": 1
+    },
+    {
+      "match": "osaka-saiki-psychic-diner",
+      "title_ko": "사이키 쿠스오의 재난 콜라보 카페 「ΨCHIC DINER」 (오사카)",
+      "region": "osaka",
+      "opens": 1,
+      "users": 1
+    },
+    {
+      "match": "jujutsu-kanketsuten-shinjuku",
+      "title_ko": "아쿠타미 게게 『주술회전』 완결전 (신주쿠)",
       "region": "tokyo",
       "opens": 1,
       "users": 1
@@ -84,15 +105,8 @@
       "users": 1
     },
     {
-      "match": "tokyo-shugochara-20th-genga-ten-solamachi",
-      "title_ko": "캐릭캐릭 체인지(しゅごキャラ！) 20주년 기념 원화전 ~The Unlocked Sparkle~ (도쿄 소라마치)",
-      "region": "tokyo",
-      "opens": 1,
-      "users": 1
-    },
-    {
-      "match": "tokyo-hinatazaka46-cafe-shinjuku-dishup",
-      "title_ko": "히나타자카46 CAFE 2026 (신주쿠 DISH UP)",
+      "match": "tokyo-chiikawa-clinic-tokyoeki",
+      "title_ko": "치이카와 클리닉 (도쿄역 일번가 이치방 플라자)",
       "region": "tokyo",
       "opens": 1,
       "users": 1

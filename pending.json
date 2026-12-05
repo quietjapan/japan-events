@@ -1133,6 +1133,37 @@
       "official_url": "https://games.parco.jp/news/detail/?id=166",
       "pending_reason": "PARCO GAMES 공식 페이지 504로 원문 미확인 (2026-12-04, collabo-cafe.com 대조 단서)",
       "checked_date": "2026-12-04"
+    },
+    {
+      "id": "pend-rilakkuma-kimetsu-popup-osaka-lucua",
+      "title_ko": "리락쿠마 × 귀멸의 칼날 POP UP SHOP (루쿠아 사우스)",
+      "title_ja": "アニメ「リラックマ」×アニメ「鬼滅の刃」POP UP SHOP",
+      "category": "팝업스토어",
+      "area": "오사카",
+      "region": "osaka",
+      "venue": "루쿠아 사우스 11층 SUKI PLACE",
+      "start": "2027-02-19",
+      "end": "2027-02-28",
+      "official_url": "https://rilakkuma-anime.com/rilakkuma-kimetsu/",
+      "pending_reason": "공식 확인 완료(회장·기간). 2027년 2월 이후 시작 회기라 시기 되면 게시, 입장 방법은 공식 「後日公開予定」 (2026-12-05, collabo-cafe.com 대조 단서)",
+      "checked_date": "2026-12-05"
+    },
+    {
+      "id": "pend-rilakkuma-kimetsu-popup-hakata-marui",
+      "title_ko": "리락쿠마 × 귀멸의 칼날 POP UP SHOP (하카타 마루이)",
+      "title_ja": "アニメ「リラックマ」×アニメ「鬼滅の刃」POP UP SHOP",
+      "category": "팝업스토어",
+      "area": "후쿠오카",
+      "region": "fukuoka",
+      "venue": "하카타 마루이 5층 이벤트 스페이스",
+      "start": "2027-03-20",
+      "end": "2027-03-28",
+      "official_url": "https://rilakkuma-anime.com/rilakkuma-kimetsu/",
+      "pending_reason": "공식 확인 완료(회장·기간). 2027년 2월 이후 시작 회기라 시기 되면 게시, 입장 방법은 공식 「後日公開予定」 (2026-12-05, collabo-cafe.com 대조 단서)",
+      "checked_date": "2026-12-05",
+      "map_query": "福岡県福岡市博多区博多駅中央街9-1",
+      "lat": 33.58884,
+      "lon": 130.419357
     }
   ],
   "base_date": "2026-11-30"
