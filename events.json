@@ -26946,8 +26946,8 @@
       "image_local": "img/eb513aa193fc7830.webp"
     },
     {
-      "checked_date": "2026-11-20",
-      "verified_at": "2026-11-20",
+      "checked_date": "2026-12-05",
+      "verified_at": "2026-12-05",
       "source_tier": "official",
       "added": "2026-11-20",
       "id": "tokyo-takahashi-kazuki-yugioh-artworks-exhibition",
@@ -26964,9 +26964,9 @@
       "reservation": "필요 (이플러스 티켓, 입장 회차 지정 · 일본 휴대전화 인증 필요)",
       "price": "일반 2,200엔 · 중고생 1,400엔 · 초등학생 900엔 · 굿즈 포함권 3,900엔 (수량 한정, 모두 세금 포함)",
       "official_url": "https://t-kazuki-ten.com/",
-      "source_url": "https://t-kazuki-ten.com/",
+      "source_url": "https://t-kazuki-ten.com/ticket/",
       "summary_source": "https://t-kazuki-ten.com/",
-      "notes": "10:00~20:00 (최종 입장 30분 전), 회기 중 무휴. 전기·후기 있음(판매 굿즈는 동일). 회장 옆 CREATIVE MUSEUM TOKYO CAFE에서 테마 카페 동기간 운영(완전 일시 예약제, 전시 티켓 없어도 이용 가능): https://t-kazuki-ten-cafe.ltr-online.com/",
+      "notes": "10:00~20:00 (최종 입장 30분 전), 회기 중 무휴. 전기(12/12~1/17)·후기(1/18~2/21)가 있고 전시 내용·내장자 특전·판매 굿즈는 같아요. 일시 지정제(이플러스, 회원 등록에 일본 휴대전화 인증 필요). 2026년 12월분(12/12~12/31)은 추첨 판매, 나머지는 선착순(후기 선착순은 12/26 10:00부터). 내장자 특전은 「나의 턴!! 더블 스티커」(전 7종 랜덤, 약 59×86mm, 유료 입장·초대권 1명당 1장. 무료 동반 미취학 아동·개호자에게는 없음). 미취학 아동은 18세 이상 보호자 1명당 1명, 개호자는 장애인 수첩+티켓 소지자 1명당 1명이 무료 동반 가능. 회장 옆 CREATIVE MUSEUM TOKYO CAFE에서 테마 카페 동기간 운영(완전 일시 예약제, 전시 티켓 없어도 이용 가능): https://t-kazuki-ten-cafe.ltr-online.com/",
       "summary_ko": "『유희왕』 원작자 다카하시 카즈키의 원화전이에요. 원화 전시와 회장 한정 굿즈, 옆 카페의 테마 메뉴를 즐길 수 있어요.",
       "thumbnail": "https://t-kazuki-ten.com/wp-content/uploads/2026/08/0d4521f6cc8ffc193819f774e4b14549.jpg",
       "thumbnail_source": "https://t-kazuki-ten.com/",
@@ -26974,21 +26974,46 @@
         {
           "url": "https://t-kazuki-ten.com/",
           "tier": "official",
-          "quote": "会期 2026年12月12日(土)～2027年2月21日(日) ※会期中無休 会場 CREATIVE MUSEUM TOKYO",
-          "checked": "2026-11-20"
+          "quote": "会期 2026年12月12日(土)～2027年2月21日(日) ※会期中無休 会場 CREATIVE MUSEUM TOKYO 【住所】〒104-0031 東京都中央区京橋1-7-1 TODA BUILDING 6F 開場時間 10:00~20:00 ※最終入場は閉場30分前まで オレのターン!!ダブルステッカー（全7種・ランダム配付） ※入場チケットまたは招待券で本展にご入場の方1名につき1点お渡しします。 ©高橋和希 スタジオ・ダイス／集英社",
+          "checked": "2026-12-05"
         },
         {
           "url": "https://t-kazuki-ten.com/ticket/",
           "tier": "official",
-          "quote": "チケット料金 一般 2,200円 中学・高校生 1,400円 小学生 900円 グッズ付（数量限定） 3,900円 ※料金はすべて税込",
-          "checked": "2026-11-20"
+          "quote": "チケット料金 一般 2,200円 中学・高校生 1,400円 小学生 900円 グッズ付（数量限定） 3,900円 ※料金はすべて税込 チケットはイープラスにてお求めいただけます。イープラスの会員登録時には電話番号認証が可能な日本の携帯電話が必要です。 チケットの販売方法を「前期」・「後期」の2期に分けて設定しております。また「前期」のうち2026年12月分については、抽選販売を行います。",
+          "checked": "2026-12-05"
         }
       ],
       "lead_source": "collabo-cafe.com 대조",
       "lat": 35.67905,
       "lon": 139.77174,
       "thumb_small": "thumbs/aafadb022586932f.webp",
-      "image_local": "img/aafadb022586932f.webp"
+      "image_local": "img/aafadb022586932f.webp",
+      "translation_check": true,
+      "copyright": "©高橋和希 スタジオ・ダ이스／集英社",
+      "gallery": [
+        {
+          "group": "공식 이미지",
+          "img": "https://t-kazuki-ten.com/wp-content/uploads/2026/08/0d4521f6cc8ffc193819f774e4b14549.jpg",
+          "full": "https://t-kazuki-ten.com/wp-content/uploads/2026/08/0d4521f6cc8ffc193819f774e4b14549.jpg",
+          "caption_ko": "키 비주얼",
+          "source": "https://t-kazuki-ten.com/",
+          "img_fb": "gfb/aafadb022586932f.webp",
+          "img_local": "img/aafadb022586932f.webp"
+        },
+        {
+          "group": "입장 특전 (공식)",
+          "img": "https://t-kazuki-ten.com/wp-content/themes/goodslist/brandimg/img_spgoods.jpg",
+          "full": "https://t-kazuki-ten.com/wp-content/themes/goodslist/brandimg/img_spgoods.jpg",
+          "caption_ko": "내장자 특전 「나의 턴!! 더블 스티커」(전 7종 랜덤)",
+          "source": "https://t-kazuki-ten.com/",
+          "img_fb": "gfb/c3000ed8fb04971b.webp",
+          "img_local": "img/c3000ed8fb04971b.webp"
+        }
+      ],
+      "gallery_source": "https://t-kazuki-ten.com/",
+      "gallery_note": "이미지는 공식 사이트 이미지예요(실제와 다를 수 있음)",
+      "image_fb": "gfb/aafadb022586932f.webp"
     },
     {
       "checked_date": "2026-11-20",
@@ -30373,10 +30398,10 @@
       "start": "2026-12-10",
       "end": "2027-01-04",
       "reservation": "이플러스 판매. 12/10~12/13(13일은 14:30 입장 회차까지)·1/2~1/4는 일시 지정제(추첨 후 남은 자리 선착순), 그 외는 날짜 지정 없음",
-      "price": "일반 예매 2,000엔 / 당일 2,300엔, 중학생 이하 예매 1,500엔 / 당일 1,800엔 (굿즈 포함 일반 4,500엔 / 4,800엔)",
+      "price": "일반(고등학생 이상) 예매 2,000엔 / 당일 2,300엔, 중학생 이하 예매 1,500엔 / 당일 1,800엔. 굿즈 포함은 일반 예매 4,500엔 / 당일 4,800엔, 중학생 이하 예매 4,000엔 / 당일 4,300엔 (모두 세금 포함, 수량 한정)",
       "official_url": "https://anime-dr-stone.event-tenjikai.com/",
       "source_url": "https://dr-stone.jp/news/6328/",
-      "notes": "10:00~19:00 (최종 입장 18:30). 12/31(목)·1/1(금·공휴일) 휴관. 굿즈 포함 티켓은 메모리얼 박 아크릴 패널(수량 한정). 1/2~1/4 입장자 전원 ‘이시가미 센쿠 생일 스티커’. 미취학 아동은 보호자 1명당 2명까지 무료. MAGNET 화투 팝업·eeo 오지장 팝업과는 다른 행사예요",
+      "notes": "10:00~19:00 (최종 입장 18:30). 12/31(목)·1/1(금·공휴일) 휴관. 일시 지정일은 12/10~12/13(13일은 14:30 입장 회차까지)·1/2~1/4, 티켓은 추첨 판매(남은 자리는 선착순). 그 외는 날짜 지정 없음. 굿즈 포함 티켓은 메모리얼 박 아크릴 패널(수량 한정, 입장 시 1매당 1점). 1/2~1/4 입장자 전원 ‘이시가미 센쿠 생일 스티커’(무료 입장자에게는 없음). 미취학 아동은 보호자(고등학생 이상) 1명당 2명까지 무료, 초등 3학년 이하는 보호자 동반 필수. 개호자 1명은 무료 동반 가능. 선샤인시티 관내 스탬프 랠리(회기와 동일, 접수 10:00~18:30, 3곳 찍으면 오리지널 스마트폰 배경화면, 대지는 1인 1장·일별 수량 한정): https://anime-dr-stone.event-tenjikai.com/special/ . 오사카 회차는 2027/2/10~2/28 오사카 난코 ATC Gallery, 상세는 추후 발표(대기 목록). MAGNET 화투 팝업·eeo 오지장 팝업과는 다른 행사예요.",
       "map_query": "東京都豊島区東池袋3-1-3 ワールドインポートマートビル4F",
       "ny_hours": "12/31(목)·1/1(금) 휴관",
       "ny_hours_source": "https://anime-dr-stone.event-tenjikai.com/",
@@ -30384,14 +30409,26 @@
         {
           "url": "https://anime-dr-stone.event-tenjikai.com/",
           "tier": "official",
-          "quote": "会期 2026年12月10日(木)〜2027年1月4日(月) ※12月31日(木)・1月1日(金・祝)は休業 会場 池袋・サンシャインシティ 展示ホールA 時間 10:00～19:00 (最終入場18:30) … 一般（高校生以上） 4,500円 4,800円 2,000円 2,300円 中学生以下 4,000円 4,300円 1,500円 1,800円",
-          "checked": "2026-11-23"
+          "quote": "会期 2026年12月10日(木)〜2027年1月4日(月) ※12月31日(木)・1月1日(金・祝)は休業 会場 池袋・サンシャインシティ 展示ホールA 時間 10:00～19:00 (最終入場18:30) 一般（高校生以上） グッズ付き 前売4,500円 当日4,800円 通常 前売2,000円 当日2,300円 中学生以下 グッズ付き 前売4,000円 当日4,300円 通常 前売1,500円 当日1,800円 大阪会場 会期 2027年2月10日(水)～2月28日(日) 会場 大阪南港ATC Gallery ※詳細は本サイトおよび公式X(@DrSTONE_exh)より後日発表予定です。",
+          "checked": "2026-12-05"
         },
         {
           "url": "https://dr-stone.jp/news/6328/",
           "tier": "official",
-          "quote": "■会場 池袋・サンシャインシティ 展示ホールA 〒170-0013 東京都豊島区東池袋3-1-3 ワールドインポートマートビル4F ■チケット詳細 10月17日(土)午前10時よりイープラスにて販売開始予定 ※一部日時指定日チケットは抽選販売制となっております。",
-          "checked": "2026-11-23"
+          "quote": "■会場 池袋・サンシャインシティ 展示ホールA 〒170-0013 東京都豊島区東池袋3-1-3 ワールドインポートマートビル4F ※一部日時指定日チケットは抽選販売制となっております。",
+          "checked": "2026-12-05"
+        },
+        {
+          "url": "https://anime-dr-stone.event-tenjikai.com/special/",
+          "tier": "official",
+          "quote": "サンシャインシティ館内スタンプラリー サンシャインシティ館内3か所を巡るスタンプラリーを開催！ クリアした方には、オリジナルスマホ壁紙をプレゼント！ 開催期間 2026年12月10日（木）～2027年1月4日（月） 受付時間 10:00～18:30",
+          "checked": "2026-12-05"
+        },
+        {
+          "url": "https://dr-stone.jp/news/6366/",
+          "tier": "official",
+          "quote": "大阪会場 会期：2027年2月10日(水)～2月28日(日) 会場：大阪南港ATC Gallery 詳細については、後日展示会公式サイトや公式Xにてお知らせいたします。",
+          "checked": "2026-12-05"
         }
       ],
       "thumbnail": "https://anime-dr-stone.event-tenjikai.com/assets/img/top/topmain/topmain-pc.webp",
@@ -30400,6 +30437,15 @@
       "summary_ko": "TV 애니메이션 『Dr.STONE』 전시회예요. 센쿠들의 과학왕국 역사를 따라가는 ‘박물관’ 콘셉트로, 설정 자료·원화 전시와 도르래 같은 과학 체험 코너가 있어요.",
       "summary_source": "https://dr-stone.jp/news/6328/",
       "gallery": [
+        {
+          "group": "공식 이미지",
+          "img": "https://anime-dr-stone.event-tenjikai.com/assets/img/top/topmain/topmain-pc.webp",
+          "full": "https://anime-dr-stone.event-tenjikai.com/assets/img/top/topmain/topmain-pc.webp",
+          "caption_ko": "키 비주얼",
+          "source": "https://anime-dr-stone.event-tenjikai.com/",
+          "img_fb": "gfb/354dc725fcea77f8.webp",
+          "img_local": "img/354dc725fcea77f8.webp"
+        },
         {
           "group": "티켓 특전",
           "img": "https://anime-dr-stone.event-tenjikai.com/assets/img/top/ticket/tokuten-image-2.jpg",
@@ -30423,8 +30469,8 @@
       ],
       "gallery_source": "https://anime-dr-stone.event-tenjikai.com/",
       "gallery_note": "이미지는 공식 사이트 이미지(실제와 다를 수 있음)",
-      "checked_date": "2026-11-23",
-      "verified_at": "2026-11-23",
+      "checked_date": "2026-12-05",
+      "verified_at": "2026-12-05",
       "source_tier": "official",
       "added": "2026-11-23",
       "lat": 35.727844,
@@ -43669,6 +43715,237 @@
       "thumb_small": "thumbs/f5c794b9820f22ae.webp",
       "image_fb": "gfb/f5c794b9820f22ae.webp",
       "image_local": "img/f5c794b9820f22ae.webp"
+    },
+    {
+      "checked_date": "2026-12-05",
+      "verified_at": "2026-12-05",
+      "source_tier": "official",
+      "translation_check": true,
+      "added": "2026-12-05",
+      "lead_source": "이로하 12/5 저녁 제보 (공식 확인)",
+      "id": "tokyo-korinojoheki-popup-shinjuku-market-eeo",
+      "title_ko": "TV 애니 「얼음의 성벽」 POP UP SHOP (신주쿠 마켓 스페이스)",
+      "title_ja": "TVアニメ『氷の城壁』POP UP SHOP",
+      "category": "팝업스토어",
+      "area": "도쿄",
+      "region": "tokyo",
+      "venue": "JR 신주쿠역 중앙동쪽 개찰구 밖 신주쿠 마켓 스페이스",
+      "start": "2026-12-10",
+      "end": "2026-12-23",
+      "reservation": "불필요 (혼잡 시 입장 정리권)",
+      "price": "신상품 2,200엔(세금 포함)마다 일러스트 카드(전 7종) 랜덤 1장 (통판도 동일, 행사 종료일까지)",
+      "official_url": "https://eeo.today/pr/korinojoheki2612-shinjuku/",
+      "source_url": "https://eeo.today/pr/korinojoheki2612-shinjuku/",
+      "map_query": "東京都新宿区新宿3-38-1 (JR新宿駅中央東口改札外)",
+      "lat": 35.69178,
+      "lon": 139.70077,
+      "notes": "12:00~20:00 (마지막 날 12/23은 18:00까지). 같은 기간(12/10~12/23) eeo Store online·JRE MALL에서 특전 포함 동시 통판. 신상품만 2,200엔(세금 포함)마다 일러스트 카드(전 7종) 랜덤 1장(소진 안내는 없으나 행사 종료일까지, 통판도 동일). 혼잡하면 입장 정리권을 나눠 줄 수 있고, 대기 상황에 따라 자유 입장으로 바뀔 수 있어요. 정리권은 당일만 유효·1장당 계산 1회, 재발행 없음. 철야 대기는 안 돼요(역이 야간에 폐쇄). 공용 통로라 통행을 막으면 안 되고, 짐으로 자리를 맡아 두면 안 돼요. 품절 상품 예약·후일 발송은 없고, 재고·준비 수량은 안내하지 않아요. 대기열·정리권·매진 안내는 X @A3_event_Vol5. 시부야 모디 『얼음의 성벽 전』(11/28~12/13)과는 다른 행사예요. 공식 상품 단가는 페이지 본문에 없고, 공식 페이지가 이미지·텍스트 무단 전재를 금지해 갤러리는 대기예요.",
+      "summary_ko": "『얼음의 성벽』 애니 팝업이에요. 신주쿠 마켓 스페이스와 같은 기간 통판에서 새로 그린 일러스트·장면 컷 굿즈를 팔고, 신상품을 사면 일러스트 카드 특전을 줘요.",
+      "summary_source": "https://eeo.today/pr/korinojoheki2612-shinjuku/",
+      "copyright": "©阿賀沢紅茶／集英社・TVアニメ「氷の城壁」製作委員会",
+      "gallery": [],
+      "gallery_source": "https://eeo.today/pr/korinojoheki2612-shinjuku/",
+      "gallery_note": "공식 페이지가 이미지·텍스트 무단 전재·무단 사용을 금지하고 있어 갤러리는 대기 안내예요",
+      "evidence": [
+        {
+          "url": "https://eeo.today/pr/korinojoheki2612-shinjuku/",
+          "tier": "official",
+          "quote": "開催期間 ワゴン&通販 2026年12月10日(木)～12月23日(水) 営業時間 12:00～20:00(最終日のみ18:00まで) 開催場所 JR新宿駅中央東口改札外 新宿マーケットスペース 新商品のみを2,200円(税込)お買い上げごとに、イラストカード(全7種)をランダムで1枚プレゼント！ ※上記の特典配布はイベント終了日までとなります。(通販も準拠) 当ページの内容、テキスト、画像等の無断転載・無断使用を固く禁じます。 ©阿賀沢紅茶／集英社・TVアニメ「氷の城壁」製作委員会",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "checked_date": "2026-12-05",
+      "verified_at": "2026-12-05",
+      "source_tier": "official",
+      "translation_check": true,
+      "added": "2026-12-05",
+      "lead_source": "이로하 12/5 저녁 제보 (공식 확인)",
+      "id": "tokyo-moriarty-ten-10th-ikebukuro-animate",
+      "title_ko": "우국의 모리아티 전 -10th anniversary- (이케부쿠로 애니메이트 본점)",
+      "title_ja": "憂国のモリアーティ展 -10th anniversary-",
+      "category": "전시·행사",
+      "area": "도쿄",
+      "region": "tokyo",
+      "venue": "이케부쿠로 애니메이트 본점 8F Space Galleria",
+      "start": "2026-12-18",
+      "end": "2027-01-18",
+      "reservation": "필요 (이플러스 예매. 12/18~20 일시 지정, 12/21~1/18 기간 유효권. 당일권은 회장 창구)",
+      "price": "예매 2,000엔 / 당일 2,600엔 (세금 포함). 미취학 아동은 보호자 티켓 동반 시 무료(입장 특전 없음)",
+      "official_url": "https://moriarty-exhibition.com/",
+      "source_url": "https://moriarty-exhibition.com/ticket/",
+      "map_query": "東京都豊島区東池袋1-20-7 アニメイト池袋本店",
+      "lat": 35.7303,
+      "lon": 139.7152,
+      "notes": "10:00~21:00 (최종 입장 30분 전). 마지막 날 1/18은 17:00 폐장(16:30 최종 입장). 입장 교대제는 아니고 재입장 불가. 연말연시는 이케부쿠로 애니메이트 본점 영업시간에 맞춰 바뀔 수 있어요. 12/18~12/20은 일시 지정권(이플러스 예매, 입장 시작 시간 구분·정리번호 순), 12/21~1/18은 지정 기간 중 유효권. 예매는 9/11 17:00~12/17 23:59, 1회 최대 4장. 12/18 이후 당일권은 회장(애니메이트 이케부쿠로 본점 8F) 창구, 1인 1회계 1장(애니메이트 포인트 없음). 일시 지정일의 당일권은 예매 잔여가 있을 때만. 입장 특전은 디자인 카드 전 8종 랜덤 1장(유료 입장자만, 소진 시 종료, 그림 선택 불가). 미취학 아동은 보호자 티켓 동반 시 무료(입장 특전 없음), 개호자 1명 무료(특전 없음). 물품 판매는 전시 입장(반권) 당일만, 입장 1회당 계산 1회. 관련 상품 3,000엔(세금 포함) 이상이면 브로마이드 1장, 5,000엔 이상이면 일러스트 카드 1장 추가(회장마다 그림이 다름, 소진 시 종료). 굿즈 예(세금 포함): 누이팔 각 2,200엔, 코마 뱃지 컬렉션 440엔, 아크릴 스탠드 컬렉션 1,100엔, 컵&소서 각 3,300엔, 벨로아 파우치 3,520엔 등. 오사카는 2027/2/19~3/22 Space Gratus, 후쿠오카는 2027/4/16~5/17 Space Galleria FUKUOKA(대기 목록). 샐라CAFE 콜라보 카페와는 다른 행사예요.",
+      "summary_ko": "만화 『우국의 모리아티』 연재 10주년 기념 전시회예요. 명장면을 따라가는 전시와 회장 굿즈가 있고, 입장하면 디자인 카드 특전을 줘요.",
+      "summary_source": "https://moriarty-exhibition.com/",
+      "thumbnail": "https://moriarty-exhibition.com/ogp.png",
+      "thumbnail_source": "https://moriarty-exhibition.com/",
+      "copyright": "© 三好 輝／集英社",
+      "gallery": [
+        {
+          "group": "공식 이미지",
+          "img": "https://moriarty-exhibition.com/ogp.png",
+          "full": "https://moriarty-exhibition.com/ogp.png",
+          "caption_ko": "키 비주얼",
+          "source": "https://moriarty-exhibition.com/",
+          "img_fb": "gfb/15dacad25cbe7e85.webp",
+          "img_local": "img/15dacad25cbe7e85.webp"
+        },
+        {
+          "group": "입장 특전 (공식)",
+          "img": "https://moriarty-exhibition.com/images/ticket/img_tokuten.webp",
+          "full": "https://moriarty-exhibition.com/images/ticket/img_tokuten.webp",
+          "caption_ko": "입장 특전 디자인 카드 (전 8종 랜덤)",
+          "source": "https://moriarty-exhibition.com/ticket/",
+          "img_fb": "gfb/5a561f32c626a75d.webp",
+          "img_local": "img/5a561f32c626a75d.webp"
+        },
+        {
+          "group": "구매 특전 (공식)",
+          "img": "https://moriarty-exhibition.com/images/media/4a83814a93af4dad7cadd759024657c4.jpeg",
+          "full": "https://moriarty-exhibition.com/images/media/4a83814a93af4dad7cadd759024657c4.jpeg",
+          "caption_ko": "구매 특전 브로마이드(3,000엔 이상)·일러스트 카드(5,000엔 이상, 회장마다 그림이 다름)",
+          "source": "https://moriarty-exhibition.com/goods/",
+          "img_fb": "gfb/d0c0ff016d7bba19.webp",
+          "img_local": "img/d0c0ff016d7bba19.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://moriarty-exhibition.com/images/media/c72664897732e33b8bfb2b66e61f4e58.jpg",
+          "full": "https://moriarty-exhibition.com/images/media/c72664897732e33b8bfb2b66e61f4e58.jpg",
+          "caption_ko": "제1탄 누이팔 / 윌리엄 제임스 모리아티 (2,200엔)",
+          "source": "https://moriarty-exhibition.com/goods/",
+          "img_fb": "gfb/ea8f408cfa40ec9d.webp",
+          "img_local": "img/ea8f408cfa40ec9d.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://moriarty-exhibition.com/images/media/847a467108e82ff289d27491cc3188be.jpg",
+          "full": "https://moriarty-exhibition.com/images/media/847a467108e82ff289d27491cc3188be.jpg",
+          "caption_ko": "제1탄 누이팔 / 셜록 홈즈 (2,200엔)",
+          "source": "https://moriarty-exhibition.com/goods/",
+          "img_fb": "gfb/15182e960f33e487.webp",
+          "img_local": "img/15182e960f33e487.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://moriarty-exhibition.com/images/media/94aef0ba9012149b14ea4cd026fcc8f0.jpg",
+          "full": "https://moriarty-exhibition.com/images/media/94aef0ba9012149b14ea4cd026fcc8f0.jpg",
+          "caption_ko": "제1탄 코마 뱃지 컬렉션 (전 10종, 440엔)",
+          "source": "https://moriarty-exhibition.com/goods/",
+          "img_fb": "gfb/3da6fdb69fe405ab.webp",
+          "img_local": "img/3da6fdb69fe405ab.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://moriarty-exhibition.com/images/media/08afc6ded950b92c22ee81b873515413.jpg",
+          "full": "https://moriarty-exhibition.com/images/media/08afc6ded950b92c22ee81b873515413.jpg",
+          "caption_ko": "제1탄 아크릴 스탠드 컬렉션 (전 10종, 1,100엔)",
+          "source": "https://moriarty-exhibition.com/goods/",
+          "img_fb": "gfb/c630dfc223135831.webp",
+          "img_local": "img/c630dfc223135831.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://moriarty-exhibition.com/images/media/276f80c2642fb64ef01eb53a05128ee7.jpg",
+          "full": "https://moriarty-exhibition.com/images/media/276f80c2642fb64ef01eb53a05128ee7.jpg",
+          "caption_ko": "제1탄 미니 색지 컬렉션 (전 10종, 550엔)",
+          "source": "https://moriarty-exhibition.com/goods/",
+          "img_fb": "gfb/4141555b7634bb56.webp",
+          "img_local": "img/4141555b7634bb56.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://moriarty-exhibition.com/images/media/58567df87572694ad0a4a4e49743d8eb.jpg",
+          "full": "https://moriarty-exhibition.com/images/media/58567df87572694ad0a4a4e49743d8eb.jpg",
+          "caption_ko": "제1탄 미니 미러 마그넷 컬렉션 (전 10종, 880엔)",
+          "source": "https://moriarty-exhibition.com/goods/",
+          "img_fb": "gfb/f585a19ce905b1de.webp",
+          "img_local": "img/f585a19ce905b1de.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://moriarty-exhibition.com/images/media/054c4e2e00304809307a2661a9281925.jpg",
+          "full": "https://moriarty-exhibition.com/images/media/054c4e2e00304809307a2661a9281925.jpg",
+          "caption_ko": "제2탄 표지 스티커 컬렉션 (전 22종, 440엔)",
+          "source": "https://moriarty-exhibition.com/goods/",
+          "img_fb": "gfb/2077528de3268c10.webp",
+          "img_local": "img/2077528de3268c10.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://moriarty-exhibition.com/images/media/a33e0410028765d6186eb22951fc32db.jpg",
+          "full": "https://moriarty-exhibition.com/images/media/a33e0410028765d6186eb22951fc32db.jpg",
+          "caption_ko": "제2탄 컵&소서 / 윌리엄 제임스 모리아티 (3,300엔)",
+          "source": "https://moriarty-exhibition.com/goods/",
+          "img_fb": "gfb/c6d18f0548e58951.webp",
+          "img_local": "img/c6d18f0548e58951.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://moriarty-exhibition.com/images/media/9d74b33cd592e54e4d45d607f731ffe1.jpg",
+          "full": "https://moriarty-exhibition.com/images/media/9d74b33cd592e54e4d45d607f731ffe1.jpg",
+          "caption_ko": "제2탄 컵&소서 / 셜록 홈즈 (3,300엔)",
+          "source": "https://moriarty-exhibition.com/goods/",
+          "img_fb": "gfb/de35666ce1ee4de3.webp",
+          "img_local": "img/de35666ce1ee4de3.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://moriarty-exhibition.com/images/media/dc0f35cc349323c4f96e0acf3a094189.jpg",
+          "full": "https://moriarty-exhibition.com/images/media/dc0f35cc349323c4f96e0acf3a094189.jpg",
+          "caption_ko": "제2탄 트레이딩 클리어 카드 (2장 세트·전 10종, 440엔)",
+          "source": "https://moriarty-exhibition.com/goods/",
+          "img_fb": "gfb/d09914387b1746ce.webp",
+          "img_local": "img/d09914387b1746ce.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://moriarty-exhibition.com/images/media/d595991601d960d8b6f6205df1f57c07.jpg",
+          "full": "https://moriarty-exhibition.com/images/media/d595991601d960d8b6f6205df1f57c07.jpg",
+          "caption_ko": "제2탄 벨로아 파우치 (3,520엔)",
+          "source": "https://moriarty-exhibition.com/goods/",
+          "img_fb": "gfb/922e380a31d46e97.webp",
+          "img_local": "img/922e380a31d46e97.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://moriarty-exhibition.com/images/media/2b0c0b3b5b0c064fc4241c9d223081e6.jpg",
+          "full": "https://moriarty-exhibition.com/images/media/2b0c0b3b5b0c064fc4241c9d223081e6.jpg",
+          "caption_ko": "제2탄 포스트카드 세트 (22장·프레임 포함, 3,300엔)",
+          "source": "https://moriarty-exhibition.com/goods/",
+          "img_fb": "gfb/ce586670a4628b37.webp",
+          "img_local": "img/ce586670a4628b37.webp"
+        }
+      ],
+      "gallery_source": "https://moriarty-exhibition.com/goods/",
+      "gallery_note": "이미지는 공식 사이트 이미지예요(실제와 다를 수 있음)",
+      "evidence": [
+        {
+          "url": "https://moriarty-exhibition.com/",
+          "tier": "official",
+          "quote": "東京会場 会場 Space Galleria 住所 〒170-0013 東京都豊島区東池袋1-20-7 アニメイト池袋本店8F 開催期間 2026年12月18日(金)～2027年1月18日(月) 開催時間 10:00～21:00 ※最終入場は閉場の30分前まで ※最終日1月18日は17:00閉場(16:30最終入場) ※年末年始はアニメイト池袋本店の営業時間に準じ、変更になる場合がございます。 大阪会場 Space Gratus 2027年2月19日(金)～2027年3月22日(月) 福岡会場 Space Galleria FUKUOKA 2027年4月16日(金)～2027年5月17日(月) © 三好 輝／集英社",
+          "checked": "2026-12-05"
+        },
+        {
+          "url": "https://moriarty-exhibition.com/ticket/",
+          "tier": "official",
+          "quote": "前売券 販売(先着)期間 2026年9月11日(金)17:00 ～ 2026年12月17日(木)23:59 日時指定券 2026年12月18日(金)・12月19日(土)・12月20日(日) 2,000円(税込) 指定期間中有効券 2026年12月21日(月)～2027年1月18日(月) 2,000円(税込) 当日券 2,600円(税込) 入場特典 デザインカード(全8種) ご来場1回につきランダムで1枚プレゼント ※未就学児無料／未就学児入場の際には入場特典はつきません。",
+          "checked": "2026-12-05"
+        },
+        {
+          "url": "https://moriarty-exhibition.com/goods/",
+          "tier": "official",
+          "quote": "物販にてお1人様1会計あたり3,000円(税込)以上お買い上げで、ブロマイドを1枚プレゼントいたします。 さらに、5,000円(税込)以上お買い上げで、イラストカードを1枚プレゼントいたします。※イラストカードのデザインは会場ごとに異なります。",
+          "checked": "2026-12-05"
+        }
+      ],
+      "thumb_small": "thumbs/15dacad25cbe7e85.webp",
+      "image_fb": "gfb/15dacad25cbe7e85.webp",
+      "image_local": "img/15dacad25cbe7e85.webp"
     }
   ]
 }

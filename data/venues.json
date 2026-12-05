@@ -1373,6 +1373,40 @@
       "lat": 34.664921,
       "lon": 135.501114,
       "source": "https://www.nippon-animation.co.jp/news/event/20614/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "大阪南港ATC Gallery",
+        "ATC Gallery",
+        "난코 ATC Gallery",
+        "남항 ATC 갤러리"
+      ],
+      "address": "大阪府大阪市住之江区南港北2-1-10 アジア太平洋トレードセンター",
+      "lat": 34.638329,
+      "lon": 135.412613,
+      "source": "https://anime-dr-stone.event-tenjikai.com/ / https://www.atc-co.com/access/ (GSI 주소검색 大阪市住之江区南港北2-1-10)"
+    },
+    {
+      "keys": [
+        "Space Galleria",
+        "スペースギャレリア",
+        "Space Galleria 이케부쿠로",
+        "애니메이트 이케부쿠로 본점 8F"
+      ],
+      "address": "東京都豊島区東池袋1-20-7 アニメイト池袋本店8F",
+      "lat": 35.7303,
+      "lon": 139.7152,
+      "source": "https://moriarty-exhibition.com/"
+    },
+    {
+      "keys": [
+        "Space Galleria FUKUOKA",
+        "スペースギャレリア福岡"
+      ],
+      "address": "福岡市中央区天神2-1-1 ラシック福岡天神8F",
+      "lat": 33.587925,
+      "lon": 130.400894,
+      "source": "https://moriarty-exhibition.com/"
     }
   ]
 }
