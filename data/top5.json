@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "range": [
-    "2026-11-28",
-    "2026-12-04"
+    "2026-11-29",
+    "2026-12-05"
   ],
   "metric": "open_detail(자세히 열람) 이벤트 수, 메인 사이트·본인 접속 제외",
   "items": [
@@ -10,21 +10,21 @@
       "match": "conan-diner",
       "title_ko": "명탐정 코난 다이너 (상설 콜라보 레스토랑)",
       "region": "tokyo",
-      "opens": 18,
-      "users": 12
+      "opens": 16,
+      "users": 9
     },
     {
       "match": "fukuoka-jujutsu-world-crossstore",
       "title_ko": "JUJUTSU KAISEN WORLD 하카타 (주술회전)",
       "region": "fukuoka",
-      "opens": 4,
+      "opens": 3,
       "users": 1
     },
     {
       "match": "하이큐!! 네무라세타이 3 (가챠)",
       "title_ko": "하이큐!! 네무라세타이 3 (가챠)",
       "region": "all",
-      "opens": 4,
+      "opens": 3,
       "users": 1
     },
     {

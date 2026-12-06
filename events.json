@@ -1,6 +1,6 @@
 {
-  "base_date": "2026-12-05",
-  "last_updated": "2026-12-05",
+  "base_date": "2026-12-06",
+  "last_updated": "2026-12-06",
   "is_sample": false,
   "events": [
     {
@@ -34016,9 +34016,9 @@
     },
     {
       "reservation": "불필요",
-      "checked_date": "2026-12-03",
+      "checked_date": "2026-12-06",
       "translation_check": true,
-      "verified_at": "2026-11-26",
+      "verified_at": "2026-12-06",
       "source_tier": "official",
       "added": "2026-11-26",
       "lead_source": "이로하 11/25 제보 (공식 확인)",
@@ -34029,11 +34029,11 @@
       "area": "전국",
       "region": "all",
       "venue": "패밀리마트 등",
-      "start": "2026-12-12",
+      "start": "2027-04-10",
       "end": null,
       "official_url": "https://1kuji.com/products/lilalamode2",
       "source_url": "https://1kuji.com/products/lilalamode2",
-      "notes": "취급점: 패밀리마트 등. 상품 라인업은 아직 공식 미공개예요. 순차 발매라 매장마다 다를 수 있어요.",
+      "notes": "발매 연기: 원래 2026/12/12 발매 예정이었지만, 공식 발표(12/2)로 2027/4/10(토)부터 순차 발매로 바뀌었어요. 취급점: 패밀리마트 등. 상품 라인업은 아직 공식 미공개예요. 순차 발매라 매장마다 다를 수 있어요.",
       "price": "1회 850엔",
       "summary_ko": "일러스트레이터 mikko의 「Lil ala mode」 이치방 코프레예요. 상품 라인업은 공식 페이지에서 아직 공개되지 않았어요.",
       "summary_source": "https://1kuji.com/products/lilalamode2",
@@ -34041,8 +34041,14 @@
         {
           "url": "https://1kuji.com/products/lilalamode2",
           "tier": "official",
-          "quote": "店頭販売：2026年12月12日(土)より順次発売予定 ■メーカー希望小売価格：1回850円(税10％込) ■取扱店：ファミリーマートなど",
-          "checked": "2026-11-26"
+          "quote": "店頭販売：2027年04月10日(土)より順次発売予定 ■メーカー希望小売価格：1回850円(税10％込) ■取扱店：ファミリーマートなど",
+          "checked": "2026-12-06"
+        },
+        {
+          "url": "https://1kuji.com/products/lilalamode2",
+          "tier": "official",
+          "quote": "「一番コフレ Lil ala mode ～Black Ribbon Collection～」を2026年12月12日発売予定と記載しておりましたが、諸般の事情により、発売日を2027年04月10日(土)より順次発売予定に変更させていただきました。",
+          "checked": "2026-12-06"
         }
       ],
       "title_ko_source": "https://1kuji.com/products/lilalamode2",
@@ -43946,6 +43952,336 @@
       "thumb_small": "thumbs/15dacad25cbe7e85.webp",
       "image_fb": "gfb/15dacad25cbe7e85.webp",
       "image_local": "img/15dacad25cbe7e85.webp"
+    },
+    {
+      "checked_date": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "source_tier": "official",
+      "translation_check": true,
+      "added": "2026-12-06",
+      "lead_source": "회장(애니메이트 온리숍 목록) 확인 → 공식 확인",
+      "title_ja": "TVアニメ『春夏秋冬代行者 春の舞』オンリーショップ in アニメイト",
+      "category": "팝업스토어",
+      "reservation": "불필요",
+      "price": "굿즈 가격은 갤러리 참고 (아크릴 스탠드 각 1,980엔 등, 세금 포함)",
+      "official_url": "https://www.animate.co.jp/onlyshop/53280/",
+      "source_url": "https://www.animate.co.jp/onlyshop/53280/",
+      "summary_ko": "TV 애니메이션 『춘하추동 대행자 봄의 춤』 온리숍이에요. 애니메이트 매장에서 아크릴 스탠드·배지 등 굿즈를 팔고, 2,000엔마다 코마 필름풍 카드 특전을 줘요.",
+      "summary_source": "https://www.animate.co.jp/onlyshop/53280/",
+      "thumbnail": "https://www.animate.co.jp/assets/uploads/2026/11/1793759590-8c114a295b47250173e5398cd2a2b29a.jpg",
+      "thumbnail_source": "https://www.animate.co.jp/onlyshop/53280/",
+      "evidence": [
+        {
+          "url": "https://www.animate.co.jp/onlyshop/53280/",
+          "tier": "official",
+          "quote": "開催店舗・期間 ＜池袋本店3Fわくわくスペース＞2026年12月5日(土)～2026年12月20日(日) ＜仙台店＞2026年12月26日(土)～2027年1月11日(月・祝) ＜大阪日本橋店＞2027年1月16日(土)～2027年1月31日(日)",
+          "checked": "2026-12-06"
+        }
+      ],
+      "gallery": [
+        {
+          "group": "구매 특전 (공식)",
+          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1793764456-c522bffa0f9cb0b2bd38bf6d48519d4f.jpg",
+          "caption_ko": "코마 필름풍 카드 (전 4종)",
+          "caption_ja": "コマフィルム風カード(全4種)",
+          "price": "대상 굿즈 2,000엔(세금 포함)마다 1장",
+          "source": "https://www.animate.co.jp/onlyshop/53280/",
+          "img_fb": "gfb/962e92fed8a14bf4.webp",
+          "img_local": "img/962e92fed8a14bf4.webp"
+        },
+        {
+          "group": "굿즈 (공식)",
+          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1793760055-39642576631112680eff185dff811d27.jpg",
+          "caption_ko": "아크릴 스탠드 (4종)",
+          "caption_ja": "アクリルスタンド(4種)",
+          "price": "각 1,980엔 (세금 포함)",
+          "source": "https://www.animate.co.jp/onlyshop/53280/",
+          "img_fb": "gfb/06092a877b8c66d7.webp",
+          "img_local": "img/06092a877b8c66d7.webp"
+        },
+        {
+          "group": "굿즈 (공식)",
+          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1793760068-1673ab3d9d0e1daa86006bb5a4706e56.jpg",
+          "caption_ko": "캐릭터 배지 컬렉션 (전 8종, 랜덤)",
+          "caption_ja": "キャラバッジコレクション(全8種)",
+          "price": "1팩 550엔 / 1BOX(8팩) 4,400엔 (세금 포함)",
+          "source": "https://www.animate.co.jp/onlyshop/53280/",
+          "img_fb": "gfb/56b801b296cd93d7.webp",
+          "img_local": "img/56b801b296cd93d7.webp"
+        },
+        {
+          "group": "굿즈 (공식)",
+          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1793760080-d0b3244693f743a542dc6a84b8f5ae22.jpg",
+          "caption_ko": "클리어 파일 세트 (봄·겨울 2종)",
+          "caption_ja": "クリアファイルセット(2種)",
+          "price": "각 1,100엔 (세금 포함)",
+          "source": "https://www.animate.co.jp/onlyshop/53280/",
+          "img_fb": "gfb/d86027d6f7efb7a1.webp",
+          "img_local": "img/d86027d6f7efb7a1.webp"
+        },
+        {
+          "group": "굿즈 (공식)",
+          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1793760092-e22ceb34b6783a9e5c8ad148b1980617.jpg",
+          "caption_ko": "클리어 카드 세트",
+          "caption_ja": "クリアカードセット",
+          "price": "880엔 (세금 포함)",
+          "source": "https://www.animate.co.jp/onlyshop/53280/",
+          "img_fb": "gfb/c4d3c43c4917c34a.webp",
+          "img_local": "img/c4d3c43c4917c34a.webp"
+        },
+        {
+          "group": "굿즈 (공식)",
+          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1793760108-230969bbcba1ac798b8e21caa3d6032d.jpg",
+          "caption_ko": "감온 머그컵 (온도로 그림이 바뀜)",
+          "caption_ja": "感温マグカップ",
+          "price": "3,300엔 (세금 포함)",
+          "source": "https://www.animate.co.jp/onlyshop/53280/",
+          "img_fb": "gfb/7e4af70a02ee5810.webp",
+          "img_local": "img/7e4af70a02ee5810.webp"
+        },
+        {
+          "group": "굿즈 (공식)",
+          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1793760125-08240f2ae065069803df18efa42c69a9.jpg",
+          "caption_ko": "만년 아크릴 캘린더",
+          "caption_ja": "万年アクリルカレンダー",
+          "price": "3,850엔 (세금 포함)",
+          "source": "https://www.animate.co.jp/onlyshop/53280/",
+          "img_fb": "gfb/361d5b66a8604a74.webp",
+          "img_local": "img/361d5b66a8604a74.webp"
+        },
+        {
+          "group": "굿즈 (공식)",
+          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1793760135-5a077ee9e7a2b98d64caa23d377a45fc.jpg",
+          "caption_ko": "원화 엽서 세트",
+          "caption_ja": "原画ポストカードセット",
+          "price": "2,200엔 (세금 포함)",
+          "source": "https://www.animate.co.jp/onlyshop/53280/",
+          "img_fb": "gfb/99ea6f3fa0fb9c60.webp",
+          "img_local": "img/99ea6f3fa0fb9c60.webp"
+        }
+      ],
+      "gallery_source": "https://www.animate.co.jp/onlyshop/53280/",
+      "gallery_note": "이미지는 공식 사이트 이미지(실제와 다를 수 있음)",
+      "id": "tokyo-shunkashuto-daikosha-onlyshop-ikebukuro",
+      "title_ko": "춘하추동 대행자 봄의 춤 온리숍 (애니메이트 이케부쿠로 본점)",
+      "area": "도쿄",
+      "region": "tokyo",
+      "venue": "애니메이트 이케부쿠로 본점 3F 와쿠와쿠 스페이스",
+      "start": "2026-12-05",
+      "end": "2026-12-20",
+      "map_query": "東京都豊島区東池袋1-20-7 アニメイト池袋本店",
+      "lat": 35.7303,
+      "lon": 139.7152,
+      "notes": "12/5(첫날)만 LINE 선착순 입장 정리권이 필요했고, 지금은 정리권 안내 없음. 대상 굿즈 구매·예약 내금 2,000엔(세금 포함)마다 코마 필름풍 카드(전 4종) 1장 증정(선택 불가, 소진 시 종료). 개수 제한이 생길 수 있어요. 이후 센다이점(12/26~1/11)·오사카 닛폰바시점(1/16~1/31)으로 이어져요.",
+      "thumb_small": "thumbs/6442e510802bf4e3.webp",
+      "image_fb": "gfb/6442e510802bf4e3.webp",
+      "image_local": "img/6442e510802bf4e3.webp"
+    },
+    {
+      "checked_date": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "source_tier": "official",
+      "translation_check": true,
+      "added": "2026-12-06",
+      "lead_source": "회장(애니메이트 온리숍 목록) 확인 → 공식 확인",
+      "title_ja": "TVアニメ『春夏秋冬代行者 春の舞』オンリーショップ in アニメイト",
+      "category": "팝업스토어",
+      "reservation": "불필요",
+      "price": "굿즈 가격은 갤러리 참고 (아크릴 스탠드 각 1,980엔 등, 세금 포함)",
+      "official_url": "https://www.animate.co.jp/onlyshop/53280/",
+      "source_url": "https://www.animate.co.jp/onlyshop/53280/",
+      "summary_ko": "TV 애니메이션 『춘하추동 대행자 봄의 춤』 온리숍이에요. 애니메이트 매장에서 아크릴 스탠드·배지 등 굿즈를 팔고, 2,000엔마다 코마 필름풍 카드 특전을 줘요.",
+      "summary_source": "https://www.animate.co.jp/onlyshop/53280/",
+      "thumbnail": "https://www.animate.co.jp/assets/uploads/2026/11/1793759590-8c114a295b47250173e5398cd2a2b29a.jpg",
+      "thumbnail_source": "https://www.animate.co.jp/onlyshop/53280/",
+      "evidence": [
+        {
+          "url": "https://www.animate.co.jp/onlyshop/53280/",
+          "tier": "official",
+          "quote": "開催店舗・期間 ＜池袋本店3Fわくわくスペース＞2026年12月5日(土)～2026年12月20日(日) ＜仙台店＞2026年12月26日(土)～2027年1月11日(月・祝) ＜大阪日本橋店＞2027年1月16日(土)～2027年1月31日(日)",
+          "checked": "2026-12-06"
+        }
+      ],
+      "gallery": [
+        {
+          "group": "구매 특전 (공식)",
+          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1793764456-c522bffa0f9cb0b2bd38bf6d48519d4f.jpg",
+          "caption_ko": "코마 필름풍 카드 (전 4종)",
+          "caption_ja": "コマフィルム風カード(全4種)",
+          "price": "대상 굿즈 2,000엔(세금 포함)마다 1장",
+          "source": "https://www.animate.co.jp/onlyshop/53280/",
+          "img_fb": "gfb/962e92fed8a14bf4.webp",
+          "img_local": "img/962e92fed8a14bf4.webp"
+        },
+        {
+          "group": "굿즈 (공식)",
+          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1793760055-39642576631112680eff185dff811d27.jpg",
+          "caption_ko": "아크릴 스탠드 (4종)",
+          "caption_ja": "アクリルスタンド(4種)",
+          "price": "각 1,980엔 (세금 포함)",
+          "source": "https://www.animate.co.jp/onlyshop/53280/",
+          "img_fb": "gfb/06092a877b8c66d7.webp",
+          "img_local": "img/06092a877b8c66d7.webp"
+        },
+        {
+          "group": "굿즈 (공식)",
+          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1793760068-1673ab3d9d0e1daa86006bb5a4706e56.jpg",
+          "caption_ko": "캐릭터 배지 컬렉션 (전 8종, 랜덤)",
+          "caption_ja": "キャラバッジコレクション(全8種)",
+          "price": "1팩 550엔 / 1BOX(8팩) 4,400엔 (세금 포함)",
+          "source": "https://www.animate.co.jp/onlyshop/53280/",
+          "img_fb": "gfb/56b801b296cd93d7.webp",
+          "img_local": "img/56b801b296cd93d7.webp"
+        },
+        {
+          "group": "굿즈 (공식)",
+          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1793760080-d0b3244693f743a542dc6a84b8f5ae22.jpg",
+          "caption_ko": "클리어 파일 세트 (봄·겨울 2종)",
+          "caption_ja": "クリアファイルセット(2種)",
+          "price": "각 1,100엔 (세금 포함)",
+          "source": "https://www.animate.co.jp/onlyshop/53280/",
+          "img_fb": "gfb/d86027d6f7efb7a1.webp",
+          "img_local": "img/d86027d6f7efb7a1.webp"
+        },
+        {
+          "group": "굿즈 (공식)",
+          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1793760092-e22ceb34b6783a9e5c8ad148b1980617.jpg",
+          "caption_ko": "클리어 카드 세트",
+          "caption_ja": "クリアカードセット",
+          "price": "880엔 (세금 포함)",
+          "source": "https://www.animate.co.jp/onlyshop/53280/",
+          "img_fb": "gfb/c4d3c43c4917c34a.webp",
+          "img_local": "img/c4d3c43c4917c34a.webp"
+        },
+        {
+          "group": "굿즈 (공식)",
+          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1793760108-230969bbcba1ac798b8e21caa3d6032d.jpg",
+          "caption_ko": "감온 머그컵 (온도로 그림이 바뀜)",
+          "caption_ja": "感温マグカップ",
+          "price": "3,300엔 (세금 포함)",
+          "source": "https://www.animate.co.jp/onlyshop/53280/",
+          "img_fb": "gfb/7e4af70a02ee5810.webp",
+          "img_local": "img/7e4af70a02ee5810.webp"
+        },
+        {
+          "group": "굿즈 (공식)",
+          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1793760125-08240f2ae065069803df18efa42c69a9.jpg",
+          "caption_ko": "만년 아크릴 캘린더",
+          "caption_ja": "万年アクリルカレンダー",
+          "price": "3,850엔 (세금 포함)",
+          "source": "https://www.animate.co.jp/onlyshop/53280/",
+          "img_fb": "gfb/361d5b66a8604a74.webp",
+          "img_local": "img/361d5b66a8604a74.webp"
+        },
+        {
+          "group": "굿즈 (공식)",
+          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1793760135-5a077ee9e7a2b98d64caa23d377a45fc.jpg",
+          "caption_ko": "원화 엽서 세트",
+          "caption_ja": "原画ポストカードセット",
+          "price": "2,200엔 (세금 포함)",
+          "source": "https://www.animate.co.jp/onlyshop/53280/",
+          "img_fb": "gfb/99ea6f3fa0fb9c60.webp",
+          "img_local": "img/99ea6f3fa0fb9c60.webp"
+        }
+      ],
+      "gallery_source": "https://www.animate.co.jp/onlyshop/53280/",
+      "gallery_note": "이미지는 공식 사이트 이미지(실제와 다를 수 있음)",
+      "id": "osaka-shunkashuto-daikosha-onlyshop-nipponbashi",
+      "title_ko": "춘하추동 대행자 봄의 춤 온리숍 (애니메이트 오사카 닛폰바시)",
+      "area": "오사카",
+      "region": "osaka",
+      "venue": "애니메이트 오사카 닛폰바시점",
+      "start": "2027-01-16",
+      "end": "2027-01-31",
+      "map_query": "大阪府大阪市浪速区日本橋西1-1-3",
+      "lat": 34.6605,
+      "lon": 135.5047,
+      "notes": "대상 굿즈 구매·예약 내금 2,000엔(세금 포함)마다 코마 필름풍 카드(전 4종) 1장 증정(선택 불가, 소진 시 종료). 개수 제한이 생길 수 있어요. 입장 정리권은 이케부쿠로 첫날만 공지됐고, 오사카는 아직 안내 없음.",
+      "thumb_small": "thumbs/6442e510802bf4e3.webp",
+      "image_fb": "gfb/6442e510802bf4e3.webp",
+      "image_local": "img/6442e510802bf4e3.webp"
+    },
+    {
+      "checked_date": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "source_tier": "official",
+      "translation_check": true,
+      "added": "2026-12-06",
+      "lead_source": "회장(애니메이트 온리숍 목록) 확인 → 공식 확인",
+      "title_ja": "UTA☆PRI GRAND SHOP 出張版",
+      "category": "팝업스토어",
+      "reservation": "불필요",
+      "price": "굿즈 가격은 공식 GRAND SHOP 안내 참고",
+      "official_url": "https://www.animate.co.jp/onlyshop/49366/",
+      "source_url": "https://www.animate.co.jp/onlyshop/49366/",
+      "summary_ko": "『노래의☆왕자님♪』 공식 플래그십 스토어 「UTA☆PRI GRAND SHOP」의 출장판이에요. 애니메이트 매장을 돌며 굿즈를 팔고, 3,000엔마다 특전 비주얼 카드를 줘요.",
+      "summary_source": "https://www.animate.co.jp/onlyshop/49366/",
+      "thumbnail": "https://www.animate.co.jp/assets/uploads/2026/09/1788766026-18af78b3a46e64822c7ad71890455b4c.jpg",
+      "thumbnail_source": "https://www.animate.co.jp/onlyshop/49366/",
+      "copyright": "©SAOTOME GAKUEN ©SAOTOME GAKUEN Illust.KOGADO STUDIO",
+      "evidence": [
+        {
+          "url": "https://www.animate.co.jp/onlyshop/49366/",
+          "tier": "official",
+          "quote": "☆アニメイトラシック福岡天神・千葉・天王寺・岡山・那覇国際通り店 2026年12月5日(土)～2026年12月20日(日)",
+          "checked": "2026-12-06"
+        }
+      ],
+      "start": "2026-12-05",
+      "end": "2026-12-20",
+      "id": "fukuoka-utapri-grandshop-demo-lachic",
+      "title_ko": "UTA☆PRI GRAND SHOP 출장판 (애니메이트 라식 후쿠오카 텐진)",
+      "area": "후쿠오카",
+      "region": "fukuoka",
+      "venue": "애니메이트 라식 후쿠오카 텐진점",
+      "map_query": "福岡県福岡市中央区天神2-1-1 ラシック福岡天神8階",
+      "lat": 33.587925,
+      "lon": 130.400894,
+      "notes": "UTA☆PRI GRAND SHOP 상품 3,000엔(세금 포함)마다 특전 비주얼 카드(전 36종) 1장 증정. 그림은 고를 수 없지만 YUKATA-MODE Ver.·Mystical Curiosities Ver.(샤이닝 사무소/레이징 엔터테인먼트)·BLACK GARDEN-memento- Ver. 중 시리즈는 고를 수 있어요(소진 시 종료). 이 매장은 UTA☆PRI GRAND SHOP 일부 전시도 있어요(공식 ☆ 표시). 매장별 전시·취급 상품은 UTA☆PRI GRAND SHOP 공식 HP에서 업데이트돼요.",
+      "thumb_small": "thumbs/6f8170083c5c36c7.webp",
+      "image_fb": "gfb/6f8170083c5c36c7.webp",
+      "image_local": "img/6f8170083c5c36c7.webp"
+    },
+    {
+      "checked_date": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "source_tier": "official",
+      "translation_check": true,
+      "added": "2026-12-06",
+      "lead_source": "회장(애니메이트 온리숍 목록) 확인 → 공식 확인",
+      "title_ja": "UTA☆PRI GRAND SHOP 出張版",
+      "category": "팝업스토어",
+      "reservation": "불필요",
+      "price": "굿즈 가격은 공식 GRAND SHOP 안내 참고",
+      "official_url": "https://www.animate.co.jp/onlyshop/49366/",
+      "source_url": "https://www.animate.co.jp/onlyshop/49366/",
+      "summary_ko": "『노래의☆왕자님♪』 공식 플래그십 스토어 「UTA☆PRI GRAND SHOP」의 출장판이에요. 애니메이트 매장을 돌며 굿즈를 팔고, 3,000엔마다 특전 비주얼 카드를 줘요.",
+      "summary_source": "https://www.animate.co.jp/onlyshop/49366/",
+      "thumbnail": "https://www.animate.co.jp/assets/uploads/2026/09/1788766026-18af78b3a46e64822c7ad71890455b4c.jpg",
+      "thumbnail_source": "https://www.animate.co.jp/onlyshop/49366/",
+      "copyright": "©SAOTOME GAKUEN ©SAOTOME GAKUEN Illust.KOGADO STUDIO",
+      "evidence": [
+        {
+          "url": "https://www.animate.co.jp/onlyshop/49366/",
+          "tier": "official",
+          "quote": "☆アニメイトラシック福岡天神・千葉・天王寺・岡山・那覇国際通り店 2026年12月5日(土)～2026年12月20日(日)",
+          "checked": "2026-12-06"
+        }
+      ],
+      "start": "2026-12-05",
+      "end": "2026-12-20",
+      "id": "osaka-utapri-grandshop-demo-tennoji",
+      "title_ko": "UTA☆PRI GRAND SHOP 출장판 (애니메이트 덴노지)",
+      "area": "오사카",
+      "region": "osaka",
+      "venue": "애니메이트 덴노지점 (JMF빌딩 아베노01 3층)",
+      "map_query": "大阪府大阪市阿倍野区阿倍野筋1-4-7 JMFビル阿倍野01 3F",
+      "lat": 34.64695,
+      "lon": 135.512314,
+      "notes": "UTA☆PRI GRAND SHOP 상품 3,000엔(세금 포함)마다 특전 비주얼 카드(전 36종) 1장 증정. 그림은 고를 수 없지만 YUKATA-MODE Ver.·Mystical Curiosities Ver.(샤이닝 사무소/레이징 엔터테인먼트)·BLACK GARDEN-memento- Ver. 중 시리즈는 고를 수 있어요(소진 시 종료). 이 매장은 UTA☆PRI GRAND SHOP 일부 전시도 있어요(공식 ☆ 표시). 매장별 전시·취급 상품은 UTA☆PRI GRAND SHOP 공식 HP에서 업데이트돼요.",
+      "thumb_small": "thumbs/6f8170083c5c36c7.webp",
+      "image_fb": "gfb/6f8170083c5c36c7.webp",
+      "image_local": "img/6f8170083c5c36c7.webp"
     }
   ]
 }

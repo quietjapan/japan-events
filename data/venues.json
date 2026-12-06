@@ -1407,6 +1407,16 @@
       "lat": 33.587925,
       "lon": 130.400894,
       "source": "https://moriarty-exhibition.com/"
+    },
+    {
+      "keys": [
+        "アニメイト天王寺",
+        "애니메이트 덴노지"
+      ],
+      "address": "大阪府大阪市阿倍野区阿倍野筋1-4-7 JMFビル阿倍野01 3F",
+      "lat": 34.64695,
+      "lon": 135.512314,
+      "source": "https://www.animate.co.jp/shop/tennoji/ (GSI 주소검색)"
     }
   ]
 }
