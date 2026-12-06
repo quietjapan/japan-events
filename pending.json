@@ -806,21 +806,6 @@
       "translation_check": true
     },
     {
-      "title_ko": "아이카츠 스타즈! 10주년 × 샤레CAFE 컬러풀 체크 (신주쿠·신사이바시)",
-      "title_ja": "アイカツスターズ! 10周年記念コラボカフェ【カラフルチェック】at 洒落CAFE",
-      "category": "콜라보카페",
-      "area": "도쿄",
-      "region": "tokyo",
-      "start": "2027-01-16",
-      "end": "2027-02-28",
-      "official_url": null,
-      "source_url": null,
-      "checked_date": "2026-11-28",
-      "lead_source": "collabo-cafe.com 대조",
-      "pending_reason": "2027년 1월 중순 시작 회기(collabo-cafe.com 단서), 공식 페이지 미확인 (2026-11-28)",
-      "translation_check": true
-    },
-    {
       "id": "osaka-pompompurin-abeno-qsmall-2026",
       "title_ko": "폼폼푸린 × 아베노 큐즈몰 15주년 콜라보 (크리스마스)",
       "title_ja": "あべのキューズモール×ポムポムプリン",
@@ -1290,6 +1275,23 @@
       "lon": 139.7152,
       "lead_source": "회장(애니메이트 온리숍 목록) 확인",
       "pending_reason": "공식 확인 완료(회장·기간). 2027년 4월 시작 회기라 시기 되면 게시 (2026-12-06)"
+    },
+    {
+      "id": "osaka-aikatsu-stars-10th-colorful-check-share-bigstep",
+      "title_ko": "아이카츠 스타즈! 10주년 기념 콜라보 카페 【컬러풀 체크】 at 샤레CAFE (신사이바시 BIGSTEP)",
+      "title_ja": "『アイカツスターズ！』10周年記念コラボカフェ【カラフルチェック】at 洒落CAFE",
+      "category": "콜라보카페",
+      "area": "오사카",
+      "region": "osaka",
+      "venue": "샤레CAFE 신사이바시 BIGSTEP점 (빅스텝 3층)",
+      "start": "2027-02-19",
+      "end": "2027-02-28",
+      "official_url": "https://shop.anique.jp/blogs/news/aikatsustars",
+      "pending_reason": "공식 확인 완료(회장·기간·시간 11:00~22:00, 콜라보 메뉴 L.O. 21:00). 메뉴·굿즈는 공식 「後日」 공개 예정. 2027년 2월 시작이라 상세가 나오면 게시 (2026-12-06, 이로하 제보)",
+      "checked_date": "2026-12-06",
+      "map_query": "大阪府大阪市中央区西心斎橋1-6-14 心斎橋ビッグステップ3F",
+      "lat": 34.67197,
+      "lon": 135.49872
     }
   ],
   "base_date": "2026-11-30"
