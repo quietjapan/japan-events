@@ -1417,6 +1417,17 @@
       "lat": 34.64695,
       "lon": 135.512314,
       "source": "https://www.animate.co.jp/shop/tennoji/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "洒落CAFE FLEUR 新宿マルイ本館",
+        "샤레CAFE FLEUR 신주쿠 마루이 본관",
+        "샤레 CAFE FLEUR"
+      ],
+      "address": "東京都新宿区新宿3-30-13 新宿マルイ本館8F",
+      "lat": 35.691158,
+      "lon": 139.703949,
+      "source": "https://shop.anique.jp/blogs/news/aipri_anime (GSI 주소검색 東京都新宿区新宿3-30-13)"
     }
   ]
 }
