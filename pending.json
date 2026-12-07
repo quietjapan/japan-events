@@ -1013,19 +1013,6 @@
       "translation_check": true
     },
     {
-      "id": "pend-haikyu-ball-to-issho-cafe-2612",
-      "title_ko": "하이큐!! 볼과 함께 카페 by Production I.G (3개 도시)",
-      "title_ja": "ハイキュー!! ボールと一緒カフェ by Production I.G",
-      "category": "콜라보카페",
-      "area": "도쿄",
-      "region": "tokyo",
-      "start": "2026-12-24",
-      "end": "2027-02-07",
-      "official_url": "https://haikyu-ball.ltr-online.com/",
-      "pending_reason": "공식 특설 페이지(ltr-online) 본문이 이미지/JS라 회장·기간 원문 미취득 (2026-12-04, collabo-cafe.com 대조 단서)",
-      "checked_date": "2026-12-04"
-    },
-    {
       "id": "pend-hetalia-smile-base-cafe-2701",
       "title_ko": "헤타리아 World★Stars × SMILE BASE CAFE (이케부쿠로·신사이바시·나고야)",
       "title_ja": "アニメ『ヘタリア World★Stars』Collaboration Cafe in SMILE BASE CAFE",
