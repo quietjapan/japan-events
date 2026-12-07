@@ -1428,6 +1428,17 @@
       "lat": 35.691158,
       "lon": 139.703949,
       "source": "https://shop.anique.jp/blogs/news/aipri_anime (GSI 주소검색 東京都新宿区新宿3-30-13)"
+    },
+    {
+      "keys": [
+        "ハンズ新宿店",
+        "핸즈 신주쿠점",
+        "東京都渋谷区千駄ヶ谷5-24-2"
+      ],
+      "address": "東京都渋谷区千駄ヶ谷5-24-2 タイムズスクエアビル2～8F",
+      "lat": 35.684647,
+      "lon": 139.703354,
+      "source": "https://store.hands.net/shinjuku/ (GSI 주소검색)"
     }
   ]
 }
