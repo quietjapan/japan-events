@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "range": [
-    "2026-11-30",
-    "2026-12-06"
+    "2026-12-01",
+    "2026-12-07"
   ],
   "metric": "open_detail(자세히 열람) 이벤트 수, 메인 사이트·본인 접속 제외",
   "items": [
@@ -11,7 +11,7 @@
       "title_ko": "명탐정 코난 다이너 (상설 콜라보 레스토랑)",
       "region": "tokyo",
       "opens": 13,
-      "users": 7
+      "users": 5
     },
     {
       "match": "fukuoka-jujutsu-world-crossstore",
@@ -98,15 +98,15 @@
       "users": 1
     },
     {
-      "match": "tokyo-chiikawa-clinic-ginza",
-      "title_ko": "치이카와 클리닉 (긴자 미라이 뮤지엄)",
+      "match": "tokyo-chiikawa-clinic-tokyoeki",
+      "title_ko": "치이카와 클리닉 (도쿄역 일번가 이치방 플라자)",
       "region": "tokyo",
       "opens": 1,
       "users": 1
     },
     {
-      "match": "tokyo-chiikawa-clinic-tokyoeki",
-      "title_ko": "치이카와 클리닉 (도쿄역 일번가 이치방 플라자)",
+      "match": "tokyo-shugochara-20th-genga-ten-solamachi",
+      "title_ko": "캐릭캐릭 체인지(しゅごキャラ！) 20주년 기념 원화전 ~The Unlocked Sparkle~ (도쿄 소라마치)",
       "region": "tokyo",
       "opens": 1,
       "users": 1

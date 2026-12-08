@@ -733,7 +733,7 @@
       "checked_date": "2026-12-07",
       "lead_source": "collabo-cafe.com 대조",
       "pending_reason": "유라쿠초 회장(12/11~12/20)은 마루이 공식 원문 확인 후 게시. 하카타·난바 회장은 마루이 공식 목록에 아직 기간 문구 없음 (2026-12-07)",
-      "translation_check": true
+      "title_ko_source": "한국 정식 출간 제목"
     },
     {
       "title_ko": "학생회에도 구멍은 있다! POP UP SHOP (보크스 아키하바라·오사카)",
@@ -776,7 +776,8 @@
       "end": "2026-12-31",
       "official_url": "https://qs-mall.jp/abeno/special-site/pompompurin-collaboration/",
       "pending_reason": "공식 특설 페이지 본문에 개최 기간 텍스트가 없음(이미지 표기, 산리오 공식 뉴스는 403) (2026-11-29, collabo-cafe.com 대조 단서)",
-      "checked_date": "2026-11-29"
+      "checked_date": "2026-11-29",
+      "translation_check": true
     },
     {
       "id": "tokyo-opera100-exhibition-vanilla-gallery",
@@ -789,7 +790,8 @@
       "end": "2027-01-24",
       "official_url": "https://www.vanilla-gallery.com/",
       "pending_reason": "바닐라 화랑 공식 사이트에 아직 미게재(다음 전시만 표시) (2026-11-29, collabo-cafe.com 대조 단서)",
-      "checked_date": "2026-11-29"
+      "checked_date": "2026-11-29",
+      "translation_check": true
     },
     {
       "id": "tokyo-hatsunemiku-patchwork-parade-hands",
@@ -802,7 +804,8 @@
       "end": "2027-01-10",
       "official_url": "https://hatsunemiku-hands.com/",
       "pending_reason": "공식 특설 사이트의 개최 기간이 이미지로만 표기(대체 텍스트도 다른 연도), 상품 발매일 12/11만 텍스트 (2026-11-29, collabo-cafe.com 대조 단서)",
-      "checked_date": "2026-11-29"
+      "checked_date": "2026-11-29",
+      "title_ko_source": "한국 공식 표기 (크립톤 퓨처 미디어 한국어 표기)"
     },
     {
       "id": "tokyo-keroro-fuwamelody-popup-hands-kinokuniya",
@@ -815,7 +818,8 @@
       "end": "2026-12-27",
       "official_url": "https://anicloset.com/lp_pop_up_keroro_fuwamelody",
       "pending_reason": "ANICLOSET. 공식 LP 본문에 기간·점포 텍스트 미취득(이미지/JS) (2026-11-29, collabo-cafe.com 대조 단서)",
-      "checked_date": "2026-11-29"
+      "checked_date": "2026-11-29",
+      "translation_check": true
     },
     {
       "id": "tokyo-osananajimi-complex-popup-ikebukuro-pparco",
@@ -828,7 +832,8 @@
       "end": "2027-01-05",
       "official_url": "https://x.com/thechara_2014",
       "pending_reason": "공식 웹페이지 미확보(주최 X 고지만) (2026-11-29, collabo-cafe.com 대조 단서)",
-      "checked_date": "2026-11-29"
+      "checked_date": "2026-11-29",
+      "translation_check": true
     },
     {
       "id": "tokyo-onepiece-chopper-party-miyashita-park",
@@ -841,7 +846,8 @@
       "end": "2026-12-06",
       "official_url": "https://onepiece-base.com/basecrew/chopper-party",
       "pending_reason": "공식 ONE PIECE BASE 페이지가 JS 화면이라 일시·장소 원문 미취득 (2026-11-29, collabo-cafe.com 대조 단서)",
-      "checked_date": "2026-11-29"
+      "checked_date": "2026-11-29",
+      "translation_check": true
     },
     {
       "id": "tokyo-tenipuristo-dec-shinjuku-marui",
@@ -860,7 +866,8 @@
       "pending_reason": "무빅 공식 특설 페이지에 회장(신주쿠 마루이 아넥스 1F)만 텍스트, 12월 기간은 이미지로만 표기·마루이 공식 페이지는 JS라 원문 미취득 (2026-11-30, collabo-cafe.com 대조 단서)",
       "map_query": "東京都新宿区新宿3-1-26",
       "lat": 35.6901,
-      "lon": 139.706
+      "lon": 139.706,
+      "translation_check": true
     },
     {
       "checked_date": "2026-12-01",
@@ -995,7 +1002,7 @@
       "pending_reason": "점포·기간이 주최 AMNIBUS X 이미지에만 있고 공식 웹페이지 미확인 (2026-12-03, collabo-cafe.com 대조 단서)",
       "checked_date": "2026-12-03",
       "lead_source": "collabo-cafe.com 대조",
-      "translation_check": true
+      "title_ko_source": "한국 정식 방영·출간 제목 (널리 쓰이는 공식 표기)"
     },
     {
       "title_ko": "도베와 노라 POP UP STORE ~개가 준 다정한 세계로~ (하카타 등 5도시 순회)",
@@ -1023,7 +1030,8 @@
       "end": "2027-03-15",
       "official_url": "https://smilebase.co.jp/shop/83/",
       "pending_reason": "SMILE BASE CAFE 공식 점포 페이지에 이벤트명만 있고 점포별 기간 텍스트 미취득 (2026-12-04, collabo-cafe.com 대조 단서)",
-      "checked_date": "2026-12-04"
+      "checked_date": "2026-12-04",
+      "translation_check": true
     },
     {
       "id": "pend-aobuta-dearfriend-fair-gamers",
@@ -1036,7 +1044,8 @@
       "end": "2027-01-17",
       "official_url": "https://www.gamers.co.jp/contents/event_fair/detail.php?id=7900",
       "pending_reason": "게이머즈 공식 페이지 403으로 원문 미확인 (2026-12-04, collabo-cafe.com 대조 단서)",
-      "checked_date": "2026-12-04"
+      "checked_date": "2026-12-04",
+      "translation_check": true
     },
     {
       "id": "pend-nikke-gift-from-goddess-shibuya-parco",
@@ -1048,8 +1057,9 @@
       "start": "2026-12-11",
       "end": "2026-12-27",
       "official_url": "https://games.parco.jp/news/detail/?id=166",
-      "pending_reason": "PARCO GAMES 공식 페이지 504로 원문 미확인 (2026-12-04, collabo-cafe.com 대조 단서)",
-      "checked_date": "2026-12-04"
+      "pending_reason": "PARCO GAMES 공식 페이지 504로 원문 미확인 (2026-12-04, collabo-cafe.com 대조 단서) [12/8 재확인: games.parco.jp 여전히 504]",
+      "checked_date": "2026-12-04",
+      "translation_check": true
     },
     {
       "id": "pend-rilakkuma-kimetsu-popup-osaka-lucua",
@@ -1063,7 +1073,8 @@
       "end": "2027-02-28",
       "official_url": "https://rilakkuma-anime.com/rilakkuma-kimetsu/",
       "pending_reason": "공식 확인 완료(회장·기간). 2027년 2월 이후 시작 회기라 시기 되면 게시, 입장 방법은 공식 「後日公開予定」 (2026-12-05, collabo-cafe.com 대조 단서)",
-      "checked_date": "2026-12-05"
+      "checked_date": "2026-12-05",
+      "title_ko_source": "한국 정식 출간·방영 제목"
     },
     {
       "id": "pend-rilakkuma-kimetsu-popup-hakata-marui",
@@ -1080,7 +1091,8 @@
       "checked_date": "2026-12-05",
       "map_query": "福岡県福岡市博多区博多駅中央街9-1",
       "lat": 33.58884,
-      "lon": 130.419357
+      "lon": 130.419357,
+      "title_ko_source": "한국 정식 출간·방영 제목"
     },
     {
       "id": "osaka-drstone-ten-kagaku-oukoku-museum-atc",
@@ -1097,7 +1109,8 @@
       "checked_date": "2026-12-05",
       "map_query": "大阪府大阪市住之江区南港北2-1-10 アジア太平洋トレードセンター",
       "lat": 34.638329,
-      "lon": 135.412613
+      "lon": 135.412613,
+      "translation_check": true
     },
     {
       "id": "osaka-moriarty-ten-10th-space-gratus",
@@ -1114,7 +1127,8 @@
       "checked_date": "2026-12-05",
       "map_query": "大阪府大阪市浪速区日本橋4-15-17 アニメイト大阪日本橋別館",
       "lat": 34.660889,
-      "lon": 135.504944
+      "lon": 135.504944,
+      "translation_check": true
     },
     {
       "id": "fukuoka-moriarty-ten-10th-space-galleria",
@@ -1131,7 +1145,8 @@
       "checked_date": "2026-12-05",
       "map_query": "福岡市中央区天神2-1-1 ラシック福岡天神8F",
       "lat": 33.587925,
-      "lon": 130.400894
+      "lon": 130.400894,
+      "translation_check": true
     },
     {
       "checked_date": "2026-12-06",
@@ -1182,7 +1197,6 @@
       "checked_date": "2026-12-06",
       "added": "2026-12-06",
       "source_tier": "sns",
-      "translation_check": true,
       "id": "pend-avengers-doomsday-popup-shibuya-tsutaya",
       "title_ko": "어벤져스: 둠스데이 개봉 기념 POP-UP EVENT (SHIBUYA TSUTAYA)",
       "title_ja": "『アベンジャーズ／ドゥームズデイ』公開記念 POP-UP EVENT",
@@ -1199,7 +1213,8 @@
       "lead_source": "다른 캘린더(collabo-cafe.com) 대조",
       "pending_reason": "공식 발표가 마블 스튜디오 공식 X 게시물뿐, SHIBUYA TSUTAYA 공식 이벤트 페이지 미게재 (2026-12-06)",
       "lat": 35.659824,
-      "lon": 139.700226
+      "lon": 139.700226,
+      "title_ko_source": "마블 공식 한국어 개봉 제목"
     },
     {
       "checked_date": "2026-12-06",
@@ -1238,7 +1253,8 @@
       "checked_date": "2026-12-06",
       "map_query": "大阪府大阪市中央区西心斎橋1-6-14 心斎橋ビッグステップ3F",
       "lat": 34.67197,
-      "lon": 135.49872
+      "lon": 135.49872,
+      "translation_check": true
     },
     {
       "id": "osaka-iruma-ifmafia-popup-namba-marui",
@@ -1258,8 +1274,8 @@
       "thumbnail": "https://www.0101.co.jp/contents2/storenews/085/5f8356a62a98ef11c14d7bc232e9793d_02_01.jpg",
       "thumbnail_source": "https://www.0101.co.jp/085/event/detail.html?article_seq=146067&article_type=sto",
       "checked_date": "2026-12-07",
-      "translation_check": true,
-      "pending_reason": "공식 확인 완료(마루이 공식 원문 2027/1/29~2/7). 2027년 1월 말 시작 회기라 시기 되면 게시 (2026-12-07)"
+      "pending_reason": "공식 확인 완료(마루이 공식 원문 2027/1/29~2/7). 2027년 1월 말 시작 회기라 시기 되면 게시 (2026-12-07)",
+      "title_ko_source": "한국 정식 출간 제목"
     },
     {
       "id": "fukuoka-iruma-ifmafia-popup-hakata-marui",
@@ -1279,8 +1295,8 @@
       "thumbnail": "https://www.0101.co.jp/contents2/storenews/090/0272b4bdce887a27ccc7039f9c3707a4_02_01.jpg",
       "thumbnail_source": "https://www.0101.co.jp/090/event/detail.html?article_seq=146084&article_type=sto",
       "checked_date": "2026-12-07",
-      "translation_check": true,
-      "pending_reason": "공식 확인 완료(마루이 공식 원문 2027/2/19~2/28). 2027년 2월 시작 회기라 시기 되면 게시 (2026-12-07)"
+      "pending_reason": "공식 확인 완료(마루이 공식 원문 2027/2/19~2/28). 2027년 2월 시작 회기라 시기 되면 게시 (2026-12-07)",
+      "title_ko_source": "한국 정식 출간 제목"
     },
     {
       "id": "osaka-kusuriya-movie-popup-namba-marui",
@@ -1323,6 +1339,98 @@
       "checked_date": "2026-12-07",
       "translation_check": true,
       "pending_reason": "공식 확인 완료(마루이 공식 원문 2027/3/5~3/14). 2027년 3월 시작 회기라 시기 되면 게시 (2026-12-07)"
+    },
+    {
+      "checked_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "source_tier": "official",
+      "added": "2026-12-08",
+      "id": "pend-chiikawa-pocket-popup5-hakata-marui",
+      "title_ko": "치이카와 포켓 POP UP STORE 제5탄 (하카타 마루이)",
+      "area": "후쿠오카",
+      "region": "fukuoka",
+      "venue": "하카타 마루이 7층 이벤트 스페이스",
+      "map_query": "福岡県福岡市博多区博多駅中央街9-1",
+      "start": "2027-01-29",
+      "end": "2027-02-14",
+      "notes": "10:00~19:00. 연말연시 영업일·시간은 시설 영업에 따름(공식). 혼잡 시 영업 종료 30분 전 최종 입장. 2,200엔(세금 포함) 이상 구매 시 「ちいぽけ POP UP STORE 전용 쇼퍼」와 홈 아이템 스티커(야칸과 스토브) 증정.",
+      "evidence": [
+        {
+          "url": "https://jp.chiikawa-pocket.com/ja/news/26121071/",
+          "tier": "official",
+          "quote": "＜福岡＞ 2027/1/29(金)〜2/14(日) 博多マルイ 7F イベントスペース 10:00-19:00",
+          "checked": "2026-12-08"
+        }
+      ],
+      "lead_source": "캘린더 대조(collabo-cafe.com) 후 공식 확인",
+      "title_ja": "ちいかわぽけっと POP UP STORE 第5弾",
+      "category": "팝업스토어",
+      "reservation": "공식 안내 확인 (회장별 입장 방법은 공식 「詳細はこちら」 페이지)",
+      "price": "굿즈 별도",
+      "official_url": "https://jp.chiikawa-pocket.com/ja/news/26121071/",
+      "thumbnail": "https://www.applibot.co.jp/news/wp-content/uploads/2026/12/popup_main_vol.5_1920-1080-1024x576-1.png",
+      "thumbnail_source": "https://www.applibot.co.jp/news/202612071308234872/",
+      "copyright": "©nagano / chiikawa committee Developed by Applibot, Inc.",
+      "series": "chiikawa-pocket-popup5-2026",
+      "title_ko_source": "치이카와 한국 정식 표기",
+      "summary_ko": "게임 앱 『치이카와 포켓』 공식 굿즈 제5탄(백설공주·서커스 테마) 발매 기념 POP UP STORE예요. 2,200엔 이상 사면 전용 쇼퍼와 게임 아이템 시리얼 스티커를 줘요.",
+      "gallery": [
+        {
+          "group": "공식 굿즈 제5탄 (공식)",
+          "img": "https://www.applibot.co.jp/news/wp-content/uploads/2026/12/goods_shirayukihime_badge_thumbnail_001_c-1024x853.jpg",
+          "caption_ko": "백설공주 트레이딩 자수 캔배지 (전 7종)",
+          "caption_ja": "白雪姫なトレーディング刺繍缶バッジ（全7種）",
+          "price": "1개 385엔 / BOX 2,695엔 (세금 포함)",
+          "source": "https://www.applibot.co.jp/news/202612071308234872/"
+        },
+        {
+          "group": "공식 굿즈 제5탄 (공식)",
+          "img": "https://www.applibot.co.jp/news/wp-content/uploads/2026/12/goods_shirayukihime_totebag_thumbnail_002_c-1-1024x853.jpg",
+          "caption_ko": "백설공주 큰 토트백",
+          "caption_ja": "白雪姫な大きめトートバッグ",
+          "price": "3,630엔 (세금 포함)",
+          "source": "https://www.applibot.co.jp/news/202612071308234872/"
+        },
+        {
+          "group": "공식 굿즈 제5탄 (공식)",
+          "img": "https://www.applibot.co.jp/news/wp-content/uploads/2026/12/goods_shirayukihime_magcup_thumbnail_c-1024x853.jpg",
+          "caption_ko": "백설공주 사과 머그컵 (전 3종)",
+          "caption_ja": "白雪姫なりんごのマグカップ（全3種）",
+          "price": "각 2,200엔 (세금 포함)",
+          "source": "https://www.applibot.co.jp/news/202612071308234872/"
+        },
+        {
+          "group": "공식 굿즈 제5탄 (공식)",
+          "img": "https://www.applibot.co.jp/news/wp-content/uploads/2026/12/goods_shirayukihime_teapot_thumbnail_001_c-1-1024x853.jpg",
+          "caption_ko": "백설공주 사과 티포트",
+          "caption_ja": "白雪姫なりんごのティーポット",
+          "price": "3,300엔 (세금 포함)",
+          "source": "https://www.applibot.co.jp/news/202612071308234872/"
+        },
+        {
+          "group": "공식 굿즈 제5탄 (공식)",
+          "img": "https://www.applibot.co.jp/news/wp-content/uploads/2026/12/goods_circus_acrylicstand_thumbnail_001-1_c-1-1024x853.jpg",
+          "caption_ko": "서커스 트레이딩 아크릴 스탠드 (전 7종)",
+          "caption_ja": "サーカスなトレーディングアクリルスタンド（全7種）",
+          "price": "1개 495엔 / BOX 3,465엔 (세금 포함)",
+          "source": "https://www.applibot.co.jp/news/202612071308234872/"
+        },
+        {
+          "group": "공식 굿즈 제5탄 (공식)",
+          "img": "https://www.applibot.co.jp/news/wp-content/uploads/2026/12/goods_picnic_stickerbook_thumbnail_001_c-1-1024x853.jpg",
+          "caption_ko": "피크닉 스티커 북",
+          "caption_ja": "ピクニックなシール帳",
+          "price": "990엔 (세금 포함)",
+          "source": "https://www.applibot.co.jp/news/202612071308234872/"
+        }
+      ],
+      "gallery_source": "https://www.applibot.co.jp/news/202612071308234872/",
+      "gallery_note": "이미지는 아프리봇 공식 보도자료 이미지(실제와 다를 수 있음)",
+      "source_url": "https://jp.chiikawa-pocket.com/ja/news/26121071/",
+      "summary_source": "https://jp.chiikawa-pocket.com/ja/news/26121071/",
+      "pending_reason": "공식 확인 완료(회장·기간). 2027년 1월 말 시작 회기라 시기 되면 게시 (2026-12-08, collabo-cafe.com 대조 단서)",
+      "lat": 33.58884,
+      "lon": 130.419357
     }
   ],
   "base_date": "2026-11-30"

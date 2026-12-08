@@ -1,6 +1,6 @@
 {
   "base_date": "2026-12-07",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "is_sample": false,
   "events": [
     {
@@ -971,338 +971,6 @@
       "image_fb": "gfb/1e75d398f8faf7f4.webp",
       "image_local": "img/1e75d398f8faf7f4.webp",
       "added": "2026-10-19"
-    },
-    {
-      "title_ko": "MAPPA EXPO 15주년",
-      "title_ja": "MAPPA EXPO 15th Anniversary",
-      "category": "전시·행사",
-      "area": "도쿄",
-      "venue": "YURAKUCHO MUSEUM (도쿄 국제포럼 지하 1층)",
-      "start": "2026-09-16",
-      "end": "2026-12-07",
-      "reservation": "필요",
-      "price": "일반 예매 2,000엔 / 현장 2,200엔",
-      "official_url": "https://expo.mappa.co.jp",
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000006.000185143.html",
-      "notes": "일시 지정제(로손티켓). 전기 ~10/25, 후기 10/28~, 10/26·27 휴관",
-      "checked_date": "2026-10-15",
-      "thumbnail": "https://storage.googleapis.com/production-os-assets/assets/5c5951b0-2b73-46c2-bfac-800b244055a6",
-      "thumbnail_source": "https://expo.mappa.co.jp",
-      "map_query": "東京都千代田区丸の内3丁目5番1号",
-      "evidence": [
-        {
-          "url": "https://expo.mappa.co.jp",
-          "tier": "official",
-          "quote": "0005 東京都千代田区丸の内3丁目5番1号 東京国際フォーラム地下1階 会期 2026年9月16日(水)〜2026年12月7日(月) 前期日程:2026年9月16日(水)〜2026年10月25日(日) 後期日程:2026年1",
-          "checked": "2026-10-22"
-        },
-        {
-          "url": "https://prtimes.jp/main/html/rd/p/000000006.000185143.html",
-          "tier": "aggregator",
-          "quote": "05 東京都千代田区丸の内3丁目5番1号 東京国際フォーラム地下1階 ■会期 :2026年9月16日(水)〜2026年12月7日(月) 前期日程:2026年9月16日(水)〜2026年10月25日(日) 後期日程:2026年1",
-          "checked": "2026-10-22"
-        }
-      ],
-      "source_tier": "official",
-      "verified_at": "2026-10-22",
-      "lat": 35.677,
-      "lon": 139.7635,
-      "translation_check": true,
-      "summary_ko": "애니메이션 스튜디오 MAPPA 창립 15주년 기념 전시예요. 『체인소맨 레제편』, 『진격의 거인』, 『주술회전』 등 MAPPA 작품의 세계관을 다양한 연출로 체험할 수 있어요.",
-      "summary_source": "https://expo.mappa.co.jp",
-      "gallery": [
-        {
-          "group": "체인소맨 레제편",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_8a311737-566e-425d-a9fe-f71ef5b94b35_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_8a311737-566e-425d-a9fe-f71ef5b94b35.webp",
-          "caption_ko": "15주년 KV 아크릴 블록 4,400엔",
-          "caption_ja": "アクリルブロック【15th KV：劇場版『チェンソーマン レゼ篇』】",
-          "img_fb": "gfb/72afa5f16cc365ed.webp",
-          "img_local": "img/1122024fe8e31984.webp"
-        },
-        {
-          "group": "체인소맨 레제편",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_0c55f573-22e0-471a-a547-31d1ad7e8ccc_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_0c55f573-22e0-471a-a547-31d1ad7e8ccc.webp",
-          "caption_ko": "15주년 KV 미스트그래프 22,000엔",
-          "caption_ja": "ミストグラフ【15th KV：劇場版『チェンソーマン レゼ篇』】",
-          "img_fb": "gfb/0cd867dd01c1aa31.webp",
-          "img_local": "img/b1d7886590a3bc7c.webp"
-        },
-        {
-          "group": "체인소맨 레제편",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_722fb2c8-d910-42fb-8917-b56b1af5f910_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_722fb2c8-d910-42fb-8917-b56b1af5f910.webp",
-          "caption_ko": "새 일러스트 클리어 파일 (덴지) 700엔",
-          "caption_ja": "クリアファイル【描き下ろし：劇場版『チェンソーマン レゼ篇』】デンジ",
-          "img_fb": "gfb/be28b745615d1afd.webp",
-          "img_local": "img/6d0f88a53d9ce551.webp"
-        },
-        {
-          "group": "체인소맨 레제편",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_2106c837-4507-426b-828e-c4a756b54e2b_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_2106c837-4507-426b-828e-c4a756b54e2b.webp",
-          "caption_ko": "새 일러스트 클리어 파일 (레제) 700엔",
-          "caption_ja": "クリアファイル【描き下ろし：劇場版『チェンソーマン レゼ篇』】レゼ",
-          "img_fb": "gfb/b44cdec9c5eed83c.webp",
-          "img_local": "img/6dd9c771eee307dd.webp"
-        },
-        {
-          "group": "체인소맨 레제편",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_0e9bd0d8-2355-48c5-b7d0-676078705e8f_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_0e9bd0d8-2355-48c5-b7d0-676078705e8f.webp",
-          "caption_ko": "새 일러스트 아크릴 패널 (덴지) 3,300엔",
-          "caption_ja": "アクリルパネル【描き下ろし：劇場版『チェンソーマン レゼ篇』】デンジ",
-          "img_fb": "gfb/300fb2496c775e44.webp",
-          "img_local": "img/201ac56f6d3f7cba.webp"
-        },
-        {
-          "group": "체인소맨 레제편",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_dbc826c0-c8a7-4653-870d-a31708734feb_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_dbc826c0-c8a7-4653-870d-a31708734feb.webp",
-          "caption_ko": "새 일러스트 아크릴 패널 (레제) 3,300엔",
-          "caption_ja": "アクリルパネル【描き下ろし：劇場版『チェンソーマン レゼ篇』】レゼ",
-          "img_fb": "gfb/b5c09638be366b6c.webp",
-          "img_local": "img/5cd11e4e2b10a62a.webp"
-        },
-        {
-          "group": "체인소맨 레제편",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_ef6a61cd-7c48-475c-b580-0ef5d5c674d5_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_ef6a61cd-7c48-475c-b580-0ef5d5c674d5.webp",
-          "caption_ko": "새 일러스트 A3 포스터 (덴지) 1,700엔",
-          "caption_ja": "A3ポスター【描き下ろし：劇場版『チェンソーマン レゼ篇』】デンジ",
-          "img_fb": "gfb/f4e6229f8a392553.webp",
-          "img_local": "img/95e424a871c1aeb1.webp"
-        },
-        {
-          "group": "체인소맨 레제편",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_387e1591-6e50-4b4a-9d27-78b4dbaef223_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_387e1591-6e50-4b4a-9d27-78b4dbaef223.webp",
-          "caption_ko": "새 일러스트 A3 포스터 (레제) 1,700엔",
-          "caption_ja": "A3ポスター【描き下ろし：劇場版『チェンソーマン レゼ篇』】レゼ",
-          "img_fb": "gfb/49f654b58b5cf81d.webp",
-          "img_local": "img/5cc4ef0afcfcd2f1.webp"
-        },
-        {
-          "group": "체인소맨 레제편",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_79c048c7-6910-4919-9093-802c8590226b_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_79c048c7-6910-4919-9093-802c8590226b.webp",
-          "caption_ko": "새 일러스트 토트백 (덴지) 2,200엔",
-          "caption_ja": "トートバッグ【描き下ろし：劇場版『チェンソーマン レゼ篇』】デンジ",
-          "img_fb": "gfb/ffb3a275f430b353.webp",
-          "img_local": "img/09e54ddcd1f43b4d.webp"
-        },
-        {
-          "group": "체인소맨 레제편",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_e52bfbe4-a21e-4228-a4d2-83590d460343_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_e52bfbe4-a21e-4228-a4d2-83590d460343.webp",
-          "caption_ko": "새 일러스트 토트백 (레제) 2,200엔",
-          "caption_ja": "トートバッグ【描き下ろし：劇場版『チェンソーマン レゼ篇』】レゼ",
-          "img_fb": "gfb/1b06d5d900152796.webp",
-          "img_local": "img/ae44a08b6647ee95.webp"
-        },
-        {
-          "group": "주술회전",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_7fcfb639-4138-46c7-b903-cee7e234a4dd_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_7fcfb639-4138-46c7-b903-cee7e234a4dd.webp",
-          "caption_ko": "15주년 KV 아크릴 블록 4,400엔",
-          "caption_ja": "アクリルブロック【15th KV：アニメ『呪術廻戦』】",
-          "img_fb": "gfb/029dbb4f7f9fa0cc.webp",
-          "img_local": "img/773cc4a11f96eebe.webp"
-        },
-        {
-          "group": "주술회전",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_53bd4c7f-4ef7-47ce-972d-119a4f9a9787_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_53bd4c7f-4ef7-47ce-972d-119a4f9a9787.webp",
-          "caption_ko": "15주년 KV 미스트그래프 22,000엔",
-          "caption_ja": "ミストグラフ【15th KV：アニメ『呪術廻戦』】",
-          "img_fb": "gfb/c9a4b36699a5abca.webp",
-          "img_local": "img/bc381d62dbf6a824.webp"
-        },
-        {
-          "group": "주술회전",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_017c090a-ceba-4baa-9e04-9a60569e9acd_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_017c090a-ceba-4baa-9e04-9a60569e9acd.webp",
-          "caption_ko": "새 일러스트 아크릴 패널 (회옥·옥절) 3,300엔",
-          "caption_ja": "アクリルパネル【描き下ろし：アニメ『呪術廻戦』「懐玉・玉折」】",
-          "img_fb": "gfb/75e26b92bc0b9b43.webp",
-          "img_local": "img/4e2c2c708fa6d3f5.webp"
-        },
-        {
-          "group": "주술회전",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_354079c2-3589-422b-b948-83b46960f7d0_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_354079c2-3589-422b-b948-83b46960f7d0.webp",
-          "caption_ko": "새 일러스트 A3 포스터 (회옥·옥절) 1,700엔",
-          "caption_ja": "A3ポスター【描き下ろし：アニメ『呪術廻戦』「懐玉・玉折」】",
-          "img_fb": "gfb/ca5b619a59522f3f.webp",
-          "img_local": "img/32ce03606ff0f536.webp"
-        },
-        {
-          "group": "주술회전",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_5aceee18-9af6-434d-8887-78863ff79528_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_5aceee18-9af6-434d-8887-78863ff79528.webp",
-          "caption_ko": "새 일러스트 아크릴 패널 (극장판 0) 3,300엔",
-          "caption_ja": "アクリルパネル【描き下ろし：『劇場版 呪術廻戦 0』】",
-          "img_fb": "gfb/c89b8498f93e0a92.webp",
-          "img_local": "img/2fa8dc1ab705d13b.webp"
-        },
-        {
-          "group": "주술회전",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_d3aa0f9f-fe67-4768-9e07-759f68f59e22_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_d3aa0f9f-fe67-4768-9e07-759f68f59e22.webp",
-          "caption_ko": "새 일러스트 A3 포스터 (극장판 0) 1,700엔",
-          "caption_ja": "A3ポスター【描き下ろし：『劇場版 呪術廻戦 0』】",
-          "img_fb": "gfb/69b7aa5807f7d1be.webp",
-          "img_local": "img/d55d328b42bb08d1.webp"
-        },
-        {
-          "group": "주술회전",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_6b10e87c-073d-4d33-8d19-340b4b1eac5f_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_6b10e87c-073d-4d33-8d19-340b4b1eac5f.webp",
-          "caption_ko": "새 일러스트 아크릴 패널 (시부야 사변) 3,300엔",
-          "caption_ja": "アクリルパネル【描き下ろし：アニメ『呪術廻戦』「渋谷事変」】",
-          "img_fb": "gfb/a7f2ad52e4615a2d.webp",
-          "img_local": "img/546ceba2e28b3df5.webp"
-        },
-        {
-          "group": "주술회전",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_b6569b25-be40-4714-93d7-0dcd52daf893_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_b6569b25-be40-4714-93d7-0dcd52daf893.webp",
-          "caption_ko": "새 일러스트 A3 포스터 (시부야 사변) 1,700엔",
-          "caption_ja": "A3ポスター【描き下ろし：アニメ『呪術廻戦』「渋谷事変」】",
-          "img_fb": "gfb/0e531cb917b5e11a.webp",
-          "img_local": "img/6c63d303442056d9.webp"
-        },
-        {
-          "group": "주술회전",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_ad497be1-9ad7-4e95-a844-b0f9126ab3ca_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_ad497be1-9ad7-4e95-a844-b0f9126ab3ca.webp",
-          "caption_ko": "새 일러스트 아크릴 패널 (사멸회유 전편) 3,300엔",
-          "caption_ja": "アクリルパネル【描き下ろし：アニメ『呪術廻戦』「死滅回游 前編」】",
-          "img_fb": "gfb/510970a0abe551bc.webp",
-          "img_local": "img/de9ac3b99c447650.webp"
-        },
-        {
-          "group": "주술회전",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_540d59e6-41b6-4975-935b-9f326456ef85_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_540d59e6-41b6-4975-935b-9f326456ef85.webp",
-          "caption_ko": "새 일러스트 A3 포스터 (사멸회유 전편) 1,700엔",
-          "caption_ja": "A3ポスター【描き下ろし：アニメ『呪術廻戦』「死滅回游 前編」】",
-          "img_fb": "gfb/da3437bbf2ed0c55.webp",
-          "img_local": "img/f50453e2588f4f51.webp"
-        },
-        {
-          "group": "진격의 거인",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_1123f3c4-7d27-41ce-a9fc-8769352ba3cb_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_1123f3c4-7d27-41ce-a9fc-8769352ba3cb.webp",
-          "caption_ko": "15주년 KV 아크릴 블록 4,400엔",
-          "caption_ja": "アクリルブロック【15th KV：『進撃の巨人』The Final Season】",
-          "img_fb": "gfb/6dbd10bd06fcff59.webp",
-          "img_local": "img/a26770ebe675e756.webp"
-        },
-        {
-          "group": "진격의 거인",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_5a0f8f56-2b1b-4e61-ae6d-6e5ad62094d9_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_5a0f8f56-2b1b-4e61-ae6d-6e5ad62094d9.webp",
-          "caption_ko": "15주년 KV A3 클리어 포스터 2,200엔",
-          "caption_ja": "A3クリアポスター【15th KV：『進撃の巨人』The Final Season】",
-          "img_fb": "gfb/a5f0ee8e8c9dd9ce.webp",
-          "img_local": "img/0a265b8c855cf2de.webp"
-        },
-        {
-          "group": "진격의 거인",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_4fd702b1-eaae-4ccd-85bf-9cbf8fad98cf_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_4fd702b1-eaae-4ccd-85bf-9cbf8fad98cf.webp",
-          "caption_ko": "15주년 KV 티셔츠 5,500엔",
-          "caption_ja": "Tシャツ【15th KV：『進撃の巨人』The Final Season】",
-          "img_fb": "gfb/cfcfeb85ebec228c.webp",
-          "img_local": "img/dfe12d05a8d87d3a.webp"
-        },
-        {
-          "group": "진격의 거인",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_28dc7890-f759-4964-93fb-6bf240b0c4e9_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_28dc7890-f759-4964-93fb-6bf240b0c4e9.webp",
-          "caption_ko": "새 일러스트 클리어 파일 700엔",
-          "caption_ja": "クリアファイル【描き下ろし：『進撃の巨人』The Final Season】",
-          "img_fb": "gfb/440314eb7cd87ec9.webp",
-          "img_local": "img/a6abc670de895d54.webp"
-        },
-        {
-          "group": "진격의 거인",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_1c1c36ec-a7e9-4b15-9855-fe61c3aad24f_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_1c1c36ec-a7e9-4b15-9855-fe61c3aad24f.webp",
-          "caption_ko": "새 일러스트 아크릴 패널 3,300엔",
-          "caption_ja": "アクリルパネル【描き下ろし：『進撃の巨人』The Final Season】",
-          "img_fb": "gfb/cfdaadbc7a8abb4f.webp",
-          "img_local": "img/4eec15f6fe0cac05.webp"
-        },
-        {
-          "group": "진격의 거인",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_9c7ca85b-2a40-4a4f-b92f-dea95f8cff69_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_9c7ca85b-2a40-4a4f-b92f-dea95f8cff69.webp",
-          "caption_ko": "새 일러스트 A3 포스터 1,700엔",
-          "caption_ja": "A3ポスター【描き下ろし：『進撃の巨人』The Final Season】",
-          "img_fb": "gfb/16c769f4c3460920.webp",
-          "img_local": "img/b7de649d7a4af311.webp"
-        },
-        {
-          "group": "진격의 거인",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_a05d8516-584d-4966-8d70-b1bbe75abb8c_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_a05d8516-584d-4966-8d70-b1bbe75abb8c.webp",
-          "caption_ko": "새 일러스트 티셔츠 5,500엔",
-          "caption_ja": "Tシャツ【描き下ろし：『進撃の巨人』The Final Season】",
-          "img_fb": "gfb/138e62c64983ef8f.webp",
-          "img_local": "img/88dbf2bce3d1b5ce.webp"
-        },
-        {
-          "group": "진격의 거인",
-          "source": "https://expo.mappa.co.jp/goods",
-          "img": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_b92337be-a0cd-4be1-8b2d-528418a97fa5_small.webp",
-          "full": "https://storage.googleapis.com/studio-design-asset-files/projects/brqEPrDrO4/s-1500x1500_v-fms_webp_b92337be-a0cd-4be1-8b2d-528418a97fa5.webp",
-          "caption_ko": "새 일러스트 토트백 2,200엔",
-          "caption_ja": "トートバッグ【描き下ろし：『進撃の巨人』The Final Season】",
-          "img_fb": "gfb/da75b8da9b2d7590.webp",
-          "img_local": "img/9e4b9fb04568b5ba.webp"
-        }
-      ],
-      "gallery_source": "https://expo.mappa.co.jp/goods",
-      "gallery_note": "체인소맨·주술회전·진격의 거인 굿즈 일부만 골랐어요. 다른 작품 굿즈 전체는 공식 굿즈 페이지에서",
-      "gallery_more": {
-        "url": "https://expo.mappa.co.jp/goods",
-        "label": "MAPPA EXPO 굿즈 전체 보기 (공식)"
-      },
-      "thumb_small": "thumbs/b0a3cb14434d4591.webp",
-      "region": "tokyo",
-      "image_fb": "gfb/b0a3cb14434d4591.webp",
-      "image_local": "img/b0a3cb14434d4591.webp",
-      "added": "2026-10-15"
     },
     {
       "title_ko": "후와후완더 시나모롤 파크",
@@ -3960,7 +3628,6 @@
       "thumbnail": "https://assets.1kuji.com/uploads/product/top_banner/10788/c2f8ee0d-8933-40b8-9034-f0597e793ccd.webp",
       "thumbnail_source": "https://1kuji.com/products/hxh8_2",
       "thumb_kind": "product",
-      "translation_check": true,
       "summary_ko": "『헌터×헌터』 키메라 앤트편 이치방쿠지 재판매예요. A상 메르엠, B상 네테로 등 MASTERLISE 피규어가 중심이고, 라스트원상은 곤(성장 ver.) 피규어예요.",
       "summary_source": "https://1kuji.com/products/hxh8_2",
       "gallery": [
@@ -4271,7 +3938,8 @@
       "region": "all",
       "image_fb": "gfb/6eb4bc8d1b2dd4c8.webp",
       "image_local": "img/6eb4bc8d1b2dd4c8.webp",
-      "added": "2026-10-19"
+      "added": "2026-10-19",
+      "title_ko_source": "한국 정식 출간·방영 제목"
     },
     {
       "title_ko": "이치방쿠지 카드캡터 사쿠라 클리어 카드편 ~Blessed collection~",
@@ -8197,50 +7865,6 @@
       "copyright": "©麻生周一／集英社・PK学園R"
     },
     {
-      "id": "osaka-code-geass-20th-exhibition",
-      "title_ko": "코드기어스 20주년 전시회 (오사카)",
-      "title_ja": "コードギアス20周年展示会 大阪会場",
-      "category": "전시·행사",
-      "area": "오사카",
-      "venue": "Space Gratus (애니메이트 오사카 닛폰바시 별관 3층)",
-      "start": "2026-11-06",
-      "end": "2026-12-07",
-      "reservation": "11/6~8은 일시 지정 예매권 (e+, 11/5 23:59까지)",
-      "price": "예매 2,200엔 · 당일 2,500엔 (세금 포함)",
-      "official_url": "https://codegeass20thexhibition.com/ticket/",
-      "source_url": "https://www.animate.co.jp/en/spacegalleria/gratusosaka/",
-      "notes": "평일 11:00~20:00, 주말·공휴일 10:00~20:00 (최종 입장 30분 전, 12/7은 17:00 폐장). 입장 특전 미니 색지(랜덤). 예매는 e+ 11/5 23:59까지, 11/9~12/7은 기간 중 유효권. 당일권은 애니메이트 오사카 닛폰바시 별관 3층에서 판매 예정(1인 1장). 11/21(토)만 입장 시작 11:00",
-      "map_query": "大阪府大阪市浪速区日本橋4-15-17",
-      "thumbnail": "https://codegeass20thexhibition.com/ogimage.png",
-      "thumbnail_source": "https://codegeass20thexhibition.com/ticket/",
-      "evidence": [
-        {
-          "url": "https://www.animate.co.jp/en/spacegalleria/gratusosaka/",
-          "tier": "official",
-          "quote": "コードギアス20周年展示会 2026.11.06(Fri.)〜2026.12.07(Mon.) 薫る花は凛と咲く 5周年",
-          "checked": "2026-10-22"
-        },
-        {
-          "url": "https://geass.jp/news/archives/4441",
-          "tier": "official",
-          "quote": "・大阪会場 【開催期間】2026年11月6日（金）～2026年12月7日（月） 【会場】Space Gratus 〒556-0005大阪府大阪市浪速区日本橋4-15-17 アニメイト大阪日本橋別館3F",
-          "checked": "2026-11-03"
-        }
-      ],
-      "summary_ko": "「코드기어스」 20주년 기념 전시회의 오사카 회장이에요. 입장 특전으로 미니 색지(랜덤)를 줘요.",
-      "region": "osaka",
-      "checked_date": "2026-11-03",
-      "source_tier": "official",
-      "verified_at": "2026-11-03",
-      "summary_source": "https://codegeass20thexhibition.com/ticket/",
-      "thumb_small": "thumbs/387ab0c86ad42ae0.webp",
-      "image_local": "img/387ab0c86ad42ae0.webp",
-      "lat": 34.660889,
-      "lon": 135.504944,
-      "added": "2026-10-22",
-      "title_ko_source": "한국 정식 발매·방영 제목 (널리 쓰이는 공식 표기)"
-    },
-    {
       "id": "osaka-nijisanji-girls-idol-festival",
       "series": "nijisanji-girls-idol-festival-2026",
       "title_ko": "니지산지 걸즈 아이돌 페스티벌 (인텍스 오사카)",
@@ -10159,7 +9783,6 @@
       ],
       "source_tier": "official",
       "verified_at": "2026-10-23",
-      "translation_check": true,
       "summary_ko": "「스즈미야 하루히의 우울」 20주년 전시예요.",
       "summary_source": "https://cb-event.net/haruhi20th",
       "map_query": "あべのand",
@@ -10169,7 +9792,8 @@
       "thumbnail": "https://cb-event.net/p/wp-content/themes/cb-event.net/pages/haruhi20th/assets/images/kv.webp",
       "thumbnail_source": "https://cb-event.net/haruhi20th",
       "thumb_small": "thumbs/ba0f2e015beb8287.webp",
-      "image_local": "img/ba0f2e015beb8287.webp"
+      "image_local": "img/ba0f2e015beb8287.webp",
+      "title_ko_source": "한국 정식 출간·방영 제목"
     },
     {
       "id": "osaka-godzilla-haku-minus",
@@ -15921,7 +15545,6 @@
       ],
       "source_tier": "official",
       "verified_at": "2026-10-27",
-      "translation_check": true,
       "summary_ko": "「마이리마」(마계 입문했습니다! 이루마 군) 애니메이트 페어예요. 쇼핑 콘셉트 신규 일러스트 굿즈를 먼저 팔고, 관련 굿즈 1,100엔(세금 포함)마다 필름풍 일러스트 카드(전 8종) 1장을 줘요.",
       "summary_source": "https://prtimes.jp/main/html/rd/p/000009564.000016064.html",
       "region": "tokyo",
@@ -15930,7 +15553,8 @@
       "lon": 139.7152,
       "thumb_small": "thumbs/154408140c495cfd.webp",
       "image_fb": "gfb/154408140c495cfd.webp",
-      "image_local": "img/154408140c495cfd.webp"
+      "image_local": "img/154408140c495cfd.webp",
+      "title_ko_source": "한국 정식 출간 제목"
     },
     {
       "id": "osaka-mairuma-animate-fair-2026",
@@ -15960,7 +15584,6 @@
       ],
       "source_tier": "official",
       "verified_at": "2026-10-27",
-      "translation_check": true,
       "summary_ko": "「마이리마」(마계 입문했습니다! 이루마 군) 애니메이트 페어예요. 쇼핑 콘셉트 신규 일러스트 굿즈를 먼저 팔고, 관련 굿즈 1,100엔(세금 포함)마다 필름풍 일러스트 카드(전 8종) 1장을 줘요.",
       "summary_source": "https://prtimes.jp/main/html/rd/p/000009564.000016064.html",
       "region": "osaka",
@@ -15969,7 +15592,8 @@
       "lon": 135.5047,
       "thumb_small": "thumbs/154408140c495cfd.webp",
       "image_fb": "gfb/154408140c495cfd.webp",
-      "image_local": "img/154408140c495cfd.webp"
+      "image_local": "img/154408140c495cfd.webp",
+      "title_ko_source": "한국 정식 출간 제목"
     },
     {
       "id": "fukuoka-mairuma-animate-fair-2026",
@@ -15999,7 +15623,6 @@
       ],
       "source_tier": "official",
       "verified_at": "2026-10-27",
-      "translation_check": true,
       "summary_ko": "「마이리마」(마계 입문했습니다! 이루마 군) 애니메이트 페어예요. 쇼핑 콘셉트 신규 일러스트 굿즈를 먼저 팔고, 관련 굿즈 1,100엔(세금 포함)마다 필름풍 일러스트 카드(전 8종) 1장을 줘요.",
       "summary_source": "https://prtimes.jp/main/html/rd/p/000009564.000016064.html",
       "region": "fukuoka",
@@ -16008,7 +15631,8 @@
       "image_fb": "gfb/154408140c495cfd.webp",
       "image_local": "img/154408140c495cfd.webp",
       "lat": 33.587925,
-      "lon": 130.400894
+      "lon": 130.400894,
+      "title_ko_source": "한국 정식 출간 제목"
     },
     {
       "id": "tokyo-utsuranaindesu-popup-kinokuniya",
@@ -17009,14 +16633,14 @@
       "thumbnail_source": "https://x.com/animate_cafe/status/2106904891323265267",
       "summary_ko": "『헌터×헌터』 다이너 콘셉트 애니메이트 카페 콜라보예요. 다이너 의상 미니 캐릭터 일러스트로 메뉴와 굿즈를 즐길 수 있어요.",
       "summary_source": "https://x.com/animate_cafe/status/2106904891323265267",
-      "translation_check": true,
       "added": "2026-10-29",
       "series": "hxh-neon-diner",
       "lat": 35.7305,
       "lon": 139.7155,
       "thumb_small": "thumbs/8c0a0f319339ad5c.webp",
       "image_fb": "gfb/8c0a0f319339ad5c.webp",
-      "image_local": "img/8c0a0f319339ad5c.webp"
+      "image_local": "img/8c0a0f319339ad5c.webp",
+      "title_ko_source": "한국 정식 출간·방영 제목"
     },
     {
       "id": "fukuoka-hunterxhunter-neon-diner-animatecafe",
@@ -17055,14 +16679,14 @@
       "thumbnail_source": "https://x.com/animate_cafe/status/2106904891323265267",
       "summary_ko": "『헌터×헌터』 NEON DINER 콜라보의 후쿠오카 텐진 스탠드 매장 버전이에요. 이트인 매장과 메뉴·기간이 달라요.",
       "summary_source": "https://x.com/animate_cafe/status/2106905311181480136",
-      "translation_check": true,
       "added": "2026-10-29",
       "series": "hxh-neon-diner",
       "lat": 33.587925,
       "lon": 130.400894,
       "thumb_small": "thumbs/8c0a0f319339ad5c.webp",
       "image_fb": "gfb/8c0a0f319339ad5c.webp",
-      "image_local": "img/8c0a0f319339ad5c.webp"
+      "image_local": "img/8c0a0f319339ad5c.webp",
+      "title_ko_source": "한국 정식 출간·방영 제목"
     },
     {
       "title_ko": "#해시태그 달기 장송의 프리렌 (가챠)",
@@ -18081,7 +17705,6 @@
       "checked_date": "2026-11-05",
       "source_tier": "official",
       "verified_at": "2026-11-05",
-      "translation_check": true,
       "added": "2026-11-05",
       "id": "all-gacha-hxh-mejirushi-chimeraant2",
       "title_ko": "HUNTER×HUNTER 메지루시 액세서리 키메라 앤트편 Vol.2 (가챠)",
@@ -18165,7 +17788,8 @@
       "thumbnail_source": "https://www.gashapon.jp/products/detail.php?jan_code=4582769981791000",
       "thumb_small": "thumbs/2635854692e7cb79.webp",
       "image_fb": "gfb/2635854692e7cb79.webp",
-      "image_local": "img/2635854692e7cb79.webp"
+      "image_local": "img/2635854692e7cb79.webp",
+      "title_ko_source": "한국 정식 출간·방영 제목"
     },
     {
       "id": "tokyo-lycoris-recoil-popup-machida-modi",
@@ -19527,63 +19151,6 @@
       "thumb_small": "thumbs/1c6d129f8218d7ce.webp",
       "image_fb": "gfb/1c6d129f8218d7ce.webp",
       "image_local": "img/1c6d129f8218d7ce.webp"
-    },
-    {
-      "reservation": "선착순 예약 (당일 빈자리가 있으면 자유 입장)",
-      "price": "",
-      "source_tier": "official",
-      "checked_date": "2026-11-11",
-      "verified_at": "2026-11-11",
-      "added": "2026-11-11",
-      "translation_check": true,
-      "id": "osaka-moriarty-sharecafe-bigstep",
-      "title_ko": "우국의 모리아티 콜라보 카페 (오사카 신사이바시)",
-      "title_ja": "TVアニメ『憂国のモリアーティ』コラボカフェ at 洒落CAFE 心斎橋BIGSTEP店",
-      "category": "콜라보카페",
-      "area": "오사카",
-      "region": "osaka",
-      "venue": "샤레 CAFE 신사이바시 BIGSTEP점 (빅스텝 3층)",
-      "start": "2026-12-03",
-      "end": "2026-12-07",
-      "official_url": "https://shop.anique.jp/blogs/news/moriarty",
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000385.000048489.html",
-      "notes": "영업 시간 11:00~22:00(콜라보 메뉴 L.O. 21:00). 선착순 예약은 11/11 19:00부터 방문일 당일 개점 1시간 전(10:00)까지. 예약: https://livepocket.jp/t/big-step_moriarty 대상 상품 3,300엔(세금 포함)마다 오리지널 브로마이드 전 5종 중 1장(랜덤, 소진 시 종료).",
-      "map_query": "大阪府大阪市中央区西心斎橋1-6-14 心斎橋ビッグステップ 3F",
-      "thumbnail": "https://prcdn.freetls.fastly.net/release_image/48489/385/48489-385-a02e3b056b0aa3d230eea133bb6df280-1966x2700.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "thumbnail_source": "https://prtimes.jp/main/html/rd/p/000000385.000048489.html",
-      "summary_ko": "『우국의 모리아티』 콜라보 카페 오사카 추가 개최분이에요. 신사이바시 빅스텝 3층 샤레 CAFE에서 열려요.",
-      "summary_source": "https://shop.anique.jp/blogs/news/moriarty",
-      "evidence": [
-        {
-          "url": "https://prtimes.jp/main/html/rd/p/000000385.000048489.html",
-          "tier": "official",
-          "quote": "開催店舗 洒落CAFE 心斎橋BIGSTEP店 期間 2026年12月3日（木）〜12月7日（月）",
-          "checked": "2026-11-11"
-        },
-        {
-          "url": "https://prtimes.jp/main/html/rd/p/000000385.000048489.html",
-          "tier": "official",
-          "quote": "場所 大阪府大阪市中央区西心斎橋 1-6-14 心斎橋ビッグステップ 3F",
-          "checked": "2026-11-11"
-        },
-        {
-          "url": "https://shop.anique.jp/blogs/news/moriarty",
-          "tier": "official",
-          "quote": "開催店舗 洒落CAFE 心斎橋BIGSTEP店 期間 2026年12月3日（木）〜12月7日（月）",
-          "checked": "2026-11-11"
-        },
-        {
-          "url": "https://shop.anique.jp/blogs/news/moriarty",
-          "tier": "official",
-          "quote": "場所 大阪府大阪市中央区西心斎橋 1-6-14 心斎橋ビッグステップ 3F",
-          "checked": "2026-11-11"
-        }
-      ],
-      "lat": 34.67197,
-      "lon": 135.49872,
-      "thumb_small": "thumbs/5ed61d006377c0a5.webp",
-      "image_fb": "gfb/5ed61d006377c0a5.webp",
-      "image_local": "img/5ed61d006377c0a5.webp"
     },
     {
       "reservation": "",
@@ -24399,7 +23966,6 @@
       "checked_date": "2026-11-19",
       "verified_at": "2026-11-19",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-11-19",
       "lead_source": "캘린더 대조(collabo-cafe.com) 후 공식 확인",
       "id": "tokyo-orangeroad-takada-akemi-exhibition-edition88",
@@ -24432,7 +23998,8 @@
       "lat": 35.62749,
       "lon": 139.72446,
       "thumb_small": "thumbs/4c773e3134d33f72.webp",
-      "image_local": "img/4c773e3134d33f72.webp"
+      "image_local": "img/4c773e3134d33f72.webp",
+      "title_ko_source": "한국 정식 출간 제목 (널리 쓰이는 표기)"
     },
     {
       "checked_date": "2026-11-19",
@@ -26124,7 +25691,6 @@
       "reservation": "불필요",
       "price": "",
       "notes": "「공각기동대전 Ghost and the Shell」 관련 굿즈 팝업",
-      "translation_check": true,
       "id": "tokyo-ghost-in-the-shell-exhibition-popup-pcs-ikebukuro",
       "category": "팝업스토어",
       "area": "도쿄",
@@ -26155,7 +25721,8 @@
       "added": "2026-11-21",
       "thumb_small": "thumbs/454a2faee50a4e55.webp",
       "image_fb": "gfb/454a2faee50a4e55.webp",
-      "image_local": "img/454a2faee50a4e55.webp"
+      "image_local": "img/454a2faee50a4e55.webp",
+      "title_ko_source": "한국 정식 공개 제목"
     },
     {
       "checked_date": "2026-11-21",
@@ -32116,53 +31683,6 @@
       "image_local": "img/edfcf4b9250ecb3e.webp"
     },
     {
-      "reservation": "불필요 (11/27·28 오전 9:30부터 입장 대기열, 혼잡 해소 후 자유 입장 예정)",
-      "checked_date": "2026-11-26",
-      "translation_check": true,
-      "verified_at": "2026-11-26",
-      "source_tier": "official",
-      "added": "2026-11-26",
-      "lead_source": "이로하 11/26 저녁 제보 (공식 확인)",
-      "id": "tokyo-aikatsu-style-popup-atre-akihabara",
-      "title_ko": "아이카츠! 스타일 POP UP SHOP in AKIHABARA (아트레 아키하바라1)",
-      "title_ja": "『アイカツ！スタイル』POP UP SHOP in AKIHABARA",
-      "category": "팝업스토어",
-      "area": "도쿄",
-      "region": "tokyo",
-      "venue": "아트레 아키하바라1 2층 캐라팝 스토어 2호점",
-      "start": "2026-11-27",
-      "end": "2026-12-07",
-      "official_url": "https://bandainamco-am.co.jp/crossstore/store/akihabara-atre/news/20261104.html",
-      "source_url": "https://bandainamco-am.co.jp/crossstore/store/akihabara-atre/news/20261104.html",
-      "price": "",
-      "map_query": "東京都千代田区外神田1-17-6 アトレ秋葉原1",
-      "notes": "올 アイカツ! 브랜드 숍 『아이카츠! 스타일』 출장점. 야구치 히로코 신규 일러스트 굿즈, 이곳 한정 노벨티, 같은 건물 상설 『아이카츠! 오피셜 스토어』와의 쇼핑 랠리. 11/27·28은 오전 9:30부터 대기열(선두: 아트레 아키하바라1 1층 UDX 쪽 건물 옆, 그 전에 줄 서기 금지), 1회 입장당 계산 1회. 11/29 이후는 자유 입장 예정(혼잡 시 대기열 가능, 반다이남코 Cross Store 아트레 아키하바라 공식 X @bncs_akihabara 공지). 입장 규제 시 회장 선행 발매 신상품 구매 제한: 오픈 상품 1종 2개, 클로즈드 상품 1종 20개까지. 영업시간은 공식 미기재.",
-      "summary_ko": "올 아이카츠! 브랜드 숍 『아이카츠! 스타일』의 아키하바라 팝업이에요. 야구치 히로코 신규 일러스트 굿즈와 한정 노벨티, 상설 오피셜 스토어와의 쇼핑 랠리가 있어요.",
-      "summary_source": "https://bandainamco-am.co.jp/crossstore/store/akihabara-atre/news/20261104.html",
-      "thumbnail": "https://bandainamco-am.co.jp/images/crossstore/store/news/akihabara-atre/20261104_aikatsu-style.jpg",
-      "thumbnail_source": "https://bandainamco-am.co.jp/crossstore/store/akihabara-atre/news/20261104.html",
-      "copyright": "©BNP/BANDAI, DENTSU, TV TOKYO",
-      "evidence": [
-        {
-          "url": "https://bandainamco-am.co.jp/crossstore/store/akihabara-atre/news/20261104.html",
-          "tier": "official",
-          "quote": "11月27日(金)～12月7日(月)の期間、秋葉原アトレ1 2階キャラポップストア２号店にて、オールアイカツ！のブランドSHOP『アイカツ！スタイル』のPOP UP SHOPの開催が決定！",
-          "checked": "2026-11-26"
-        },
-        {
-          "url": "https://bandainamco-am.co.jp/crossstore/store/akihabara-atre/news/20261104.html",
-          "tier": "official",
-          "quote": "列形成時間 11月27日(金)、28日(土) 午前9時半～ 列形成場所 先頭：「アトレ秋葉原1」1階UDX側アトレ建物沿い",
-          "checked": "2026-11-26"
-        }
-      ],
-      "lat": 35.69835,
-      "lon": 139.77252,
-      "thumb_small": "thumbs/b55c2cb789f83170.webp",
-      "image_fb": "gfb/b55c2cb789f83170.webp",
-      "image_local": "img/b55c2cb789f83170.webp"
-    },
-    {
       "checked_date": "2026-11-26",
       "translation_check": true,
       "verified_at": "2026-11-26",
@@ -35830,7 +35350,6 @@
       "checked_date": "2026-11-29",
       "verified_at": "2026-11-29",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-11-29",
       "id": "tokyo-rayearth-popup-ogaki-azabudai",
       "lead_source": "이로하 11/29 저녁 제보 (공식 확인)",
@@ -35908,13 +35427,13 @@
       ],
       "thumb_small": "thumbs/934b8e36e8f19f5f.webp",
       "image_fb": "gfb/934b8e36e8f19f5f.webp",
-      "image_local": "img/934b8e36e8f19f5f.webp"
+      "image_local": "img/934b8e36e8f19f5f.webp",
+      "title_ko_source": "한국 정식 방영·출간 제목 (널리 쓰이는 공식 표기)"
     },
     {
       "checked_date": "2026-12-01",
       "verified_at": "2026-12-01",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-11-30",
       "id": "tokyo-rayearth-cafe-princess-hibiya-okuroji",
       "lead_source": "pending 재확인(프린세스 카페 공식 특설 페이지 공개)",
@@ -36110,13 +35629,13 @@
       ],
       "thumb_small": "thumbs/e04544d6e7d22087.webp",
       "image_fb": "gfb/e04544d6e7d22087.webp",
-      "image_local": "img/e04544d6e7d22087.webp"
+      "image_local": "img/e04544d6e7d22087.webp",
+      "title_ko_source": "한국 정식 방영·출간 제목 (널리 쓰이는 공식 표기)"
     },
     {
       "checked_date": "2026-12-01",
       "verified_at": "2026-12-01",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-11-30",
       "id": "osaka-rayearth-cafe-princess-hirakata",
       "lead_source": "pending 재확인(프린세스 카페 공식 특설 페이지 공개)",
@@ -36312,13 +35831,13 @@
       ],
       "thumb_small": "thumbs/e04544d6e7d22087.webp",
       "image_fb": "gfb/e04544d6e7d22087.webp",
-      "image_local": "img/e04544d6e7d22087.webp"
+      "image_local": "img/e04544d6e7d22087.webp",
+      "title_ko_source": "한국 정식 방영·출간 제목 (널리 쓰이는 공식 표기)"
     },
     {
       "checked_date": "2026-11-30",
       "verified_at": "2026-11-30",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-11-30",
       "id": "tokyo-orangeroad-takada-akemi-artbook-edition88",
       "lead_source": "캘린더 대조(collabo-cafe.com) 후 공식 확인 (공식 기준 회기 변경 반영)",
@@ -36351,13 +35870,13 @@
         }
       ],
       "thumb_small": "thumbs/9d9623f20a57de18.webp",
-      "image_local": "img/9d9623f20a57de18.webp"
+      "image_local": "img/9d9623f20a57de18.webp",
+      "title_ko_source": "한국 정식 출간 제목 (널리 쓰이는 표기)"
     },
     {
       "checked_date": "2026-11-30",
       "verified_at": "2026-11-30",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-11-30",
       "id": "tokyo-umamusume-cinderellagray-gengaten-sunshine",
       "lead_source": "캘린더 대조(collabo-cafe.com) 후 공식 확인",
@@ -36393,13 +35912,13 @@
         }
       ],
       "thumb_small": "thumbs/d46d0579f4795b3e.webp",
-      "image_local": "img/d46d0579f4795b3e.webp"
+      "image_local": "img/d46d0579f4795b3e.webp",
+      "title_ko_source": "한국 정식 출간 제목 (널리 쓰이는 공식 표기)"
     },
     {
       "checked_date": "2026-11-30",
       "verified_at": "2026-11-30",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-11-30",
       "id": "tokyo-ff40th-exhibition-tnm-hyokeikan",
       "lead_source": "캘린더 대조(collabo-cafe.com) 후 공식 확인",
@@ -36433,13 +35952,13 @@
         }
       ],
       "thumb_small": "thumbs/b9919c6fa2cdf857.webp",
-      "image_local": "img/b9919c6fa2cdf857.webp"
+      "image_local": "img/b9919c6fa2cdf857.webp",
+      "title_ko_source": "한국 정식 발매 표기"
     },
     {
       "checked_date": "2026-11-30",
       "verified_at": "2026-11-30",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-11-30",
       "id": "all-gacha-hololive-colorful-carabiner-mofushippo",
       "lead_source": "pending 재확인(가샤폰 공식 발매 시기 확정)",
@@ -36524,7 +36043,8 @@
       ],
       "thumb_small": "thumbs/b857ba64784deba9.webp",
       "image_fb": "gfb/b857ba64784deba9.webp",
-      "image_local": "img/b857ba64784deba9.webp"
+      "image_local": "img/b857ba64784deba9.webp",
+      "title_ko_source": "공식 한국어 표기"
     },
     {
       "checked_date": "2026-11-30",
@@ -37610,7 +37130,6 @@
       "checked_date": "2026-12-01",
       "verified_at": "2026-12-01",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-12-01",
       "lead_source": "collabo-cafe.com 대조 (공식 확인)",
       "id": "tokyo-sakamotodays-fairytale-eeo-2701",
@@ -37658,7 +37177,8 @@
       ],
       "thumb_small": "thumbs/39a98dd681e88552.webp",
       "image_fb": "gfb/39a98dd681e88552.webp",
-      "image_local": "img/39a98dd681e88552.webp"
+      "image_local": "img/39a98dd681e88552.webp",
+      "title_ko_source": "넷플릭스 한국 공식 표기"
     },
     {
       "checked_date": "2026-12-01",
@@ -37873,7 +37393,6 @@
       "checked_date": "2026-12-01",
       "verified_at": "2026-12-01",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-12-01",
       "lead_source": "collabo-cafe.com 대조 (공식 확인)",
       "title_ja": "吸血鬼すぐ死ぬ2 × THEキャラCAFE",
@@ -37987,13 +37506,13 @@
       ],
       "thumb_small": "thumbs/5faa6f63f8733712.webp",
       "image_fb": "gfb/5faa6f63f8733712.webp",
-      "image_local": "img/5faa6f63f8733712.webp"
+      "image_local": "img/5faa6f63f8733712.webp",
+      "title_ko_source": "한국 정식 출간 제목"
     },
     {
       "checked_date": "2026-12-01",
       "verified_at": "2026-12-01",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-12-01",
       "lead_source": "collabo-cafe.com 대조 (공식 확인)",
       "title_ja": "吸血鬼すぐ死ぬ2 × THEキャラCAFE",
@@ -38098,7 +37617,8 @@
       "lon": 135.49979,
       "thumb_small": "thumbs/5faa6f63f8733712.webp",
       "image_fb": "gfb/5faa6f63f8733712.webp",
-      "image_local": "img/5faa6f63f8733712.webp"
+      "image_local": "img/5faa6f63f8733712.webp",
+      "title_ko_source": "한국 정식 출간 제목"
     },
     {
       "checked_date": "2026-12-01",
@@ -40186,7 +39706,6 @@
       "checked_date": "2026-12-02",
       "verified_at": "2026-12-02",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-12-02",
       "lead_source": "반다이 가샤폰 12월 발매 스케줄",
       "category": "가챠",
@@ -40261,7 +39780,7 @@
       "date_label": "12월 3째 주 발매 (지역·매장별 상이)",
       "notes": "발매 시기: 2026년 12월 3째 주. 지역·매장마다 다를 수 있어요. 전 5종",
       "copyright": "©吾峠呼世晴／集英社・アニプレックス・ufotable",
-      "title_ko_source": "한국 정식 개봉 제목",
+      "title_ko_source": "한국 정식 출간·방영 제목",
       "summary_ko": "「마치보케」 피규어 시리즈의 극장판 『귀멸의 칼날 무한성편』 제2탄이에요. 1회 500엔, 전 5종이에요. 일본 발매는 2026년 12월 3째 주예요.",
       "evidence": [
         {
@@ -41555,7 +41074,7 @@
       "id": "tokyo-gits-charadri-akihabara-2701",
       "title_ko": "공각기동대 THE GHOST IN THE SHELL × 캬라도리!! (아키하바라점)",
       "title_ja": "攻殻機動隊 THE GHOST IN THE SHELL × きゃらドリ!!",
-      "title_ko_source": "한국 정식 공개 제목(공각기동대)",
+      "title_ko_source": "한국 정식 공개 제목",
       "category": "콜라보카페",
       "area": "도쿄",
       "region": "tokyo",
@@ -41589,7 +41108,7 @@
       "id": "osaka-gits-charadri-nipponbashi-2701",
       "title_ko": "공각기동대 THE GHOST IN THE SHELL × 캬라도리!! (오사카 닛폰바시점)",
       "title_ja": "攻殻機動隊 THE GHOST IN THE SHELL × きゃらドリ!!",
-      "title_ko_source": "한국 정식 공개 제목(공각기동대)",
+      "title_ko_source": "한국 정식 공개 제목",
       "category": "콜라보카페",
       "area": "오사카",
       "region": "osaka",
@@ -41885,7 +41404,7 @@
       "id": "tokyo-uo10-uoto-10th-exhibition-yurakucho",
       "title_ko": "우오토 데뷔 10주년전 UO10. (유라쿠초 뮤지엄)",
       "title_ja": "魚豊十周年展 UO10.",
-      "title_ko_source": "작가명 한국 출간 표기(『チ。-지구의 운동에 대하여-』『100미터.』)",
+      "title_ko_source": "한국 출간 작가명 표기",
       "category": "전시·행사",
       "area": "도쿄",
       "region": "tokyo",
@@ -41973,7 +41492,7 @@
       "id": "fukuoka-given-exhibition-encore-popup-lachic",
       "title_ko": "기븐展 -given exhibition- ENCORE POPUP (애니메이트 라식 후쿠오카 텐진점)",
       "title_ja": "ギヴン展 -given exhibition- ENCORE POPUP",
-      "title_ko_source": "한국 정식 출간 제목(기븐)",
+      "title_ko_source": "한국 정식 출간 제목",
       "category": "팝업스토어",
       "area": "후쿠오카",
       "region": "fukuoka",
@@ -42071,7 +41590,7 @@
       "id": "all-gacha-natsume-nyanko-sensei-dagashi-mejirushi",
       "title_ko": "나츠메 우인장 냥코 선생 막과자 메지루시 마스코트 (가챠)",
       "title_ja": "夏目友人帳 ニャンコ先生 駄菓子めじるしガチャマスコット",
-      "title_ko_source": "한국 정식 제목",
+      "title_ko_source": "한국 정식 방영·출간 제목 (널리 쓰이는 공식 표기)",
       "category": "가챠",
       "area": "전국",
       "region": "all",
@@ -42469,7 +41988,6 @@
       "checked_date": "2026-12-05",
       "verified_at": "2026-12-05",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-12-05",
       "lead_source": "collabo-cafe.com 대조 (공식 확인)",
       "id": "tokyo-avengers-doomsday-cafe-shibuya-excel-hotel",
@@ -42504,13 +42022,13 @@
       "lon": 139.69862,
       "thumb_small": "thumbs/d9f4d54b269a1fa0.webp",
       "image_fb": "gfb/d9f4d54b269a1fa0.webp",
-      "image_local": "img/d9f4d54b269a1fa0.webp"
+      "image_local": "img/d9f4d54b269a1fa0.webp",
+      "title_ko_source": "마블 공식 한국어 개봉 제목"
     },
     {
       "checked_date": "2026-12-05",
       "verified_at": "2026-12-05",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-12-05",
       "lead_source": "collabo-cafe.com 대조 (공식 확인)",
       "id": "osaka-pingu-popup-hanshin-umeda-xmas-2026",
@@ -42545,13 +42063,13 @@
       "lon": 135.4975,
       "thumb_small": "thumbs/fd82ad329f6d0572.webp",
       "image_fb": "gfb/fd82ad329f6d0572.webp",
-      "image_local": "img/fd82ad329f6d0572.webp"
+      "image_local": "img/fd82ad329f6d0572.webp",
+      "title_ko_source": "한국 방영 제목(널리 쓰이는 공식 표기)"
     },
     {
       "checked_date": "2026-12-05",
       "verified_at": "2026-12-05",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-12-05",
       "lead_source": "collabo-cafe.com 대조 (공식 확인)",
       "id": "tokyo-rilakkuma-kimetsu-popup-yurakucho-marui",
@@ -42586,7 +42104,8 @@
       ],
       "thumb_small": "thumbs/f5c794b9820f22ae.webp",
       "image_fb": "gfb/f5c794b9820f22ae.webp",
-      "image_local": "img/f5c794b9820f22ae.webp"
+      "image_local": "img/f5c794b9820f22ae.webp",
+      "title_ko_source": "한국 정식 출간·방영 제목"
     },
     {
       "checked_date": "2026-12-05",
@@ -42823,7 +42342,6 @@
       "checked_date": "2026-12-06",
       "verified_at": "2026-12-06",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-12-06",
       "lead_source": "회장(애니메이트 온리숍 목록) 확인 → 공식 확인",
       "title_ja": "TVアニメ『春夏秋冬代行者 春の舞』オンリーショップ in アニメイト",
@@ -42941,13 +42459,13 @@
       "notes": "12/5(첫날)만 LINE 선착순 입장 정리권이 필요했고, 지금은 정리권 안내 없음. 대상 굿즈 구매·예약 내금 2,000엔(세금 포함)마다 코마 필름풍 카드(전 4종) 1장 증정(선택 불가, 소진 시 종료). 개수 제한이 생길 수 있어요. 이후 센다이점(12/26~1/11)·오사카 닛폰바시점(1/16~1/31)으로 이어져요.",
       "thumb_small": "thumbs/6442e510802bf4e3.webp",
       "image_fb": "gfb/6442e510802bf4e3.webp",
-      "image_local": "img/6442e510802bf4e3.webp"
+      "image_local": "img/6442e510802bf4e3.webp",
+      "title_ko_source": "한국 정식 출간 제목 (라이트노벨 한국어판)"
     },
     {
       "checked_date": "2026-12-06",
       "verified_at": "2026-12-06",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-12-06",
       "lead_source": "회장(애니메이트 온리숍 목록) 확인 → 공식 확인",
       "title_ja": "TVアニメ『春夏秋冬代行者 春の舞』オンリーショップ in アニメイト",
@@ -43065,7 +42583,8 @@
       "notes": "대상 굿즈 구매·예약 내금 2,000엔(세금 포함)마다 코마 필름풍 카드(전 4종) 1장 증정(선택 불가, 소진 시 종료). 개수 제한이 생길 수 있어요. 입장 정리권은 이케부쿠로 첫날만 공지됐고, 오사카는 아직 안내 없음.",
       "thumb_small": "thumbs/6442e510802bf4e3.webp",
       "image_fb": "gfb/6442e510802bf4e3.webp",
-      "image_local": "img/6442e510802bf4e3.webp"
+      "image_local": "img/6442e510802bf4e3.webp",
+      "title_ko_source": "한국 정식 출간 제목 (라이트노벨 한국어판)"
     },
     {
       "checked_date": "2026-12-06",
@@ -43532,7 +43051,6 @@
       "checked_date": "2026-12-06",
       "verified_at": "2026-12-06",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-12-06",
       "lead_source": "이로하 12/6 저녁 제보 (1kuji.com·반다이 스피리츠 캘린더 공식 확인)",
       "id": "kuji-hololive-fs",
@@ -43568,13 +43086,13 @@
       ],
       "thumb_small": "thumbs/789ac77e097ba141.webp",
       "image_fb": "gfb/789ac77e097ba141.webp",
-      "image_local": "img/789ac77e097ba141.webp"
+      "image_local": "img/789ac77e097ba141.webp",
+      "title_ko_source": "공식 한국어 표기"
     },
     {
       "checked_date": "2026-12-06",
       "verified_at": "2026-12-06",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-12-06",
       "lead_source": "이로하 12/6 저녁 제보 (1kuji.com·반다이 스피리츠 캘린더 공식 확인)",
       "id": "kuji-natsume49",
@@ -43610,13 +43128,13 @@
       ],
       "thumb_small": "thumbs/8fd61b9540fd51b1.webp",
       "image_fb": "gfb/8fd61b9540fd51b1.webp",
-      "image_local": "img/8fd61b9540fd51b1.webp"
+      "image_local": "img/8fd61b9540fd51b1.webp",
+      "title_ko_source": "한국 정식 방영·출간 제목 (널리 쓰이는 공식 표기)"
     },
     {
       "checked_date": "2026-12-06",
       "verified_at": "2026-12-06",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-12-06",
       "lead_source": "이로하 12/6 저녁 제보 (1kuji.com·반다이 스피리츠 캘린더 공식 확인)",
       "id": "kuji-gundam-seed",
@@ -43772,7 +43290,8 @@
       ],
       "thumb_small": "thumbs/14cb917966a5e546.webp",
       "image_fb": "gfb/14cb917966a5e546.webp",
-      "image_local": "img/14cb917966a5e546.webp"
+      "image_local": "img/14cb917966a5e546.webp",
+      "title_ko_source": "한국 정식 방영·출간 제목 (널리 쓰이는 공식 표기)"
     },
     {
       "checked_date": "2026-12-06",
@@ -44030,13 +43549,12 @@
       "checked_date": "2026-12-07",
       "verified_at": "2026-12-07",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-12-07",
       "lead_source": "마루이 공식 이벤트 목록 (회장별 스케줄 대조)",
       "id": "tokyo-iruma-ifmafia-popup-yurakucho-marui",
       "title_ko": "마계학교 이루마 군 × if 마피아 POP UP SHOP (유라쿠초 마루이)",
       "title_ja": "『魔入りました！入間くん』×『if魔フィア』POP UP SHOP",
-      "title_ko_source": "한국 정식 출간 제목(마계학교 이루마 군), 일본어 원제 병기",
+      "title_ko_source": "한국 정식 출간 제목",
       "category": "팝업스토어",
       "area": "도쿄",
       "region": "tokyo",
@@ -44073,13 +43591,12 @@
       "checked_date": "2026-12-07",
       "verified_at": "2026-12-07",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-12-07",
       "lead_source": "마루이 공식 이벤트 목록 (회장별 스케줄 대조)",
       "id": "tokyo-haruhi-100ban-popup-yurakucho-marui",
       "title_ko": "스즈미야 하루히의 우울 100쇄 돌파 기념 POP UP STORE (유라쿠초 마루이)",
       "title_ja": "涼宮ハルヒの憂鬱100版突破記念POP UP STORE",
-      "title_ko_source": "한국 정식 출간 제목",
+      "title_ko_source": "한국 정식 출간·방영 제목",
       "category": "팝업스토어",
       "area": "도쿄",
       "region": "tokyo",
@@ -44154,7 +43671,6 @@
       "checked_date": "2026-12-07",
       "verified_at": "2026-12-07",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-12-07",
       "lead_source": "collabo-cafe.com 대조 (pending 해제, 마루이 공식 원문)",
       "id": "tokyo-yominotsugai-popup-yurakucho-marui",
@@ -44195,7 +43711,6 @@
       "checked_date": "2026-12-07",
       "verified_at": "2026-12-07",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-12-07",
       "lead_source": "pending 해제 (마루이 공식 원문)",
       "id": "osaka-bungo-hnaoto-namba-marui",
@@ -44238,7 +43753,6 @@
       "checked_date": "2026-12-07",
       "verified_at": "2026-12-07",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-12-07",
       "lead_source": "collabo-cafe.com 대조 (pending 해제, 마루이 공식 원문)",
       "id": "osaka-akagami-shirayuki-popup-namba-marui",
@@ -44321,13 +43835,12 @@
       "checked_date": "2026-12-07",
       "verified_at": "2026-12-07",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-12-07",
       "lead_source": "마루이 공식 이벤트 목록 (회장별 스케줄 대조)",
       "id": "osaka-haruhi-100ban-popup-namba-marui",
       "title_ko": "스즈미야 하루히의 우울 100쇄 돌파 기념 POP UP STORE (난바 마루이)",
       "title_ja": "涼宮ハルヒの憂鬱100版突破記念POP UP STORE",
-      "title_ko_source": "한국 정식 출간 제목",
+      "title_ko_source": "한국 정식 출간·방영 제목",
       "category": "팝업스토어",
       "area": "오사카",
       "region": "osaka",
@@ -44362,13 +43875,12 @@
       "checked_date": "2026-12-07",
       "verified_at": "2026-12-07",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-12-07",
       "lead_source": "마루이 공식 이벤트 목록 (회장별 스케줄 대조)",
       "id": "osaka-hunterxhunter-popup-namba-marui-2701",
       "title_ko": "TV 애니메이션 헌터×헌터 POP UP STORE (난바 마루이)",
       "title_ja": "TVアニメ『HUNTER×HUNTER』POP UP STORE",
-      "title_ko_source": "한국 정식 방영 제목",
+      "title_ko_source": "한국 정식 출간·방영 제목",
       "category": "팝업스토어",
       "area": "오사카",
       "region": "osaka",
@@ -44403,13 +43915,12 @@
       "checked_date": "2026-12-07",
       "verified_at": "2026-12-07",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-12-07",
       "lead_source": "마루이 공식 이벤트 목록 (회장별 스케줄 대조)",
       "id": "osaka-otomate-market-winter2026-namba-marui",
       "title_ko": "오토메이트 마켓 winter2026 (난바 마루이)",
       "title_ja": "OTOMATE MARKET winter2026",
-      "title_ko_source": "공식 브랜드명 한국어 음역",
+      "title_ko_source": "브랜드명 음역",
       "category": "팝업스토어",
       "area": "오사카",
       "region": "osaka",
@@ -44444,13 +43955,12 @@
       "checked_date": "2026-12-07",
       "verified_at": "2026-12-07",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-12-07",
       "lead_source": "마루이 공식 이벤트 목록 (회장별 스케줄 대조)",
       "id": "fukuoka-milkysubway-popup-hakata-marui",
       "title_ko": "은하특급 밀키☆서브웨이 POP UP STORE (하카타 마루이)",
       "title_ja": "『銀河特急 ミルキー☆サブウェイ』 POP UP STORE",
-      "title_ko_source": "한국 정식 제목 미확인, 일본어 원제 병기",
+      "title_ko_source": "한국 정식 제목 미확인(일본어 원제 병기)",
       "category": "팝업스토어",
       "area": "후쿠오카",
       "region": "fukuoka",
@@ -44485,7 +43995,6 @@
       "checked_date": "2026-12-07",
       "verified_at": "2026-12-07",
       "source_tier": "official",
-      "translation_check": true,
       "added": "2026-12-07",
       "lead_source": "마루이 공식 이벤트 목록 (회장별 스케줄 대조)",
       "id": "fukuoka-ouke-monshou-50th-gengaten-hakata-marui",
@@ -44696,6 +44205,983 @@
       "thumb_small": "thumbs/e71cff4763285f29.webp",
       "image_fb": "gfb/e71cff4763285f29.webp",
       "image_local": "img/e71cff4763285f29.webp"
+    },
+    {
+      "checked_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "source_tier": "official",
+      "added": "2026-12-08",
+      "id": "tokyo-kusuriya-movie-baseyard-harajuku-shinjuku",
+      "title_ko": "극장판 약사의 혼잣말 「망비의 비보」 SPECIAL POPUP (베이스야드 도쿄 하라주쿠·루미네 에스트 신주쿠)",
+      "area": "도쿄",
+      "region": "tokyo",
+      "venue": "베이스야드 도쿄 하라주쿠점 · 루미네 에스트 신주쿠점",
+      "map_query": "東京都渋谷区神宮前6-27-8 京セラビル1F",
+      "lat": 35.66634,
+      "lon": 139.703674,
+      "notes": "구매 특전: 대상 굿즈 2,000엔(세금 포함)마다 오리지널 카드 1장 (1탄 12/11~, 2탄 12/25~, 소진 시 종료, 영수증 합산 불가). 삿포로·교토·히로시마 매장에서도 같은 기간 열려요. 하라주쿠점 11:00~20:00.",
+      "lead_source": "캘린더 대조(collabo-cafe.com) 후 공식 확인",
+      "title_ja": "『劇場版 薬屋のひとりごと 亡妃の秘宝』SPECIAL POPUP at baseyard tokyo",
+      "category": "팝업스토어",
+      "start": "2026-12-11",
+      "end": "2027-02-03",
+      "reservation": "불필요 (사전 추첨 입장 없음)",
+      "price": "굿즈 별도",
+      "official_url": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/",
+      "thumbnail": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/images/kv_pc.webp",
+      "copyright": "©2026 劇場版「薬屋のひとりごと」製作委員会 ©日向夏・イマジカインフォス",
+      "series": "kusuriya-movie-baseyard-2026",
+      "title_ko_source": "한국 개봉 제목",
+      "summary_ko": "극장판 『약사의 혼잣말 망비의 비보』 개봉 기념 베이스야드 도쿄 SPECIAL POPUP이에요. 마오마오·진시·마섬·라한의 새 일러스트 굿즈를 팔고, 대상 굿즈 2,000엔마다 오리지널 카드를 줘요.",
+      "evidence": [
+        {
+          "url": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/",
+          "tier": "official",
+          "quote": "開催期間 2026年12月11日（金）〜 2027年2月3日（水） 会場 ベースヤード トーキョー 原宿店 ベースヤード トーキョー 札幌ステラプレイス店 ベースヤード トーキョー ルミネエスト新宿店 ベースヤード トーキョー 河原町オーパ店 ベースヤード トーキョー ルクア大阪店 ベースヤード トーキョー あべのキューズモール店 ベースヤード トーキョー ミナモア広島店 事前抽選入場 なし",
+          "checked": "2026-12-08"
+        }
+      ],
+      "gallery": [
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/images/item_KHG_TR_badge.webp",
+          "caption_ko": "트레이딩 캔배지",
+          "caption_ja": "トレーディング 缶バッジ",
+          "price": "550엔 (세금 포함)",
+          "source": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/",
+          "img_fb": "gfb/4c9b8595a295be7d.webp",
+          "img_local": "img/4c9b8595a295be7d.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/images/item_kusuriya_round76mm_orora.webp",
+          "caption_ko": "트레이딩 빅 캔배지 오로라 Ver.",
+          "caption_ja": "トレーディング ビッグ缶バッジ オーロラVer.",
+          "price": "770엔 (세금 포함)",
+          "source": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/",
+          "img_fb": "gfb/98ab30ff2a1c07b1.webp",
+          "img_local": "img/98ab30ff2a1c07b1.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/images/item_kusuriya_frame_magnet.webp",
+          "caption_ko": "트레이딩 프레임 마그넷",
+          "caption_ja": "トレーディング フレームマグネット",
+          "price": "880엔 (세금 포함)",
+          "source": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/",
+          "img_fb": "gfb/9e08ddfb788469a8.webp",
+          "img_local": "img/9e08ddfb788469a8.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/images/items_KHG_TR_clearCard.webp",
+          "caption_ko": "트레이딩 클리어 아트 카드",
+          "caption_ja": "トレーディング クリアアートカード",
+          "price": "770엔 (세금 포함)",
+          "source": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/",
+          "img_fb": "gfb/e717624595394f9a.webp",
+          "img_local": "img/e717624595394f9a.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/images/KHG2026_TR_metalcard.webp",
+          "caption_ko": "트레이딩 메탈 카드",
+          "caption_ja": "トレーディング メタルカード",
+          "price": "550엔 (세금 포함)",
+          "source": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/",
+          "img_fb": "gfb/6e95626146727c1a.webp",
+          "img_local": "img/6e95626146727c1a.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/images/KHG2026_A4clearfile_KV.webp",
+          "caption_ko": "A4 클리어 파일 키 비주얼 Ver.",
+          "caption_ja": "A4クリアファイル キービジュアルVer.",
+          "price": "660엔 (세금 포함)",
+          "source": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/",
+          "img_fb": "gfb/6727fd377a4a84bc.webp",
+          "img_local": "img/6727fd377a4a84bc.webp"
+        }
+      ],
+      "gallery_source": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/",
+      "gallery_note": "이미지는 베이스야드 도쿄 공식 사이트 이미지(실제와 다를 수 있음)",
+      "source_url": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/",
+      "summary_source": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/",
+      "thumbnail_source": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/",
+      "thumb_small": "thumbs/f36da561e8e064e9.webp",
+      "image_fb": "gfb/f36da561e8e064e9.webp",
+      "image_local": "img/f36da561e8e064e9.webp"
+    },
+    {
+      "checked_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "source_tier": "official",
+      "added": "2026-12-08",
+      "id": "osaka-kusuriya-movie-baseyard-lucua-abeno",
+      "title_ko": "극장판 약사의 혼잣말 「망비의 비보」 SPECIAL POPUP (베이스야드 도쿄 루쿠아 오사카·아베노 큐즈몰)",
+      "area": "오사카",
+      "region": "osaka",
+      "venue": "베이스야드 도쿄 루쿠아 오사카점 · 아베노 큐즈몰점",
+      "map_query": "大阪府大阪市北区梅田3-1-3 ルクア大阪",
+      "lat": 34.701881,
+      "lon": 135.496338,
+      "notes": "구매 특전: 대상 굿즈 2,000엔(세금 포함)마다 오리지널 카드 1장 (1탄 12/11~, 2탄 12/25~, 소진 시 종료, 영수증 합산 불가). 삿포로·교토·히로시마 매장에서도 같은 기간 열려요. 아베노 큐즈몰점 10:00~21:00.",
+      "lead_source": "캘린더 대조(collabo-cafe.com) 후 공식 확인",
+      "title_ja": "『劇場版 薬屋のひとりごと 亡妃の秘宝』SPECIAL POPUP at baseyard tokyo",
+      "category": "팝업스토어",
+      "start": "2026-12-11",
+      "end": "2027-02-03",
+      "reservation": "불필요 (사전 추첨 입장 없음)",
+      "price": "굿즈 별도",
+      "official_url": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/",
+      "thumbnail": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/images/kv_pc.webp",
+      "copyright": "©2026 劇場版「薬屋のひとりごと」製作委員会 ©日向夏・イマジカインフォス",
+      "series": "kusuriya-movie-baseyard-2026",
+      "title_ko_source": "한국 개봉 제목",
+      "summary_ko": "극장판 『약사의 혼잣말 망비의 비보』 개봉 기념 베이스야드 도쿄 SPECIAL POPUP이에요. 마오마오·진시·마섬·라한의 새 일러스트 굿즈를 팔고, 대상 굿즈 2,000엔마다 오리지널 카드를 줘요.",
+      "evidence": [
+        {
+          "url": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/",
+          "tier": "official",
+          "quote": "開催期間 2026年12月11日（金）〜 2027年2月3日（水） 会場 ベースヤード トーキョー 原宿店 ベースヤード トーキョー 札幌ステラプレイス店 ベースヤード トーキョー ルミネエスト新宿店 ベースヤード トーキョー 河原町オーパ店 ベースヤード トーキョー ルクア大阪店 ベースヤード トーキョー あべのキューズモール店 ベースヤード トーキョー ミナモア広島店 事前抽選入場 なし",
+          "checked": "2026-12-08"
+        }
+      ],
+      "gallery": [
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/images/item_KHG_TR_badge.webp",
+          "caption_ko": "트레이딩 캔배지",
+          "caption_ja": "トレーディング 缶バッジ",
+          "price": "550엔 (세금 포함)",
+          "source": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/",
+          "img_fb": "gfb/4c9b8595a295be7d.webp",
+          "img_local": "img/4c9b8595a295be7d.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/images/item_kusuriya_round76mm_orora.webp",
+          "caption_ko": "트레이딩 빅 캔배지 오로라 Ver.",
+          "caption_ja": "トレーディング ビッグ缶バッジ オーロラVer.",
+          "price": "770엔 (세금 포함)",
+          "source": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/",
+          "img_fb": "gfb/98ab30ff2a1c07b1.webp",
+          "img_local": "img/98ab30ff2a1c07b1.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/images/item_kusuriya_frame_magnet.webp",
+          "caption_ko": "트레이딩 프레임 마그넷",
+          "caption_ja": "トレーディング フレームマグネット",
+          "price": "880엔 (세금 포함)",
+          "source": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/",
+          "img_fb": "gfb/9e08ddfb788469a8.webp",
+          "img_local": "img/9e08ddfb788469a8.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/images/items_KHG_TR_clearCard.webp",
+          "caption_ko": "트레이딩 클리어 아트 카드",
+          "caption_ja": "トレーディング クリアアートカード",
+          "price": "770엔 (세금 포함)",
+          "source": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/",
+          "img_fb": "gfb/e717624595394f9a.webp",
+          "img_local": "img/e717624595394f9a.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/images/KHG2026_TR_metalcard.webp",
+          "caption_ko": "트레이딩 메탈 카드",
+          "caption_ja": "トレーディング メタルカード",
+          "price": "550엔 (세금 포함)",
+          "source": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/",
+          "img_fb": "gfb/6e95626146727c1a.webp",
+          "img_local": "img/6e95626146727c1a.webp"
+        },
+        {
+          "group": "오리지널 굿즈 (공식)",
+          "img": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/images/KHG2026_A4clearfile_KV.webp",
+          "caption_ko": "A4 클리어 파일 키 비주얼 Ver.",
+          "caption_ja": "A4クリアファイル キービジュアルVer.",
+          "price": "660엔 (세금 포함)",
+          "source": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/",
+          "img_fb": "gfb/6727fd377a4a84bc.webp",
+          "img_local": "img/6727fd377a4a84bc.webp"
+        }
+      ],
+      "gallery_source": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/",
+      "gallery_note": "이미지는 베이스야드 도쿄 공식 사이트 이미지(실제와 다를 수 있음)",
+      "source_url": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/",
+      "summary_source": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/",
+      "thumbnail_source": "https://www.palcloset.jp/shared/pc_pal/event/baseyard/2026/kusuriyanohitorigoto_movie-byt/",
+      "thumb_small": "thumbs/f36da561e8e064e9.webp",
+      "image_fb": "gfb/f36da561e8e064e9.webp",
+      "image_local": "img/f36da561e8e064e9.webp"
+    },
+    {
+      "checked_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "source_tier": "official",
+      "added": "2026-12-08",
+      "id": "tokyo-chiikawa-pocket-popup5-seibu-ikebukuro",
+      "title_ko": "치이카와 포켓 POP UP STORE 제5탄 (세이부 이케부쿠로 본점)",
+      "area": "도쿄",
+      "region": "tokyo",
+      "venue": "세이부 이케부쿠로 본점 1층 특설 회장 (메이지도리 쪽)",
+      "map_query": "東京都豊島区南池袋1-28-1 西武池袋本店",
+      "lat": 35.727081,
+      "lon": 139.710495,
+      "start": "2026-12-19",
+      "end": "2027-01-17",
+      "notes": "10:00~20:00. 연말연시 영업일·시간은 시설 영업에 따름(공식). 혼잡 시 영업 종료 30분 전 최종 입장. 2,200엔(세금 포함) 이상 구매 시 「ちいぽけ POP UP STORE 전용 쇼퍼」와 홈 아이템 스티커(야칸과 스토브) 증정.",
+      "evidence": [
+        {
+          "url": "https://jp.chiikawa-pocket.com/ja/news/26121071/",
+          "tier": "official",
+          "quote": "＜東京＞ 2026/12/19(土)〜2027/1/17(日) 西武池袋本店 1階 特設会場（明治通り側） 10:00-20:00",
+          "checked": "2026-12-08"
+        }
+      ],
+      "lead_source": "캘린더 대조(collabo-cafe.com) 후 공식 확인",
+      "title_ja": "ちいかわぽけっと POP UP STORE 第5弾",
+      "category": "팝업스토어",
+      "reservation": "공식 안내 확인 (회장별 입장 방법은 공식 「詳細はこちら」 페이지)",
+      "price": "굿즈 별도",
+      "official_url": "https://jp.chiikawa-pocket.com/ja/news/26121071/",
+      "thumbnail": "https://www.applibot.co.jp/news/wp-content/uploads/2026/12/popup_main_vol.5_1920-1080-1024x576-1.png",
+      "thumbnail_source": "https://www.applibot.co.jp/news/202612071308234872/",
+      "copyright": "©nagano / chiikawa committee Developed by Applibot, Inc.",
+      "series": "chiikawa-pocket-popup5-2026",
+      "title_ko_source": "치이카와 한국 정식 표기",
+      "summary_ko": "게임 앱 『치이카와 포켓』 공식 굿즈 제5탄(백설공주·서커스 테마) 발매 기념 POP UP STORE예요. 2,200엔 이상 사면 전용 쇼퍼와 게임 아이템 시리얼 스티커를 줘요.",
+      "gallery": [
+        {
+          "group": "공식 굿즈 제5탄 (공식)",
+          "img": "https://www.applibot.co.jp/news/wp-content/uploads/2026/12/goods_shirayukihime_badge_thumbnail_001_c-1024x853.jpg",
+          "caption_ko": "백설공주 트레이딩 자수 캔배지 (전 7종)",
+          "caption_ja": "白雪姫なトレーディング刺繍缶バッジ（全7種）",
+          "price": "1개 385엔 / BOX 2,695엔 (세금 포함)",
+          "source": "https://www.applibot.co.jp/news/202612071308234872/",
+          "img_fb": "gfb/67f61078071c5899.webp",
+          "img_local": "img/67f61078071c5899.webp"
+        },
+        {
+          "group": "공식 굿즈 제5탄 (공식)",
+          "img": "https://www.applibot.co.jp/news/wp-content/uploads/2026/12/goods_shirayukihime_totebag_thumbnail_002_c-1-1024x853.jpg",
+          "caption_ko": "백설공주 큰 토트백",
+          "caption_ja": "白雪姫な大きめトートバッグ",
+          "price": "3,630엔 (세금 포함)",
+          "source": "https://www.applibot.co.jp/news/202612071308234872/",
+          "img_fb": "gfb/e30fb55919b3fc18.webp",
+          "img_local": "img/e30fb55919b3fc18.webp"
+        },
+        {
+          "group": "공식 굿즈 제5탄 (공식)",
+          "img": "https://www.applibot.co.jp/news/wp-content/uploads/2026/12/goods_shirayukihime_magcup_thumbnail_c-1024x853.jpg",
+          "caption_ko": "백설공주 사과 머그컵 (전 3종)",
+          "caption_ja": "白雪姫なりんごのマグカップ（全3種）",
+          "price": "각 2,200엔 (세금 포함)",
+          "source": "https://www.applibot.co.jp/news/202612071308234872/",
+          "img_fb": "gfb/e09b5bb0488fcbad.webp",
+          "img_local": "img/e09b5bb0488fcbad.webp"
+        },
+        {
+          "group": "공식 굿즈 제5탄 (공식)",
+          "img": "https://www.applibot.co.jp/news/wp-content/uploads/2026/12/goods_shirayukihime_teapot_thumbnail_001_c-1-1024x853.jpg",
+          "caption_ko": "백설공주 사과 티포트",
+          "caption_ja": "白雪姫なりんごのティーポット",
+          "price": "3,300엔 (세금 포함)",
+          "source": "https://www.applibot.co.jp/news/202612071308234872/",
+          "img_fb": "gfb/0cfb988b7b4d66af.webp",
+          "img_local": "img/0cfb988b7b4d66af.webp"
+        },
+        {
+          "group": "공식 굿즈 제5탄 (공식)",
+          "img": "https://www.applibot.co.jp/news/wp-content/uploads/2026/12/goods_circus_acrylicstand_thumbnail_001-1_c-1-1024x853.jpg",
+          "caption_ko": "서커스 트레이딩 아크릴 스탠드 (전 7종)",
+          "caption_ja": "サーカスなトレーディングアクリルスタンド（全7種）",
+          "price": "1개 495엔 / BOX 3,465엔 (세금 포함)",
+          "source": "https://www.applibot.co.jp/news/202612071308234872/",
+          "img_fb": "gfb/d91f367ba0df1fe2.webp",
+          "img_local": "img/d91f367ba0df1fe2.webp"
+        },
+        {
+          "group": "공식 굿즈 제5탄 (공식)",
+          "img": "https://www.applibot.co.jp/news/wp-content/uploads/2026/12/goods_picnic_stickerbook_thumbnail_001_c-1-1024x853.jpg",
+          "caption_ko": "피크닉 스티커 북",
+          "caption_ja": "ピクニックなシール帳",
+          "price": "990엔 (세금 포함)",
+          "source": "https://www.applibot.co.jp/news/202612071308234872/",
+          "img_fb": "gfb/608f60026ad06ee6.webp",
+          "img_local": "img/608f60026ad06ee6.webp"
+        }
+      ],
+      "gallery_source": "https://www.applibot.co.jp/news/202612071308234872/",
+      "gallery_note": "이미지는 아프리봇 공식 보도자료 이미지(실제와 다를 수 있음)",
+      "source_url": "https://jp.chiikawa-pocket.com/ja/news/26121071/",
+      "summary_source": "https://jp.chiikawa-pocket.com/ja/news/26121071/",
+      "thumb_small": "thumbs/1d9a57db617dcd20.webp",
+      "image_fb": "gfb/1d9a57db617dcd20.webp",
+      "image_local": "img/1d9a57db617dcd20.webp"
+    },
+    {
+      "checked_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "source_tier": "official",
+      "added": "2026-12-08",
+      "id": "osaka-chiikawa-pocket-popup5-tennoji-mio",
+      "title_ko": "치이카와 포켓 POP UP STORE 제5탄 (덴노지 미오)",
+      "area": "오사카",
+      "region": "osaka",
+      "venue": "덴노지 미오 본관 6층 미오라보",
+      "map_query": "大阪府大阪市天王寺区悲田院町10-39 天王寺ミオ",
+      "lat": 34.6472,
+      "lon": 135.5142,
+      "start": "2026-12-26",
+      "end": "2027-01-12",
+      "notes": "10:30~20:30. 연말연시 영업일·시간은 시설 영업에 따름(공식). 혼잡 시 영업 종료 30분 전 최종 입장. 2,200엔(세금 포함) 이상 구매 시 「ちいぽけ POP UP STORE 전용 쇼퍼」와 홈 아이템 스티커(야칸과 스토브) 증정.",
+      "evidence": [
+        {
+          "url": "https://jp.chiikawa-pocket.com/ja/news/26121071/",
+          "tier": "official",
+          "quote": "＜大阪＞ 2026/12/26(土)〜2027/1/12(火) 天王寺ミオ 本館6F ミオラボ 10:30-20:30",
+          "checked": "2026-12-08"
+        }
+      ],
+      "lead_source": "캘린더 대조(collabo-cafe.com) 후 공식 확인",
+      "title_ja": "ちいかわぽけっと POP UP STORE 第5弾",
+      "category": "팝업스토어",
+      "reservation": "공식 안내 확인 (회장별 입장 방법은 공식 「詳細はこちら」 페이지)",
+      "price": "굿즈 별도",
+      "official_url": "https://jp.chiikawa-pocket.com/ja/news/26121071/",
+      "thumbnail": "https://www.applibot.co.jp/news/wp-content/uploads/2026/12/popup_main_vol.5_1920-1080-1024x576-1.png",
+      "thumbnail_source": "https://www.applibot.co.jp/news/202612071308234872/",
+      "copyright": "©nagano / chiikawa committee Developed by Applibot, Inc.",
+      "series": "chiikawa-pocket-popup5-2026",
+      "title_ko_source": "치이카와 한국 정식 표기",
+      "summary_ko": "게임 앱 『치이카와 포켓』 공식 굿즈 제5탄(백설공주·서커스 테마) 발매 기념 POP UP STORE예요. 2,200엔 이상 사면 전용 쇼퍼와 게임 아이템 시리얼 스티커를 줘요.",
+      "gallery": [
+        {
+          "group": "공식 굿즈 제5탄 (공식)",
+          "img": "https://www.applibot.co.jp/news/wp-content/uploads/2026/12/goods_shirayukihime_badge_thumbnail_001_c-1024x853.jpg",
+          "caption_ko": "백설공주 트레이딩 자수 캔배지 (전 7종)",
+          "caption_ja": "白雪姫なトレーディング刺繍缶バッジ（全7種）",
+          "price": "1개 385엔 / BOX 2,695엔 (세금 포함)",
+          "source": "https://www.applibot.co.jp/news/202612071308234872/",
+          "img_fb": "gfb/67f61078071c5899.webp",
+          "img_local": "img/67f61078071c5899.webp"
+        },
+        {
+          "group": "공식 굿즈 제5탄 (공식)",
+          "img": "https://www.applibot.co.jp/news/wp-content/uploads/2026/12/goods_shirayukihime_totebag_thumbnail_002_c-1-1024x853.jpg",
+          "caption_ko": "백설공주 큰 토트백",
+          "caption_ja": "白雪姫な大きめトートバッグ",
+          "price": "3,630엔 (세금 포함)",
+          "source": "https://www.applibot.co.jp/news/202612071308234872/",
+          "img_fb": "gfb/e30fb55919b3fc18.webp",
+          "img_local": "img/e30fb55919b3fc18.webp"
+        },
+        {
+          "group": "공식 굿즈 제5탄 (공식)",
+          "img": "https://www.applibot.co.jp/news/wp-content/uploads/2026/12/goods_shirayukihime_magcup_thumbnail_c-1024x853.jpg",
+          "caption_ko": "백설공주 사과 머그컵 (전 3종)",
+          "caption_ja": "白雪姫なりんごのマグカップ（全3種）",
+          "price": "각 2,200엔 (세금 포함)",
+          "source": "https://www.applibot.co.jp/news/202612071308234872/",
+          "img_fb": "gfb/e09b5bb0488fcbad.webp",
+          "img_local": "img/e09b5bb0488fcbad.webp"
+        },
+        {
+          "group": "공식 굿즈 제5탄 (공식)",
+          "img": "https://www.applibot.co.jp/news/wp-content/uploads/2026/12/goods_shirayukihime_teapot_thumbnail_001_c-1-1024x853.jpg",
+          "caption_ko": "백설공주 사과 티포트",
+          "caption_ja": "白雪姫なりんごのティーポット",
+          "price": "3,300엔 (세금 포함)",
+          "source": "https://www.applibot.co.jp/news/202612071308234872/",
+          "img_fb": "gfb/0cfb988b7b4d66af.webp",
+          "img_local": "img/0cfb988b7b4d66af.webp"
+        },
+        {
+          "group": "공식 굿즈 제5탄 (공식)",
+          "img": "https://www.applibot.co.jp/news/wp-content/uploads/2026/12/goods_circus_acrylicstand_thumbnail_001-1_c-1-1024x853.jpg",
+          "caption_ko": "서커스 트레이딩 아크릴 스탠드 (전 7종)",
+          "caption_ja": "サーカスなトレーディングアクリルスタンド（全7種）",
+          "price": "1개 495엔 / BOX 3,465엔 (세금 포함)",
+          "source": "https://www.applibot.co.jp/news/202612071308234872/",
+          "img_fb": "gfb/d91f367ba0df1fe2.webp",
+          "img_local": "img/d91f367ba0df1fe2.webp"
+        },
+        {
+          "group": "공식 굿즈 제5탄 (공식)",
+          "img": "https://www.applibot.co.jp/news/wp-content/uploads/2026/12/goods_picnic_stickerbook_thumbnail_001_c-1-1024x853.jpg",
+          "caption_ko": "피크닉 스티커 북",
+          "caption_ja": "ピクニックなシール帳",
+          "price": "990엔 (세금 포함)",
+          "source": "https://www.applibot.co.jp/news/202612071308234872/",
+          "img_fb": "gfb/608f60026ad06ee6.webp",
+          "img_local": "img/608f60026ad06ee6.webp"
+        }
+      ],
+      "gallery_source": "https://www.applibot.co.jp/news/202612071308234872/",
+      "gallery_note": "이미지는 아프리봇 공식 보도자료 이미지(실제와 다를 수 있음)",
+      "source_url": "https://jp.chiikawa-pocket.com/ja/news/26121071/",
+      "summary_source": "https://jp.chiikawa-pocket.com/ja/news/26121071/",
+      "thumb_small": "thumbs/1d9a57db617dcd20.webp",
+      "image_fb": "gfb/1d9a57db617dcd20.webp",
+      "image_local": "img/1d9a57db617dcd20.webp"
+    },
+    {
+      "checked_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "source_tier": "official",
+      "added": "2026-12-08",
+      "id": "tokyo-sonic-kanahei-popup-champdeherbe-ueno",
+      "lead_source": "캘린더 대조(collabo-cafe.com) 후 공식 확인",
+      "title_ko": "소닉 & 프렌즈 × 카나헤이의 소동물 POP UP SHOP (샹 드 에르브 우에노점)",
+      "title_ja": "SONIC & FRIENDS×カナヘイの小動物 SONIC THE HEDGEHOG POP UP SHOP @ Champ de Herbe",
+      "category": "팝업스토어",
+      "area": "도쿄",
+      "region": "tokyo",
+      "venue": "샹 드 에르브 우에노점 (아트레 우에노 WEST 1층)",
+      "map_query": "東京都台東区上野7-1-1 アトレ上野",
+      "lat": 35.713696,
+      "lon": 139.776917,
+      "start": "2026-12-18",
+      "end": "2027-01-13",
+      "reservation": "불필요 (매장 판매, 공식 안내에 예약 언급 없음)",
+      "price": "굿즈 별도",
+      "official_url": "https://sonic.sega.jp/SonicChannel/topics/goods/20261204_009466/",
+      "notes": "SEGA 공식 발표 기준 판매처는 샹 드 에르브 우에노점·가와사키점. 콜라보 상품은 추후 세가 스토어 온라인 등에서도 취급 예정(공식).",
+      "thumbnail": "https://sonic.sega.jp/SonicChannel/upload_images/goods_261204_01_ogp.webp",
+      "copyright": "©SEGA ©Kanahei/TXCOM",
+      "title_ko_source": "소닉 한국 정식 표기·카나헤이 한국 통칭",
+      "summary_ko": "소닉과 친구들이 카나헤이의 소동물(토끼·피스케)과 만난 콜라보 굿즈 POP UP SHOP이에요. 티셔츠·프티 참·스티커·B3 포스터 등을 팔아요.",
+      "evidence": [
+        {
+          "url": "https://sonic.sega.jp/SonicChannel/topics/goods/20261204_009466/",
+          "tier": "official",
+          "quote": "SONIC THE HEDGEHOG POP UP SHOP @ Champ de Herbe シャン・ド・エルブ上野店/シャン・ド・エルブ川崎店 期間：2026年12月18日～2027年1月13日",
+          "checked": "2026-12-08"
+        }
+      ],
+      "gallery": [
+        {
+          "group": "콜라보 굿즈 (공식)",
+          "img": "https://sonic.sega.jp/SonicChannel/upload_images/goods_261204_01_01.webp",
+          "caption_ko": "티셔츠",
+          "caption_ja": "『SONIC & FRIENDS×カナヘイの小動物』Tシャツ",
+          "price": "각 5,500엔 (세금 포함)",
+          "source": "https://sonic.sega.jp/SonicChannel/topics/goods/20261204_009466/",
+          "img_fb": "gfb/a5796c12594dce11.webp",
+          "img_local": "img/a5796c12594dce11.webp"
+        },
+        {
+          "group": "콜라보 굿즈 (공식)",
+          "img": "https://sonic.sega.jp/SonicChannel/upload_images/goods_261204_01_02.webp",
+          "caption_ko": "프티 참 컬렉션 (전 7종)",
+          "caption_ja": "『SONIC & FRIENDS×カナヘイの小動物』プチチャームコレクション（全7種）",
+          "price": "1개 660엔 / BOX 4,620엔 (세금 포함)",
+          "source": "https://sonic.sega.jp/SonicChannel/topics/goods/20261204_009466/",
+          "img_fb": "gfb/e57b18b73c5a151f.webp",
+          "img_local": "img/e57b18b73c5a151f.webp"
+        },
+        {
+          "group": "콜라보 굿즈 (공식)",
+          "img": "https://sonic.sega.jp/SonicChannel/upload_images/goods_261204_01_03.webp",
+          "caption_ko": "다이컷 스티커",
+          "caption_ja": "『SONIC & FRIENDS×カナヘイの小動物』ダイカットステッカー",
+          "price": "각 550엔 (세금 포함)",
+          "source": "https://sonic.sega.jp/SonicChannel/topics/goods/20261204_009466/",
+          "img_fb": "gfb/b3644a98c33790ff.webp",
+          "img_local": "img/b3644a98c33790ff.webp"
+        },
+        {
+          "group": "콜라보 굿즈 (공식)",
+          "img": "https://sonic.sega.jp/SonicChannel/upload_images/goods_261204_01_04.webp",
+          "caption_ko": "B3 포스터",
+          "caption_ja": "『SONIC & FRIENDS×カナヘイの小動物』B3ポスター",
+          "price": "1,760엔 (세금 포함)",
+          "source": "https://sonic.sega.jp/SonicChannel/topics/goods/20261204_009466/",
+          "img_fb": "gfb/3e51683599f41b4d.webp",
+          "img_local": "img/3e51683599f41b4d.webp"
+        }
+      ],
+      "gallery_source": "https://sonic.sega.jp/SonicChannel/topics/goods/20261204_009466/",
+      "gallery_note": "이미지는 SEGA 소닉 채널 공식 이미지(실제와 다를 수 있음)",
+      "source_url": "https://sonic.sega.jp/SonicChannel/topics/goods/20261204_009466/",
+      "summary_source": "https://sonic.sega.jp/SonicChannel/topics/goods/20261204_009466/",
+      "thumbnail_source": "https://sonic.sega.jp/SonicChannel/topics/goods/20261204_009466/",
+      "thumb_small": "thumbs/c150acd24ae2de2b.webp",
+      "image_fb": "gfb/c150acd24ae2de2b.webp",
+      "image_local": "img/c150acd24ae2de2b.webp"
+    },
+    {
+      "checked_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "source_tier": "official",
+      "added": "2026-12-08",
+      "id": "tokyo-ikemen-cybird-shop-shinjuku-marui-annex",
+      "lead_source": "캘린더 대조(collabo-cafe.com) 후 공식 확인",
+      "title_ko": "이케멘 시리즈 CYBIRD SHOP (신주쿠 마루이 아넥스)",
+      "title_ja": "CYBIRD SHOP（イケメンシリーズ）",
+      "category": "팝업스토어",
+      "area": "도쿄",
+      "region": "tokyo",
+      "venue": "신주쿠 마루이 아넥스 7층",
+      "map_query": "東京都新宿区新宿3-1-26 新宿マルイ アネックス",
+      "start": "2026-12-08",
+      "end": "2026-12-17",
+      "reservation": "불필요 (첫날 12/8은 셔플 입장)",
+      "price": "굿즈 별도",
+      "official_url": "https://www.the-chara.com/blog/?p=125254",
+      "notes": "11:00~20:00 (토·일·공휴일 10:30~20:00, 최종일 18:00까지). 개점 전 대기 금지. 「이케멘 전국」 등 이케멘 시리즈 각 타이틀의 아크릴 스탠드·캔배지·태피스트리 등 판매. 주최 콘텐츠시드(THE캐라 SHOP).",
+      "thumbnail": "https://thechara.xsrv.jp/wp-content/uploads/2026/11/cybrdshp2612_kv.jpg",
+      "copyright": "©CYBIRD",
+      "title_ko_source": "CYBIRD 이케멘 시리즈 한국 통칭",
+      "summary_ko": "CYBIRD 연애 게임 『이케멘』 시리즈 굿즈를 모은 기간 한정 숍이에요. 각 타이틀 아크릴 스탠드·캔배지·태피스트리 등을 팔아요.",
+      "evidence": [
+        {
+          "url": "https://www.the-chara.com/blog/?p=125254",
+          "tier": "official",
+          "quote": "イベント名 CYBIRD SHOP 開催場所 新宿マルイ アネックス 7F 開催期間 2026年12月8日(火)～12月17日(木) 営業時間 11:00～20:00(土日祝のみ10:30～20:00) ※最終日は18:00まで",
+          "checked": "2026-12-08"
+        }
+      ],
+      "source_url": "https://www.the-chara.com/blog/?p=125254",
+      "summary_source": "https://www.the-chara.com/blog/?p=125254",
+      "thumbnail_source": "https://www.the-chara.com/blog/?p=125254",
+      "lat": 35.6901,
+      "lon": 139.706,
+      "thumb_small": "thumbs/befeebc4a23b8fda.webp",
+      "image_fb": "gfb/befeebc4a23b8fda.webp",
+      "image_local": "img/befeebc4a23b8fda.webp"
+    },
+    {
+      "checked_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "source_tier": "official",
+      "added": "2026-12-08",
+      "id": "tokyo-adelie-penguin-oshigoto-popup-kinokuniya-shinjuku",
+      "lead_source": "캘린더 대조(collabo-cafe.com) 후 공식 확인",
+      "title_ko": "허무 귀여운 아델리펭귄 POPUP SHOP ~한계 아슬아슬 업무 컬렉션~ (기노쿠니야 서점 신주쿠 본점)",
+      "title_ja": "都会でペェペェ-虚無かわいいアデリーペンギン / 限界ギリギリお仕事コレクション POPUP SHOP",
+      "category": "팝업스토어",
+      "area": "도쿄",
+      "region": "tokyo",
+      "venue": "기노쿠니야 서점 신주쿠 본점 1층 THE ENTRANCE",
+      "map_query": "東京都新宿区新宿3-17-7 紀伊國屋書店新宿本店",
+      "lat": 35.691921,
+      "lon": 139.702774,
+      "start": "2026-12-15",
+      "end": "2027-01-03",
+      "reservation": "불필요",
+      "price": "입장 무료 (굿즈 별도)",
+      "official_url": "https://adelie-oshigoto.anique.jp/",
+      "notes": "10:00~21:00 (휴관일·영업시간은 시설 기준). 대상 상품 3,300엔(세금 포함)마다 오리지널 브로마이드(전 11종) 랜덤 1장. 트레이딩 상품은 1회 계산 5세트 상당까지.",
+      "thumbnail": "https://adelie-oshigoto.anique.jp/ogp.jpg",
+      "copyright": "©おぞね",
+      "translation_check": true,
+      "summary_ko": "SNS 인기 캐릭터 「허무 귀여운 아델리펭귄」의 일하는 모습을 그린 새 일러스트 굿즈 POPUP SHOP이에요. 블랭킷·다이컷 쿠션·마우스패드 등을 팔고 입장은 무료예요.",
+      "evidence": [
+        {
+          "url": "https://adelie-oshigoto.anique.jp/",
+          "tier": "official",
+          "quote": "会場 紀伊國屋書店 新宿本店 ( 〒160-0022 東京都 新宿区 新宿3-17-7 ) Google Map 期間 2026年12月15日(火)～ 2027年1月3日(日) 10:00〜21:00 ※休館日および営業時間は施設に準じます。 入場 無料",
+          "checked": "2026-12-08"
+        }
+      ],
+      "gallery": [
+        {
+          "group": "POPUP SHOP 굿즈 (공식)",
+          "img": "https://adelie-oshigoto.anique.jp/images/goods/slide-04.jpg",
+          "caption_ko": "「노동 단호 거부」 블랭킷",
+          "caption_ja": "「労働断固拒否」ブランケット",
+          "price": "6,600엔 (세금 포함)",
+          "source": "https://adelie-oshigoto.anique.jp/",
+          "img_fb": "gfb/59f48657acd68c9d.webp",
+          "img_local": "img/59f48657acd68c9d.webp"
+        },
+        {
+          "group": "POPUP SHOP 굿즈 (공식)",
+          "img": "https://adelie-oshigoto.anique.jp/images/goods/slide-02.jpg",
+          "caption_ko": "「이제 무리」 다이컷 쿠션",
+          "caption_ja": "「もう無理」ダイカットクッション",
+          "price": "4,950엔 (세금 포함)",
+          "source": "https://adelie-oshigoto.anique.jp/",
+          "img_fb": "gfb/4fd6c3b59c53a5e9.webp",
+          "img_local": "img/4fd6c3b59c53a5e9.webp"
+        },
+        {
+          "group": "POPUP SHOP 굿즈 (공식)",
+          "img": "https://adelie-oshigoto.anique.jp/images/goods/slide-10.jpg",
+          "caption_ko": "「이제 무리」 마우스패드",
+          "caption_ja": "「もう無理」マウスパッド",
+          "price": "2,750엔 (세금 포함)",
+          "source": "https://adelie-oshigoto.anique.jp/",
+          "img_fb": "gfb/76cbc5d137586019.webp",
+          "img_local": "img/76cbc5d137586019.webp"
+        },
+        {
+          "group": "POPUP SHOP 굿즈 (공식)",
+          "img": "https://adelie-oshigoto.anique.jp/images/goods/slide-09.jpg",
+          "caption_ko": "「포상 타임」 미니 토트",
+          "caption_ja": "「ご褒美タイム」ミニトート",
+          "price": "3,300엔 (세금 포함)",
+          "source": "https://adelie-oshigoto.anique.jp/",
+          "img_fb": "gfb/d6832f6e699455cf.webp",
+          "img_local": "img/d6832f6e699455cf.webp"
+        },
+        {
+          "group": "POPUP SHOP 굿즈 (공식)",
+          "img": "https://adelie-oshigoto.anique.jp/images/goods/slide-01.jpg",
+          "caption_ko": "아크릴 키홀더",
+          "caption_ja": "アクリルキーホルダー",
+          "price": "각 1,320엔 (세금 포함)",
+          "source": "https://adelie-oshigoto.anique.jp/",
+          "img_fb": "gfb/a55c33992c6b930b.webp",
+          "img_local": "img/a55c33992c6b930b.webp"
+        },
+        {
+          "group": "POPUP SHOP 굿즈 (공식)",
+          "img": "https://adelie-oshigoto.anique.jp/images/goods/slide-05.jpg",
+          "caption_ko": "트레이딩 아크릴 스탠드",
+          "caption_ja": "トレーディング アクリルスタンド",
+          "price": "1개 990엔 / SET 5,940엔 (세금 포함)",
+          "source": "https://adelie-oshigoto.anique.jp/",
+          "img_fb": "gfb/2deb9857152eb087.webp",
+          "img_local": "img/2deb9857152eb087.webp"
+        }
+      ],
+      "gallery_source": "https://adelie-oshigoto.anique.jp/",
+      "gallery_note": "이미지는 공식 POPUP SHOP 사이트 이미지(실제와 다를 수 있음)",
+      "source_url": "https://adelie-oshigoto.anique.jp/",
+      "summary_source": "https://adelie-oshigoto.anique.jp/",
+      "thumbnail_source": "https://adelie-oshigoto.anique.jp/",
+      "thumb_small": "thumbs/d01abca6079012ff.webp",
+      "image_fb": "gfb/d01abca6079012ff.webp",
+      "image_local": "img/d01abca6079012ff.webp"
+    },
+    {
+      "checked_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "source_tier": "official",
+      "added": "2026-12-08",
+      "id": "tokyo-matsui-yusei-gengaten-yurakucho-marui",
+      "lead_source": "회장 공식 이벤트 목록(유라쿠초 마루이) 확인",
+      "title_ko": "마츠이 유세이 원화전 ~The Appeal of Human~ (유라쿠초 마루이)",
+      "title_ja": "松井優征原画展 ～The Appeal of Human～",
+      "category": "전시·행사",
+      "area": "도쿄",
+      "region": "tokyo",
+      "venue": "유라쿠초 마루이 8층 이벤트 스페이스 SPACE4",
+      "map_query": "東京都千代田区有楽町2丁目7-1 有楽町マルイ",
+      "lat": 35.674213,
+      "lon": 139.763657,
+      "start": "2027-01-15",
+      "end": "2027-01-24",
+      "reservation": "일부 일시 지정제 (판매 사이트에서 입장 회차 구매, 회장 당일권은 남은 경우만)",
+      "price": "입장료 2,200엔 (세금 포함, 입장 특전 포함 · 초등학생 이상 필요)",
+      "official_url": "https://www.0101.co.jp/086/event/detail.html?article_seq=146215&article_type=sto",
+      "notes": "11:00~19:00 (최종 입장 폐장 30분 전). 물판 코너만 이용 불가. 『도망을 잘 치는 도련님』 토키유키·『암살교실』 나기사·『마인탐정 네우로』 야코의 성장을 축으로 원화를 전시. 굿즈 2,000엔마다 오리지널 책갈피(전 15종) 랜덤 1장. 오사카 회장(난바 마루이)은 종료.",
+      "thumbnail": "https://www.0101.co.jp/contents2/storenews/086/59f2134f64725d38608dfcf6b61c2aa7_02_01.jpg",
+      "copyright": "©松井優征／集英社",
+      "title_ko_source": "작품 한국 정식 제목(암살교실 등)",
+      "summary_ko": "『암살교실』·『마인탐정 네우로』·『도망을 잘 치는 도련님』 작가 마츠이 유세이의 원화전 도쿄 회장이에요. 세 작품 주인공들의 성장을 따라 원화를 전시해요.",
+      "evidence": [
+        {
+          "url": "https://www.0101.co.jp/086/event/detail.html?article_seq=146215&article_type=sto",
+          "tier": "official",
+          "quote": "開催期間:2027年1月15日(金)～1月24日(日) 開催場所:有楽町マルイ 8Ｆイベントスペース「SPACE4」 営業時間: 11:00～19:00 ※最終入場は閉場の30分前まで ※物販コーナーのみのご利用はできません。 <入場料>税込2,200円（入場特典付き）",
+          "checked": "2026-12-08"
+        },
+        {
+          "url": "https://matsuiyuseigengaten.anicarm.com/",
+          "tier": "official",
+          "quote": "東京会場 開催期間：2027年 1月15日 （金） ～ 1月24日 （日） 場所： 有楽町マルイ 8F",
+          "checked": "2026-12-08"
+        }
+      ],
+      "source_url": "https://www.0101.co.jp/086/event/detail.html?article_seq=146215&article_type=sto",
+      "summary_source": "https://www.0101.co.jp/086/event/detail.html?article_seq=146215&article_type=sto",
+      "thumbnail_source": "https://www.0101.co.jp/086/event/detail.html?article_seq=146215&article_type=sto",
+      "thumb_small": "thumbs/7b390d0ba269e3b7.webp",
+      "image_local": "img/7b390d0ba269e3b7.webp"
+    },
+    {
+      "checked_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "source_tier": "official",
+      "added": "2026-12-08",
+      "id": "tokyo-vertexforce-final-popup-yurakucho-marui",
+      "lead_source": "회장 공식 이벤트 목록(유라쿠초 마루이) 확인",
+      "title_ko": "TV 애니메이션 『버텍스 포스』 최종화 기념 POP-UP SHOP (유라쿠초 마루이)",
+      "title_ja": "TVアニメ『バーテックスフォース』最終回記念POP-UP SHOP",
+      "category": "팝업스토어",
+      "area": "도쿄",
+      "region": "tokyo",
+      "venue": "유라쿠초 마루이 8층 SPACE4",
+      "map_query": "東京都千代田区有楽町2丁目7-1 有楽町マルイ",
+      "lat": 35.674213,
+      "lon": 139.763657,
+      "start": "2026-12-18",
+      "end": "2027-01-10",
+      "reservation": "불필요 (프리 입장 예정, 혼잡 시 입장 제한·정리권)",
+      "price": "굿즈 별도",
+      "official_url": "https://www.0101.co.jp/086/event/detail.html?article_seq=146128&article_type=sto",
+      "notes": "11:00~19:00 (매장 영업시간과 다름). 오리지널 굿즈 판매, 패널 전시, 캐스트 사인 아이템 추첨회. 상품 정보는 후일 공개.",
+      "thumbnail": "https://www.0101.co.jp/contents2/storenews/086/058831238a15ba1d663614bf037b17b6_02_01.jpg",
+      "translation_check": true,
+      "summary_ko": "다카무라 가즈히로 감독의 오리지널 애니메이션 『버텍스 포스』 최종화 기념 POP-UP SHOP이에요. 굿즈 판매와 패널 전시, 캐스트 사인 아이템 추첨회가 있어요.",
+      "evidence": [
+        {
+          "url": "https://www.0101.co.jp/086/event/detail.html?article_seq=146128&article_type=sto",
+          "tier": "official",
+          "quote": "開催場所：有楽町マルイ 8F スペース 4 開催期間： 2026 年 12 月 18 日 ( 金 ) ～ 2027 年 1 月 10 日 ( 日 ) 営業時間： 11 ： 00 ～ 19 ： 00",
+          "checked": "2026-12-08"
+        }
+      ],
+      "source_url": "https://www.0101.co.jp/086/event/detail.html?article_seq=146128&article_type=sto",
+      "summary_source": "https://www.0101.co.jp/086/event/detail.html?article_seq=146128&article_type=sto",
+      "thumbnail_source": "https://www.0101.co.jp/086/event/detail.html?article_seq=146128&article_type=sto",
+      "thumb_small": "thumbs/20647cc3919e1e44.webp",
+      "image_fb": "gfb/20647cc3919e1e44.webp",
+      "image_local": "img/20647cc3919e1e44.webp"
+    },
+    {
+      "checked_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "source_tier": "official",
+      "added": "2026-12-08",
+      "id": "tokyo-inomata-mutsumi-artworks-yurakucho-marui",
+      "lead_source": "회장 공식 이벤트 목록(유라쿠초 마루이) 확인",
+      "title_ko": "이노마타 무츠미 Artworks (유라쿠초 마루이)",
+      "title_ja": "いのまたむつみ Artworks",
+      "category": "전시·행사",
+      "area": "도쿄",
+      "region": "tokyo",
+      "venue": "유라쿠초 마루이 8층 SUKI PLACE SPACE3",
+      "map_query": "東京都千代田区有楽町2丁目7-1 有楽町マルイ",
+      "lat": 35.674213,
+      "lon": 139.763657,
+      "start": "2026-11-27",
+      "end": "2026-12-13",
+      "reservation": "불필요 (프리 입장 예정, 혼잡 시 입장 제한·정리권)",
+      "price": "판화·굿즈 별도",
+      "official_url": "https://www.0101.co.jp/086/event/detail.html?article_seq=145738&article_type=sto",
+      "notes": "11:00~19:00 (최종 입장 18:30). 판화 「88그래프」 신작과 굿즈 중심 전시·판매(EDITION88). 3,000엔 이상 구매 시 1회 추첨회.",
+      "thumbnail": "https://www.0101.co.jp/contents2/storenews/086/0e2a9bb807ea8986ca3e58d46721ac0e_02_01.jpg",
+      "title_ko_source": "일러스트레이터 이름 음역",
+      "summary_ko": "『테일즈 오브』 시리즈 캐릭터 디자인으로 알려진 일러스트레이터 이노마타 무츠미의 판화(88그래프)·굿즈 전시 판매회예요.",
+      "evidence": [
+        {
+          "url": "https://www.0101.co.jp/086/event/detail.html?article_seq=145738&article_type=sto",
+          "tier": "official",
+          "quote": "開催期間：2026年11月27日（金）～12月13日（日） 開催場所：有楽町マルイ 8階 イベントスペースSPACE3 営業時間：11:00～19:00 （最終入場は18:30まで）",
+          "checked": "2026-12-08"
+        }
+      ],
+      "source_url": "https://www.0101.co.jp/086/event/detail.html?article_seq=145738&article_type=sto",
+      "summary_source": "https://www.0101.co.jp/086/event/detail.html?article_seq=145738&article_type=sto",
+      "thumbnail_source": "https://www.0101.co.jp/086/event/detail.html?article_seq=145738&article_type=sto",
+      "thumb_small": "thumbs/fa502db591e95ec6.webp",
+      "image_local": "img/fa502db591e95ec6.webp"
+    },
+    {
+      "checked_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "source_tier": "official",
+      "added": "2026-12-08",
+      "id": "fukuoka-kusuriya-tv-popup-hakata-marui",
+      "lead_source": "회장 공식 이벤트 목록(하카타 마루이) 확인",
+      "title_ko": "TV 애니메이션 『약사의 혼잣말』 POP UP SHOP presented by TOHO animation (하카타 마루이)",
+      "title_ja": "TVアニメ『薬屋のひとりごと』POP UP SHOP presented by TOHO animation",
+      "category": "팝업스토어",
+      "area": "후쿠오카",
+      "region": "fukuoka",
+      "venue": "하카타 마루이 7층 이벤트 스페이스",
+      "map_query": "福岡県福岡市博多区博多駅中央街9-1",
+      "lat": 33.58884,
+      "lon": 130.419357,
+      "start": "2027-01-15",
+      "end": "2027-01-31",
+      "reservation": "입장 방법은 추후 안내 예정",
+      "price": "굿즈 별도",
+      "official_url": "https://www.0101.co.jp/090/event/detail.html?article_seq=144748&article_type=sto",
+      "notes": "10:00~19:00 (매장 영업시간과 다름). TV 애니메이션 3기 방송 시작 기념, 시부야 모디·고베 마루이·하카타 마루이 순회. 오리지널 굿즈 판매·구매 특전.",
+      "thumbnail": "https://www.0101.co.jp/contents2/storenews/090/1f2ea5fc1feb0d3a844de05248e04d5b_02_01.jpeg",
+      "copyright": "(C) 日向夏・イマジカインフォス／「薬屋のひとりごと」製作委員会",
+      "title_ko_source": "한국 정식 방영 제목",
+      "summary_ko": "TV 애니메이션 『약사의 혼잣말』 3기 방송 시작 기념 POP UP SHOP 하카타 회장이에요. 오리지널 굿즈와 구매 특전이 있어요.",
+      "evidence": [
+        {
+          "url": "https://www.0101.co.jp/090/event/detail.html?article_seq=144748&article_type=sto",
+          "tier": "official",
+          "quote": "◆博多マルイ 開催日程：2027年1月15日(金)～2027年1月31日(日) 開催場所：7F イベントスペース 営業時間：10:00~19:00",
+          "checked": "2026-12-08"
+        }
+      ],
+      "source_url": "https://www.0101.co.jp/090/event/detail.html?article_seq=144748&article_type=sto",
+      "summary_source": "https://www.0101.co.jp/090/event/detail.html?article_seq=144748&article_type=sto",
+      "thumbnail_source": "https://www.0101.co.jp/090/event/detail.html?article_seq=144748&article_type=sto",
+      "thumb_small": "thumbs/75d81a715ce869cc.webp",
+      "image_fb": "gfb/75d81a715ce869cc.webp",
+      "image_local": "img/75d81a715ce869cc.webp"
+    },
+    {
+      "checked_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "source_tier": "official",
+      "added": "2026-12-08",
+      "id": "all-gacha-sanrio-shortcake-girl",
+      "lead_source": "타카라토미 아츠 가챠 발매 캘린더",
+      "title_ko": "산리오 캐릭터즈 동경♥쇼트케이크 걸 (가챠)",
+      "title_ja": "サンリオキャラクターズ 憧れ♥ショートケーキガール",
+      "category": "가챠",
+      "area": "전국",
+      "region": "all",
+      "venue": "전국 판매처 (가챠 코너 등)",
+      "start": "2026-12-01",
+      "end": null,
+      "reservation": "불필요",
+      "price": "1회 400엔",
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907548",
+      "date_label": "12월 발매 예정 (주차 미정, 지역·매장별 상이)",
+      "notes": "발매 시기: 2026년 12월 예정(주차 미정). 지역·매장마다 다를 수 있어요. 헬로키티·마이멜로디·코기뮨·마론크림 전 4종, 높이 약 4.5cm, 타카라토미 아츠 한정 콘셉트.",
+      "thumbnail": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907548_b.jpg",
+      "thumb_kind": "product",
+      "copyright": "© 2026 SANRIO CO., LTD. APPROVAL NO. L670578",
+      "summary_ko": "쇼트케이크 같은 드레스를 입은 산리오 캐릭터즈 피규어 가챠예요. 1회 400엔, 일본 발매는 2026년 12월 예정이에요.",
+      "title_ko_source": "공식 캐릭터명 한국어 표기",
+      "gallery": [
+        {
+          "group": "상품 이미지 (공식)",
+          "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907548_b.jpg",
+          "caption_ko": "라인업 (공식 이미지)",
+          "source": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907548",
+          "img_fb": "gfb/9fac537218fd3bc7.webp",
+          "img_local": "img/9fac537218fd3bc7.webp"
+        }
+      ],
+      "gallery_source": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907548",
+      "gallery_note": "이미지는 타카라토미 아츠 공식 이미지(실제와 다를 수 있음)",
+      "evidence": [
+        {
+          "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907548",
+          "tier": "official",
+          "quote": "サンリオキャラクターズ 憧れ♥ショートケーキガール ■価格:400円(税込) ■発売時期:2026年12月（予定）",
+          "checked": "2026-12-08"
+        }
+      ],
+      "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907548",
+      "summary_source": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907548",
+      "thumbnail_source": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907548",
+      "thumb_small": "thumbs/9fac537218fd3bc7.webp",
+      "image_fb": "gfb/9fac537218fd3bc7.webp",
+      "image_local": "img/9fac537218fd3bc7.webp"
+    },
+    {
+      "checked_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "source_tier": "official",
+      "added": "2026-12-08",
+      "id": "all-gacha-sanrio-hoshiiro-tenshi-charm2",
+      "lead_source": "타카라토미 아츠 가챠 발매 캘린더",
+      "title_ko": "산리오 캐릭터즈 별빛 천사 참 2 (가챠)",
+      "title_ja": "サンリオキャラクターズ 星色天使チャーム2",
+      "category": "가챠",
+      "area": "전국",
+      "region": "all",
+      "venue": "전국 판매처 (가챠 코너 등)",
+      "start": "2026-12-01",
+      "end": null,
+      "reservation": "불필요",
+      "price": "1회 300엔",
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910593",
+      "date_label": "12월 발매 예정 (주차 미정, 지역·매장별 상이)",
+      "notes": "발매 시기: 2026년 12월 예정(주차 미정). 지역·매장마다 다를 수 있어요. 폼폼푸린·리틀 트윈 스타·하나마루 오바케·쿠로미·마이멜로디 전 5종, 약 2.3~2.5cm.",
+      "thumbnail": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910593_b.jpg",
+      "thumb_kind": "product",
+      "copyright": "© 2026 SANRIO CO., LTD. APPROVAL NO. L670578",
+      "summary_ko": "천사 모티브 산리오 캐릭터즈가 금색 별을 든 참 제2탄 가챠예요. 1회 300엔, 일본 발매는 2026년 12월 예정이에요.",
+      "title_ko_source": "공식 캐릭터명 한국어 표기",
+      "gallery": [
+        {
+          "group": "상품 이미지 (공식)",
+          "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910593_b.jpg",
+          "caption_ko": "라인업 (공식 이미지)",
+          "source": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910593",
+          "img_fb": "gfb/222bc1dfdba653ac.webp",
+          "img_local": "img/222bc1dfdba653ac.webp"
+        }
+      ],
+      "gallery_source": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910593",
+      "gallery_note": "이미지는 타카라토미 아츠 공식 이미지(실제와 다를 수 있음)",
+      "evidence": [
+        {
+          "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910593",
+          "tier": "official",
+          "quote": "サンリオキャラクターズ 星色天使チャーム2 ■価格:300円(税込) ■発売時期:2026年12月（予定）",
+          "checked": "2026-12-08"
+        }
+      ],
+      "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910593",
+      "summary_source": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910593",
+      "thumbnail_source": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910593",
+      "thumb_small": "thumbs/222bc1dfdba653ac.webp",
+      "image_fb": "gfb/222bc1dfdba653ac.webp",
+      "image_local": "img/222bc1dfdba653ac.webp"
+    },
+    {
+      "checked_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "source_tier": "official",
+      "added": "2026-12-08",
+      "id": "all-gacha-katazun-aonohako",
+      "lead_source": "타카라토미 아츠 가챠 발매 캘린더",
+      "title_ko": "카타즌 Fig. 아오의 하코 (가챠)",
+      "title_ja": "肩ズンFig. アオのハコ",
+      "category": "가챠",
+      "area": "전국",
+      "region": "all",
+      "venue": "전국 판매처 (가챠 코너 등)",
+      "start": "2027-01-01",
+      "end": null,
+      "reservation": "불필요",
+      "price": "1회 400엔",
+      "official_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907777",
+      "date_label": "2027년 1월 발매 예정 (주차 미정, 지역·매장별 상이)",
+      "notes": "발매 시기: 2027년 1월 예정(주차 미정). 지역·매장마다 다를 수 있어요. 이노마타 타이키·카노 치나츠·쵸노 히나·모리야 아야메 전 4종, 높이 약 5cm.",
+      "thumbnail": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907777_b.jpg",
+      "thumb_kind": "product",
+      "copyright": "©三浦糀／集英社・「アオのハコ」製作委員会",
+      "summary_ko": "TV 애니메이션 『아오의 하코』 캐릭터가 옆 사람 어깨에 기대 조는 「카타즌 Fig.」 가챠예요. 1회 400엔, 일본 발매는 2027년 1월 예정이에요.",
+      "title_ko_source": "기존 표기(아오의 하코) 통일",
+      "gallery": [
+        {
+          "group": "상품 이미지 (공식)",
+          "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907777_b.jpg",
+          "caption_ko": "라인업 (공식 이미지)",
+          "source": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907777",
+          "img_fb": "gfb/1c670aecc6710486.webp",
+          "img_local": "img/1c670aecc6710486.webp"
+        }
+      ],
+      "gallery_source": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907777",
+      "gallery_note": "이미지는 타카라토미 아츠 공식 이미지(실제와 다를 수 있음)",
+      "evidence": [
+        {
+          "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907777",
+          "tier": "official",
+          "quote": "肩ズンFig.  アオのハコ ■価格:400円(税込) ■発売時期:2027年1月（予定）",
+          "checked": "2026-12-08"
+        }
+      ],
+      "source_url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907777",
+      "summary_source": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907777",
+      "thumbnail_source": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907777",
+      "thumb_small": "thumbs/1c670aecc6710486.webp",
+      "image_fb": "gfb/1c670aecc6710486.webp",
+      "image_local": "img/1c670aecc6710486.webp"
     }
   ]
 }
