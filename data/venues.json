@@ -1490,6 +1490,47 @@
       "lat": 35.713696,
       "lon": 139.776917,
       "source": "https://champdeherbe.atre.co.jp/shop_list/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "SMILE BASE CAFE 心斎橋店",
+        "스마일 베이스 카페 신사이바시점"
+      ],
+      "address": "大阪府大阪市中央区西心斎橋1-10-35 アルシュ11ビル2階",
+      "lat": 34.674255,
+      "lon": 135.498596,
+      "source": "https://smilebase.co.jp/shop/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "SMILE BASE CAFE 池袋店",
+        "스마일 베이스 카페 이케부쿠로점"
+      ],
+      "address": "東京都豊島区西池袋3-25-11 CIC池袋ビルB1階",
+      "lat": 35.729958,
+      "lon": 139.707352,
+      "source": "https://smilebase.co.jp/shop/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "吉祥寺ロフト",
+        "기치조지 로프트"
+      ],
+      "address": "東京都武蔵野市吉祥寺本町1-10-1",
+      "lat": 35.705109,
+      "lon": 139.579102,
+      "source": "https://prtimes.jp/main/html/rd/p/000000059.000090064.html (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "eeo Cafe",
+        "eeoカフェ",
+        "eeo 카페"
+      ],
+      "address": "東京都豊島区南池袋1-9-21 JK7 1階",
+      "lat": 35.724644,
+      "lon": 139.710907,
+      "source": "https://eeo.today/graffartcafe/title/devil-connection/ (GSI 주소검색)"
     }
   ]
 }

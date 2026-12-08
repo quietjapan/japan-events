@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:mag-comptiq-2027-01-2026-12-10@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:콤프티크 1월호 부록 ― 시로가네 노엘&호쇼 마린 
@@ -24,7 +24,7 @@ LOCATION:서점·편의점
 END:VEVENT
 BEGIN:VEVENT
 UID:kuji-konjiki-no-gash-2026-12-12@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:이치방쿠지 금색의 갓슈!!
@@ -38,7 +38,7 @@ LOCATION:전국 판매처 (편의점·서점 등)
 END:VEVENT
 BEGIN:VEVENT
 UID:kuji-gkmas07-2026-12-12@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:이치방쿠지 학원 아이돌마스터 Part7
@@ -50,7 +50,7 @@ LOCATION:전국 판매처 (편의점·서점 등)
 END:VEVENT
 BEGIN:VEVENT
 UID:kuji-5hanayome22-2026-12-16@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:이치방쿠지 오등분의 신부* ~beachside memories~
@@ -63,7 +63,7 @@ LOCATION:전국 판매처 (편의점·서점 등)
 END:VEVENT
 BEGIN:VEVENT
 UID:kuji-ranma3-2026-12-18@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:이치방쿠지 란마 1/2 ~중화 컬렉션~
@@ -76,7 +76,7 @@ LOCATION:전국 판매처 (편의점·서점 등)
 END:VEVENT
 BEGIN:VEVENT
 UID:kuji-tenipuri4-2026-12-24@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:이치방쿠지 신 테니스의 왕자 -나는 위로 갈 거야-
@@ -90,7 +90,7 @@ LOCATION:전국 판매처 (편의점·서점 등)
 END:VEVENT
 BEGIN:VEVENT
 UID:kuji-bluearchive4-2026-12-26@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:이치방쿠지 블루 아카이브 vol.4
@@ -105,7 +105,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:all-suisei-once-upon-stellar-seven-print-2026-11-01@quietjapan.github.i
  o
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20270101
 SUMMARY:호시마치 스이세이 Once Upon a Stellar 콘텐츠프린트 (
@@ -120,7 +120,7 @@ LOCATION:전국 세븐일레븐 멀티카피기
 END:VEVENT
 BEGIN:VEVENT
 UID:all-starrail-aha-animate-fair-2026-11-13@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261221
 SUMMARY:『붕괴: 스타레일』星神★アッハ 구현 기념 페어 (
@@ -136,7 +136,7 @@ LOCATION:전국 애니메이트 (통판 제외)
 END:VEVENT
 BEGIN:VEVENT
 UID:1kuji-kimetsu31-2026-12-21@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:이치방쿠지 귀멸의 칼날 ~남매의 혈귀~
@@ -149,7 +149,7 @@ LOCATION:이치방쿠지 공식 숍·이치방쿠지 ONLINE
 END:VEVENT
 BEGIN:VEVENT
 UID:kuji-harrypotter6-2026-12-26@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:이치방쿠지 해리 포터 ～Welcome to Hogwarts～
@@ -164,7 +164,7 @@ LOCATION:전국 판매처 (로손 등)
 END:VEVENT
 BEGIN:VEVENT
 UID:kuji-mrsgreenapple4-2026-12-19@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:이치방쿠지 Mrs. GREEN APPLE ～SCENT OF WINTER～
@@ -177,7 +177,7 @@ LOCATION:로손 점포 (점포 한정)
 END:VEVENT
 BEGIN:VEVENT
 UID:kuji-aikatsu8-2026-12-10@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:이치방쿠지 쵸콧토 아이카츠! 앙코르 ~최고의 스테
@@ -192,7 +192,7 @@ LOCATION:이치방쿠지 ONLINE·이치방쿠지 공식숍
 END:VEVENT
 BEGIN:VEVENT
 UID:kuji-pk30th-1-2-2026-12-14@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:이치방쿠지 포켓몬 30th ANNIVERSARY vol.1 (재판매)
@@ -206,7 +206,7 @@ LOCATION:전국 판매처 (편의점·서점 등)
 END:VEVENT
 BEGIN:VEVENT
 UID:kuji-pk30th-2-2-2026-12-25@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:이치방쿠지 포켓몬 30th ANNIVERSARY vol.2 (재판매)
@@ -220,7 +220,7 @@ LOCATION:전국 판매처 (편의점·서점 등)
 END:VEVENT
 BEGIN:VEVENT
 UID:kuji-seitokainoana-2026-12-14@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:이치방쿠지 학생회에도 구멍은 있다!
@@ -234,7 +234,7 @@ LOCATION:이치방쿠지 ONLINE·이치방쿠지 공식숍
 END:VEVENT
 BEGIN:VEVENT
 UID:kuji-jra-2026-12-18@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:이치방쿠지 서러브레드 제1R
@@ -248,7 +248,7 @@ LOCATION:전국 판매처 (편의점·서점 등)
 END:VEVENT
 BEGIN:VEVENT
 UID:kuji-disney-toy9-2026-12-19@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:이치방쿠지 〈토이 스토리〉 Toys' Glorious Memories
@@ -262,7 +262,7 @@ LOCATION:세븐일레븐·이토요카도·유메타운 점포 등
 END:VEVENT
 BEGIN:VEVENT
 UID:kuji-lilalamode2-2027-04-10@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:이치방 코프레 Lil ala mode ~Black Ribbon Collection~
@@ -275,7 +275,7 @@ LOCATION:패밀리마트 등
 END:VEVENT
 BEGIN:VEVENT
 UID:all-kusuriya-movie-famima-print-2026-11-24@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261215
 SUMMARY:극장판 약사의 혼잣말 「망비의 비보」 패미마 프
@@ -292,7 +292,7 @@ LOCATION:전국 패밀리마트 멀티카피기 (ファミマプリント)
 END:VEVENT
 BEGIN:VEVENT
 UID:all-gacha-daikonoroshi-neko-mejirushi-2026-12-15@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:폭신폭신 무즙 고양이 메지루시 액세서리 (가챠)
@@ -307,7 +307,7 @@ LOCATION:전국 판매처 (가챠 코너 등)
 END:VEVENT
 BEGIN:VEVENT
 UID:all-gacha-bluelock-machiboke2-2026-12-15@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:블루록 마치보케 2 (가챠)
@@ -324,7 +324,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:all-gacha-kimetsu-machiboke-infinitycastle-02-2026-12-15@quietjapan.git
  hub.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:귀멸의 칼날 마치보케 「극장판 무한성편 제1장 아
@@ -341,7 +341,7 @@ LOCATION:전국 판매처 (가챠 코너 등)
 END:VEVENT
 BEGIN:VEVENT
 UID:all-gacha-pokemon-shippo-mitemite4-2026-12-22@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:포켓몬스터 꼬리 좀 봐줘! 피규어 4 (가챠)
@@ -357,7 +357,7 @@ LOCATION:전국 판매처 (가챠 코너 등)
 END:VEVENT
 BEGIN:VEVENT
 UID:all-gacha-ccsakura-fashion-ring-2026-12-14@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:카드캡터 체리 패션 링 (가챠)
@@ -373,7 +373,7 @@ LOCATION:전국 판매처 (가챠 코너 등)
 END:VEVENT
 BEGIN:VEVENT
 UID:kuji-bocchitherock5-2027-01-08@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:이치방쿠지 애니 「봇치 더 록!」 VOLUME 5
@@ -389,7 +389,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:all-gacha-natsume-nyanko-sensei-dagashi-mejirushi-2026-12-14@quietjapan
  .github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:나츠메 우인장 냥코 선생 막과자 메지루시 마스코
@@ -406,7 +406,7 @@ LOCATION:전국 판매처 (가챠 코너 등)
 END:VEVENT
 BEGIN:VEVENT
 UID:kuji-onep106-2027-01-09@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:이치방쿠지 원피스 IMPACT LOG
@@ -420,7 +420,7 @@ LOCATION:이치방쿠지 ONLINE·이치방쿠지 공식숍
 END:VEVENT
 BEGIN:VEVENT
 UID:kuji-hololive-fs-2027-01-09@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:이치방쿠지 홀로라이브 ～Fairy tale Style～
@@ -434,7 +434,7 @@ LOCATION:이치방쿠지 ONLINE·이치방쿠지 공식숍
 END:VEVENT
 BEGIN:VEVENT
 UID:kuji-natsume49-2027-01-09@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:이치방쿠지 나츠메 우인장 포근한 겨울의 한때
@@ -447,7 +447,7 @@ LOCATION:이치방쿠지 ONLINE·이치방쿠지 공식숍
 END:VEVENT
 BEGIN:VEVENT
 UID:kuji-gundam-seed-2027-01-16@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:이치방쿠지 기동전사 건담 SEED FREEDOM & FREEDOM ZERO
@@ -461,7 +461,7 @@ LOCATION:이치방쿠지 ONLINE·이치방쿠지 공식숍
 END:VEVENT
 BEGIN:VEVENT
 UID:kuji-deathnote2-2027-01-16@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:이치방쿠지 데스노트 2
@@ -475,7 +475,7 @@ LOCATION:이치방쿠지 ONLINE·이치방쿠지 공식숍
 END:VEVENT
 BEGIN:VEVENT
 UID:kuji-db-ac-2-2027-01-16@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:이치방쿠지 드래곤볼 ASSEMBLE COLLECTION ～손오공 소
@@ -490,7 +490,7 @@ LOCATION:이치방쿠지 ONLINE·이치방쿠지 공식숍
 END:VEVENT
 BEGIN:VEVENT
 UID:kuji-nikke9-2027-01-29@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:이치방쿠지 승리의 여신: 니케 CHAPTER9
@@ -504,7 +504,7 @@ LOCATION:이치방쿠지 ONLINE·이치방쿠지 공식숍
 END:VEVENT
 BEGIN:VEVENT
 UID:kuji-tokyoghoul8-2027-01-30@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:이치방쿠지 도쿄 구울
@@ -518,7 +518,7 @@ LOCATION:이치방쿠지 ONLINE·이치방쿠지 공식숍
 END:VEVENT
 BEGIN:VEVENT
 UID:all-gacha-sanrio-otogibanashi-mascot-2026-12-14@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:산리오 캐릭터즈 동화 마스코트 (가챠)
@@ -533,7 +533,7 @@ LOCATION:전국 판매처 (가챠 코너 등)
 END:VEVENT
 BEGIN:VEVENT
 UID:all-gacha-katazun-aonohako-2027-01-01@quietjapan.github.io
-DTSTAMP:20261208T015619Z
+DTSTAMP:20261208T110632Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:카타즌 Fig. 아오의 하코 (가챠)
@@ -544,5 +544,150 @@ DESCRIPTION:TV 애니메이션 『아오의 하코』 캐릭터가 옆 사
  n.github.io/japan-events/i/all-gacha-katazun-aonohako/
 URL:https://quietjapan.github.io/japan-events/i/all-gacha-katazun-aonohako/
 LOCATION:전국 판매처 (가챠 코너 등)
+END:VEVENT
+BEGIN:VEVENT
+UID:kuji-onep107-2027-02-05@quietjapan.github.io
+DTSTAMP:20261208T110632Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:이치방쿠지 원피스 메모리 오브 히로인즈 -Royal Prin
+ cess-
+DESCRIPTION:『원피스』 이치방쿠지 「메모리 오브 히로인
+ 즈 -Royal Princess-」예요. A~D상은 비비·레베카·레이주·보
+ 니\, 라스트원상은 시라호시 MASTERLISE 피규어예요. 1회 790
+ 엔\, 2027년 2월 5일부터 순차 발매예요.\n공식: https://1kuji.
+ com/products/onep107\n자세히: https://quietjapan.github.io/japan-events
+ /i/kuji-onep107/
+URL:https://quietjapan.github.io/japan-events/i/kuji-onep107/
+LOCATION:이치방쿠지 ONLINE·이치방쿠지 공식숍·밀짚모자 
+ 스토어 등
+END:VEVENT
+BEGIN:VEVENT
+UID:kuji-madomagi16-2027-02-06@quietjapan.github.io
+DTSTAMP:20261208T110632Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:이치방쿠지 극장판 마법소녀 마도카☆마기카 〈발
+ 푸르기스의 회천〉
+DESCRIPTION:『극장판 마법소녀 마도카☆마기카 〈발푸르기
+ 스의 회천〉』 이치방쿠지예요. A~D상은 마도카·마미·
+ 사야카·쿄코\, 라스트원상은 호무라 Dioramiquemaster예요. 1
+ 회 870엔\, 2027년 2월 6일부터 순차 발매예요.\n공식: https:/
+ /1kuji.com/products/madomagi16\n자세히: https://quietjapan.github.io/ja
+ pan-events/i/kuji-madomagi16/
+URL:https://quietjapan.github.io/japan-events/i/kuji-madomagi16/
+LOCATION:로손·미니스톱·서점·취미숍·이치방쿠지 공식숍
+ ·ONLINE 등
+END:VEVENT
+BEGIN:VEVENT
+UID:kuji-db-dragon-omnibus-2027-02-06@quietjapan.github.io
+DTSTAMP:20261208T110632Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:이치방쿠지 드래곤볼 DRAGON OMNIBUS ~신과 신의 싸움~
+DESCRIPTION:『드래곤볼』 이치방쿠지 DRAGON OMNIBUS ~신과 신
+ 의 싸움~이에요. A~E상은 슈퍼 사이어인 갓 손오공·비루
+ 스·위스·얼티밋 오반·슈퍼 사이어인 3 오천크스\, 라스
+ 트원상은 부자 에네르기파 MASTERLISE예요. 1회 800엔\, 2027
+ 년 2월 6일부터 순차 발매예요.\n공식: https://1kuji.com/produc
+ ts/db_do\n자세히: https://quietjapan.github.io/japan-events/i/kuji-db-d
+ ragon-omnibus/
+URL:https://quietjapan.github.io/japan-events/i/kuji-db-dragon-omnibus/
+LOCATION:로손 등
+END:VEVENT
+BEGIN:VEVENT
+UID:kuji-baki2-2-2027-02-06@quietjapan.github.io
+DTSTAMP:20261208T110632Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:이치방쿠지 바키 ~세계는 주먹 하나로 바꿀 수 있
+ 어~ (재판매)
+DESCRIPTION:『바키』 이치방쿠지 ~세계는 주먹 하나로 바꿀
+  수 있어~의 재판매예요. A상 한마 바키·B상 한마 유지로
+  MASTERLISE 피규어와 러그 매트·타월 등이 나와요. 1회 850
+ 엔\, 2027년 2월 6일부터 순차 발매예요.\n공식: https://1kuji.
+ com/products/baki2-2\n자세히: https://quietjapan.github.io/japan-events
+ /i/kuji-baki2-2/
+URL:https://quietjapan.github.io/japan-events/i/kuji-baki2-2/
+LOCATION:패밀리마트·미니스톱·서점·취미숍·이치방쿠지 
+ 공식숍·ONLINE 등
+END:VEVENT
+BEGIN:VEVENT
+UID:kuji-myhero49-2027-02-13@quietjapan.github.io
+DTSTAMP:20261208T110632Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:이치방쿠지 나의 히어로 아카데미아 -울려라 체육
+ 대회-
+DESCRIPTION:『나의 히어로 아카데미아』 이치방쿠지 -울려
+ 라 체육대회-예요. A~C상은 바쿠고·토코야미·미도리야\,
+  D상 엔데버\, E상 쇼토: 오리진\, 라스트원상은 토도로키
+  쇼토 MASTERLISE 피규어예요. 1회 790엔\, 2027년 2월 13일부터
+  순차 발매예요.\n공식: https://1kuji.com/products/myhero49\n자세
+ 히: https://quietjapan.github.io/japan-events/i/kuji-myhero49/
+URL:https://quietjapan.github.io/japan-events/i/kuji-myhero49/
+LOCATION:로손 등
+END:VEVENT
+BEGIN:VEVENT
+UID:kuji-keroro3-2027-02-13@quietjapan.github.io
+DTSTAMP:20261208T110632Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:이치방쿠지 케로로 중사☆ 케로로 소대 가득입니
+ 다!
+DESCRIPTION:『케로로 중사☆』 이치방쿠지 「케로로 소대 
+ 가득입니다!」예요. 공개된 상품 사진은 B상 공명! 미니 
+ 피규어예요. 1회 750엔\, 2027년 2월 13일부터 순차 발매예
+ 요.\n공식: https://1kuji.com/products/keroro3\n자세히: https://quiet
+ japan.github.io/japan-events/i/kuji-keroro3/
+URL:https://quietjapan.github.io/japan-events/i/kuji-keroro3/
+LOCATION:패밀리마트 등
+END:VEVENT
+BEGIN:VEVENT
+UID:kuji-gundam-gwx-2027-02-26@quietjapan.github.io
+DTSTAMP:20261208T110632Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:이치방쿠지 건담 G·W·X 30th Anniversary
+DESCRIPTION:『건담 G·W·X』 30주년 이치방쿠지예요. 공개된 
+ 상품은 A상 건담 더블엑스 BUSTISAN\, B상 티파 아딜 MASTERLIS
+ E\, E상 MS 헤드 마그넷\, 라스트원상 건담 더블엑스 트윈 
+ 새틀라이트 캐논 ver.이고\, 나머지 상은 공식에 「？？
+ ？」로 미공개예요. 1회 900엔\, 2027년 2월 26일부터 순차 
+ 발매예요.\n공식: https://1kuji.com/products/gundam_gwx\n자세히: h
+ ttps://quietjapan.github.io/japan-events/i/kuji-gundam-gwx/
+URL:https://quietjapan.github.io/japan-events/i/kuji-gundam-gwx/
+LOCATION:이치방쿠지 ONLINE·이치방쿠지 공식숍
+END:VEVENT
+BEGIN:VEVENT
+UID:kuji-naruto12-2027-02-27@quietjapan.github.io
+DTSTAMP:20261208T110632Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:이치방쿠지 나루토 질풍전 사스케 vs 이타치 편
+DESCRIPTION:『나루토 질풍전』 이치방쿠지 사스케 vs 이타
+ 치 편이에요. 사스케·이타치·키사메 등의 MASTERLISE 피규
+ 어가 나오고\, 라스트원상은 스사노오(이타치 ver.)예요. 
+ 1회 800엔\, 2027년 2월 27일부터 발매 예정이에요.\n공식: ht
+ tps://1kuji.com/products/naruto12\n자세히: https://quietjapan.github.io
+ /japan-events/i/kuji-naruto12/
+URL:https://quietjapan.github.io/japan-events/i/kuji-naruto12/
+LOCATION:세븐일레븐·이토요카도·유메타운 등
+END:VEVENT
+BEGIN:VEVENT
+UID:kuji-haikyu33-2027-02-27@quietjapan.github.io
+DTSTAMP:20261208T110632Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:이치방쿠지 하이큐!! ASSEMBLE COLLECTION ~미야기현 대
+ 표 결정전 편~
+DESCRIPTION:『하이큐!!』 이치방쿠지 ASSEMBLE COLLECTION ~미야
+ 기현 대표 결정전 편~이에요. 1회 900엔\, 2027년 2월 27일부
+ 터 순차 발매예요. 상품 사진은 아직 공개되지 않았어요
+ (메인 비주얼에 「監修中」).\n공식: https://1kuji.com/products
+ /haikyu33\n자세히: https://quietjapan.github.io/japan-events/i/kuji-hai
+ kyu33/
+URL:https://quietjapan.github.io/japan-events/i/kuji-haikyu33/
+LOCATION:패밀리마트 등
 END:VEVENT
 END:VCALENDAR
