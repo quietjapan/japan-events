@@ -1531,6 +1531,58 @@
       "lat": 35.724644,
       "lon": 139.710907,
       "source": "https://eeo.today/graffartcafe/title/devil-connection/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "AMOCAFE池袋",
+        "AMO CAFE 池袋",
+        "AMOCAFE 이케부쿠로"
+      ],
+      "address": "東京都豊島区南池袋1-26-2 THE KINDAI3 IKEBUKURO 5F",
+      "lat": 35.728912,
+      "lon": 139.713409,
+      "source": "https://amocafe-reserve.jp/king-of-prism-tri-star-act-xkuppyramune/ (개최 POP 이미지 주소, GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "ZeroBase渋谷",
+        "ZeroBase 시부야"
+      ],
+      "address": "東京都渋谷区道玄坂2-5-8",
+      "lat": 35.659363,
+      "lon": 139.699402,
+      "source": "https://zerobase.kesion.co.jp/shibuya/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "梅田PACKS",
+        "우메다 PACKS"
+      ],
+      "address": "大阪府大阪市北区茶屋町10-12 NU茶屋町 3階",
+      "lat": 34.706814,
+      "lon": 135.499069,
+      "source": "https://ikebukuro-packs.com/shop/title_item/2701mhty/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "フタバ図書TSUTAYAイオンモール福岡店",
+        "イオンモール福岡",
+        "후타바 도서 TSUTAYA 이온몰 후쿠오카점"
+      ],
+      "address": "福岡県糟屋郡粕屋町大字酒殿字老ノ木192-1 イオンモール福岡2F",
+      "lat": 33.596455,
+      "lon": 130.480286,
+      "source": "https://www.any-group.jp/lp/usutaworld_ten/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "大丸福岡天神店",
+        "다이마루 후쿠오카 텐진점"
+      ],
+      "address": "福岡県福岡市中央区天神1-4-1",
+      "lat": 33.588455,
+      "lon": 130.401932,
+      "source": "https://www.sanrio.co.jp/news/spots/mx-marimocraft-pop-up-store-20261208/ (GSI 주소검색)"
     }
   ]
 }

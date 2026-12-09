@@ -1448,6 +1448,229 @@
       "lead_source": "이로하 12/8 저녁 제보 (T-22, 공식 재확인)",
       "pending_reason": "2027년 1월 하순 시작 회기(공식 확인 완료). 굿즈는 제1탄만 공개, 「続報をお待ちください」. 시기 되면 게시 (2026-12-08, 이로하 제보)",
       "notes": "10:00~21:00. 미니 아크릴 스탠드 랜덤 전 10종 825엔, 아크릴 키홀더 전 5종 1,100엔. 1/23·24 카루메 선생 사인회는 LivePocket 추첨(응모 12/7 12:00~12/17 23:59, 발표 12/24 18:00). 「予約申込料金 無料」는 사인회 응모 요금이라 입장 무료 표시로 쓰지 않음. 한국어 공식 제목 미확인이라 일본어 원제 병기."
+    },
+    {
+      "checked_date": "2026-12-09",
+      "verified_at": "2026-12-09",
+      "source_tier": "official",
+      "added": "2026-12-09",
+      "lead_source": "이로하 12/9 저녁 제보 (T-23, 공식 재확인)",
+      "translation_check": true,
+      "id": "pend-osaka-9090-chiikawa-2-popup-shinsaibashi-parco",
+      "title_ko": "9090 × 치이카와 제2탄 POPUP TOUR (신사이바시 PARCO 9층)",
+      "title_ja": "9090 × ちいかわ 第2弾 POPUP TOUR",
+      "category": "팝업스토어",
+      "area": "오사카",
+      "region": "osaka",
+      "venue": "신사이바시 PARCO 9층",
+      "start": "2027-01-22",
+      "end": "2027-01-31",
+      "reservation": "LINE 「mogily」 사전 신청제 (1차 추첨·2차 선착순)",
+      "price": "어패럴 7,900~14,900엔 · 굿즈 400~7,200엔 (세금 포함)",
+      "official_url": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
+      "map_query": "大阪府大阪市中央区心斎橋筋1丁目8-3",
+      "notes": "영업 10:00~20:00. 국내 회장은 LINE 「mogily」 사전 신청제(1차 추첨·2차 선착순). 1차 추첨 응모 2026/12/8(화) 13:00~12/14(월) 13:59, 당첨 발표 12/16(수) 13:00(LINE), 2차 접수(선착순) 12/17(목) 13:00~. 신청에는 본인 얼굴 사진 등록이 필요하고, 입장 때 본인 확인을 해요. 국내 회장은 입장 틀별 완전 교체제·오더 시트제. 어패럴은 통상 판매, 굿즈는 전부 수주 판매(수주 기간 2027/1/8~2/28). 상품 예: 90 Logo Zip Hoodie 13,900엔, Leopard Zip Hoodie 12,900엔, Gal Oversized Sweater 14,900엔, Fleece Zip Hoodie 11,900엔, 마스코트 키홀더 2,900엔, 마스코트 백팩 5,900엔, 트레이딩 마커 참 컴플리트 박스 7,200엔, 캔배지 컴플리트 박스 3,200엔. POPUP 한정 랜덤 단품: 트레이딩 마커 참 900엔, 캔배지 400엔. 나고야 회장(2/10~2/21)과 해외 회장(상하이·홍콩·서울·타이베이)은 게재 지역이 아니에요.",
+      "summary_ko": "스트리트 브랜드 9090과 『치이카와』의 콜라보 제2탄 POPUP TOUR예요. 지난번 인기였던 「밀가루 갸루」에 더해 「평상복 갸루」 「흰 갸루」가 새로 나와요. 국내 회장은 LINE 사전 신청제예요.",
+      "summary_source": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
+      "thumbnail": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-d8683460da9421d714e1ee2dd3e6f268-3900x2194.jpg",
+      "thumbnail_source": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
+      "gallery": [
+        {
+          "group": "공식 메인 비주얼",
+          "img": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-d8683460da9421d714e1ee2dd3e6f268-3900x2194.jpg",
+          "full": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-d8683460da9421d714e1ee2dd3e6f268-3900x2194.jpg",
+          "caption_ko": "9090 × 치이카와 제2탄 POPUP TOUR 메인 비주얼",
+          "source": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html"
+        },
+        {
+          "group": "어패럴",
+          "img": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-2c12bd7be034886d6aa32b08bae165c9-3240x1350.png",
+          "full": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-2c12bd7be034886d6aa32b08bae165c9-3240x1350.png",
+          "caption_ko": "90 Logo Zip Hoodie (Black, Brown, Light Blue, Heather White) 13,900엔",
+          "source": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
+          "price": "13,900엔 (세금 포함)"
+        },
+        {
+          "group": "어패럴",
+          "img": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-c3ac6430bea128e2d32bedb099cf7b82-3240x1350.png",
+          "full": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-c3ac6430bea128e2d32bedb099cf7b82-3240x1350.png",
+          "caption_ko": "Fleece Pants (Black, Light Blue, Brown, Pink) 9,900엔",
+          "source": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
+          "price": "9,900엔 (세금 포함)"
+        },
+        {
+          "group": "굿즈",
+          "img": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-fc100fa38e7c13faaec6bba6d98a89d9-1080x1350.png",
+          "full": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-fc100fa38e7c13faaec6bba6d98a89d9-1080x1350.png",
+          "caption_ko": "클래식 텀블러 (치이카와/하치와레/우사기/모몽가) 각 3,900엔",
+          "source": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html"
+        },
+        {
+          "group": "굿즈",
+          "img": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-fe0558125632a6dca5652523a7c2cfc8-1081x1351.png",
+          "full": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-fe0558125632a6dca5652523a7c2cfc8-1081x1351.png",
+          "caption_ko": "폼폼 키홀더 (치이카와/하치와레/우사기/모몽가)",
+          "source": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html"
+        }
+      ],
+      "gallery_source": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
+      "gallery_note": "이미지는 주식회사 YZ 공식 보도자료(PR TIMES) 이미지예요",
+      "series": "9090-chiikawa-2-popup-tour-2027",
+      "evidence": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
+          "tier": "official",
+          "quote": "TOKYO｜ZeroBase渋谷 2027年1月8日（金）〜2027年1月17日（日） 営業時間 11:00〜21:00 OSAKA｜心斎橋PARCO 9F 2027年1月22日（金）〜2027年1月31日（日） 営業時間 10:00〜20:00 FUKUOKA｜福岡PARCO 2F 2027年2月5日（金）〜2027年2月28日（日） 営業時間 10:00〜20:30",
+          "checked": "2026-12-09"
+        },
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
+          "tier": "official",
+          "quote": "※国内会場は、混雑緩和のためLINE「mogily」による事前申込制（1次抽選・2次先着順）となります。",
+          "checked": "2026-12-09"
+        }
+      ],
+      "pending_reason": "2027년 1월 하순 시작 회기(공식 PR TIMES 확인 완료). 같은 투어의 도쿄 회장(1/8~1/17)은 게시. 시기 되면 게시 (2026-12-09, 이로하 제보)",
+      "lat": 34.6745,
+      "lon": 135.5012
+    },
+    {
+      "checked_date": "2026-12-09",
+      "verified_at": "2026-12-09",
+      "source_tier": "official",
+      "added": "2026-12-09",
+      "lead_source": "이로하 12/9 저녁 제보 (T-23, 공식 재확인)",
+      "translation_check": true,
+      "id": "pend-fukuoka-9090-chiikawa-2-popup-fukuoka-parco",
+      "title_ko": "9090 × 치이카와 제2탄 POPUP TOUR (후쿠오카 PARCO 2층)",
+      "title_ja": "9090 × ちいかわ 第2弾 POPUP TOUR",
+      "category": "팝업스토어",
+      "area": "후쿠오카",
+      "region": "fukuoka",
+      "venue": "후쿠오카 PARCO 2층",
+      "start": "2027-02-05",
+      "end": "2027-02-28",
+      "reservation": "LINE 「mogily」 사전 신청제 (1차 추첨·2차 선착순)",
+      "price": "어패럴 7,900~14,900엔 · 굿즈 400~7,200엔 (세금 포함)",
+      "official_url": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
+      "map_query": "福岡県福岡市中央区天神2-11-1",
+      "notes": "영업 10:00~20:30. 국내 회장은 LINE 「mogily」 사전 신청제(1차 추첨·2차 선착순). 1차 추첨 응모 2026/12/8(화) 13:00~12/14(월) 13:59, 당첨 발표 12/16(수) 13:00(LINE), 2차 접수(선착순) 12/17(목) 13:00~. 신청에는 본인 얼굴 사진 등록이 필요하고, 입장 때 본인 확인을 해요. 국내 회장은 입장 틀별 완전 교체제·오더 시트제. 어패럴은 통상 판매, 굿즈는 전부 수주 판매(수주 기간 2027/1/8~2/28). 상품 예: 90 Logo Zip Hoodie 13,900엔, Leopard Zip Hoodie 12,900엔, Gal Oversized Sweater 14,900엔, Fleece Zip Hoodie 11,900엔, 마스코트 키홀더 2,900엔, 마스코트 백팩 5,900엔, 트레이딩 마커 참 컴플리트 박스 7,200엔, 캔배지 컴플리트 박스 3,200엔. POPUP 한정 랜덤 단품: 트레이딩 마커 참 900엔, 캔배지 400엔. 나고야 회장(2/10~2/21)과 해외 회장(상하이·홍콩·서울·타이베이)은 게재 지역이 아니에요.",
+      "summary_ko": "스트리트 브랜드 9090과 『치이카와』의 콜라보 제2탄 POPUP TOUR예요. 지난번 인기였던 「밀가루 갸루」에 더해 「평상복 갸루」 「흰 갸루」가 새로 나와요. 국내 회장은 LINE 사전 신청제예요.",
+      "summary_source": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
+      "thumbnail": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-d8683460da9421d714e1ee2dd3e6f268-3900x2194.jpg",
+      "thumbnail_source": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
+      "gallery": [
+        {
+          "group": "공식 메인 비주얼",
+          "img": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-d8683460da9421d714e1ee2dd3e6f268-3900x2194.jpg",
+          "full": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-d8683460da9421d714e1ee2dd3e6f268-3900x2194.jpg",
+          "caption_ko": "9090 × 치이카와 제2탄 POPUP TOUR 메인 비주얼",
+          "source": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html"
+        },
+        {
+          "group": "어패럴",
+          "img": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-2c12bd7be034886d6aa32b08bae165c9-3240x1350.png",
+          "full": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-2c12bd7be034886d6aa32b08bae165c9-3240x1350.png",
+          "caption_ko": "90 Logo Zip Hoodie (Black, Brown, Light Blue, Heather White) 13,900엔",
+          "source": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
+          "price": "13,900엔 (세금 포함)"
+        },
+        {
+          "group": "어패럴",
+          "img": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-c3ac6430bea128e2d32bedb099cf7b82-3240x1350.png",
+          "full": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-c3ac6430bea128e2d32bedb099cf7b82-3240x1350.png",
+          "caption_ko": "Fleece Pants (Black, Light Blue, Brown, Pink) 9,900엔",
+          "source": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
+          "price": "9,900엔 (세금 포함)"
+        },
+        {
+          "group": "굿즈",
+          "img": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-fc100fa38e7c13faaec6bba6d98a89d9-1080x1350.png",
+          "full": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-fc100fa38e7c13faaec6bba6d98a89d9-1080x1350.png",
+          "caption_ko": "클래식 텀블러 (치이카와/하치와레/우사기/모몽가) 각 3,900엔",
+          "source": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html"
+        },
+        {
+          "group": "굿즈",
+          "img": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-fe0558125632a6dca5652523a7c2cfc8-1081x1351.png",
+          "full": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-fe0558125632a6dca5652523a7c2cfc8-1081x1351.png",
+          "caption_ko": "폼폼 키홀더 (치이카와/하치와레/우사기/모몽가)",
+          "source": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html"
+        }
+      ],
+      "gallery_source": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
+      "gallery_note": "이미지는 주식회사 YZ 공식 보도자료(PR TIMES) 이미지예요",
+      "series": "9090-chiikawa-2-popup-tour-2027",
+      "evidence": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
+          "tier": "official",
+          "quote": "TOKYO｜ZeroBase渋谷 2027年1月8日（金）〜2027年1月17日（日） 営業時間 11:00〜21:00 OSAKA｜心斎橋PARCO 9F 2027年1月22日（金）〜2027年1月31日（日） 営業時間 10:00〜20:00 FUKUOKA｜福岡PARCO 2F 2027年2月5日（金）〜2027年2月28日（日） 営業時間 10:00〜20:30",
+          "checked": "2026-12-09"
+        },
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
+          "tier": "official",
+          "quote": "※国内会場は、混雑緩和のためLINE「mogily」による事前申込制（1次抽選・2次先着順）となります。",
+          "checked": "2026-12-09"
+        }
+      ],
+      "pending_reason": "2027년 2월 시작 회기(공식 PR TIMES 확인 완료). 같은 투어의 도쿄 회장(1/8~1/17)은 게시. 시기 되면 게시 (2026-12-09, 이로하 제보)",
+      "lat": 33.5904,
+      "lon": 130.3989
+    },
+    {
+      "checked_date": "2026-12-09",
+      "verified_at": "2026-12-09",
+      "source_tier": "official",
+      "added": "2026-12-09",
+      "lead_source": "이로하 12/9 저녁 제보 (T-23, 공식 재확인)",
+      "translation_check": true,
+      "id": "pend-tokyo-hellokitty-sweets-market-chocolate-tokyoeki-characolle",
+      "title_ko": "HELLO KITTY’S SWEETS MARKET ～Chocolate lovers～ (도쿄 캐릭터 스트리트 B1F 「캐라코레」)",
+      "title_ja": "HELLO KITTY’S SWEETS MARKET ～Chocolate lovers～",
+      "category": "팝업스토어",
+      "area": "도쿄",
+      "region": "tokyo",
+      "venue": "도쿄역 이치반가이 도쿄 캐릭터 스트리트 B1F 「캐라코레」",
+      "start": "2027-02-11",
+      "end": "2027-02-24",
+      "reservation": "",
+      "price": "봉제인형 S 각 3,740엔 · 마스코트 각 2,640엔 등 (세금 포함)",
+      "official_url": "https://www.sanrio.co.jp/news/spots/mx-marimocraft-pop-up-store-20261208/",
+      "source_url": "https://www.sanrio.co.jp/news/spots/mx-marimocraft-pop-up-store-20261208/",
+      "map_query": "東京都千代田区丸の内1-9-1 東京駅一番街 東京キャラクターストリートB1F",
+      "notes": "10:00~20:30, 마지막 날은 18:00까지. 산리오 공식 뉴스에 회장별 종료일이 적혀 있어요. 초콜릿을 테마로 한 한정 상품. 상품 예(세금 포함): 봉제인형 S(전 6종) 각 3,740엔, 마스코트(전 8종)·마스코트 초코 무늬(전 8종) 각 2,640엔, 케이크 플레이트 2,750엔, 런천매트 1,650엔, 머그컵 1,980엔, 클리어 씰 880엔, 보냉 런치 토트 3,850엔, 2룸 토트백 4,620엔, 참 볼펜(전 7종) 각 1,320엔, 오로라 카드(전 6종) 각 440엔, 트레이딩 유리 우산 참(전 6종 랜덤) 660엔. 나고야(마쓰자카야 나고야점 12/16~12/30)는 게재 지역이 아니에요. 도쿄 회장 상세는 2027/2/4(목) 13:00 이후 공개.",
+      "summary_ko": "초콜릿을 테마로 한 헬로키티 POP-UP STORE 「HELLO KITTY’S SWEETS MARKET ～Chocolate lovers～」의 피날레 순회예요. 초콜릿 테마 한정 봉제인형·마스코트·테이블웨어가 나와요.",
+      "summary_source": "https://www.sanrio.co.jp/news/spots/mx-marimocraft-pop-up-store-20261208/",
+      "thumbnail": "https://www.sanrio.co.jp/wp-content/uploads/2026/12/mx-marimocraft-pop-up-store-20261208-main-1120x630.jpg",
+      "thumbnail_source": "https://www.sanrio.co.jp/news/spots/mx-marimocraft-pop-up-store-20261208/",
+      "copyright": "© 2026 SANRIO CO., LTD.",
+      "gallery": [
+        {
+          "group": "공식 메인 비주얼",
+          "img": "https://www.sanrio.co.jp/wp-content/uploads/2026/12/mx-marimocraft-pop-up-store-20261208-main-1120x630.jpg",
+          "full": "https://www.sanrio.co.jp/wp-content/uploads/2026/12/mx-marimocraft-pop-up-store-20261208-main-1120x630.jpg",
+          "caption_ko": "HELLO KITTY’S SWEETS MARKET ～Chocolate lovers～ 메인 비주얼",
+          "source": "https://www.sanrio.co.jp/news/spots/mx-marimocraft-pop-up-store-20261208/"
+        }
+      ],
+      "gallery_source": "https://www.sanrio.co.jp/news/spots/mx-marimocraft-pop-up-store-20261208/",
+      "gallery_note": "이미지는 산리오 공식 뉴스 메인 이미지예요. 개별 상품 사진은 원본 크기를 받지 못해 넣지 않았어요. © 2026 SANRIO CO., LTD.",
+      "series": "hellokitty-sweets-market-chocolate-lovers",
+      "evidence": [
+        {
+          "url": "https://www.sanrio.co.jp/news/spots/mx-marimocraft-pop-up-store-20261208/",
+          "tier": "official",
+          "quote": "福岡 開催場所 大丸福岡天神店本館8F 催場 開催期間 2027年1月5日（火）〜1月18日（月） 開催時間 10:00〜19:00 ※最終日は17:00まで 東京 開催場所 キャラコレ 開催期間 2027年2月11日（木・祝）〜2月24日（水） 開催時間 10:00〜20:30 ※最終日は18:00まで",
+          "checked": "2026-12-09"
+        }
+      ],
+      "pending_reason": "2027년 2월 시작 회기(산리오 공식 확인 완료: 2027/2/11~2/24). 상세는 2027/2/4 13:00 이후 공개. 같은 순회의 후쿠오카 회장(1/5~1/18)은 게시. 시기 되면 게시 (2026-12-09, 이로하 제보)",
+      "lat": 35.6812,
+      "lon": 139.7671
     }
   ],
   "base_date": "2026-11-30"
