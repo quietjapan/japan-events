@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "range": [
-    "2026-12-01",
-    "2026-12-07"
+    "2026-12-02",
+    "2026-12-08"
   ],
   "metric": "open_detail(자세히 열람) 이벤트 수, 메인 사이트·본인 접속 제외",
   "items": [
@@ -21,20 +21,6 @@
       "users": 1
     },
     {
-      "match": "chiikawa-park-xmas-2026",
-      "title_ko": "치이카와 파크 크리스마스 (이케부쿠로 선샤인시티)",
-      "region": "tokyo",
-      "opens": 2,
-      "users": 2
-    },
-    {
-      "match": "하이큐!! 네무라세타이 3 (가챠)",
-      "title_ko": "하이큐!! 네무라세타이 3 (가챠)",
-      "region": "all",
-      "opens": 2,
-      "users": 1
-    },
-    {
       "match": "tokyo-ginpachi3z-popup-tvtokyo-honpo-tokyo",
       "title_ko": "3학년 Z반 긴파치 선생 POP UP SHOP (테레토 혼포 도쿄역점)",
       "region": "tokyo",
@@ -44,13 +30,6 @@
     {
       "match": "tokyo-jujutsu-sunshine-city-prince-hotel",
       "title_ko": "TV애니 『주술회전』 × 선샤인시티 프린스호텔",
-      "region": "tokyo",
-      "opens": 1,
-      "users": 1
-    },
-    {
-      "match": "tokyo-lovelive-sunshine-popup-hmv-shibuya",
-      "title_ko": "러브라이브! 선샤인!!×HMV POP UP SHOP (HMV&BOOKS 시부야)",
       "region": "tokyo",
       "opens": 1,
       "users": 1
@@ -84,22 +63,15 @@
       "users": 1
     },
     {
-      "match": "tokyo-frieren-winter-journey-boxcafe",
-      "title_ko": "장송의 프리렌 Cafe ~Winter Journey~ (신주쿠)",
-      "region": "tokyo",
-      "opens": 1,
-      "users": 1
-    },
-    {
-      "match": "tokyo-chiikawa-tokyobanana-popup-ueno",
-      "title_ko": "치이카와 × 도쿄바나나 POP UP STORE (JR 우에노역)",
-      "region": "tokyo",
-      "opens": 1,
-      "users": 1
-    },
-    {
       "match": "tokyo-chiikawa-clinic-tokyoeki",
       "title_ko": "치이카와 클리닉 (도쿄역 일번가 이치방 플라자)",
+      "region": "tokyo",
+      "opens": 1,
+      "users": 1
+    },
+    {
+      "match": "chiikawa-park-xmas-2026",
+      "title_ko": "치이카와 파크 크리스마스 (이케부쿠로 선샤인시티)",
       "region": "tokyo",
       "opens": 1,
       "users": 1
