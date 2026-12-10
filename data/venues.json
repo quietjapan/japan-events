@@ -528,10 +528,10 @@
         "트리비리지 하카타",
         "트리비리지 하카타점"
       ],
-      "address": "福岡県福岡市博多区住吉1-2-74 キャナルシティオーパ博多 サウスビルB1F",
-      "lat": 33.5897,
-      "lon": 130.4111,
-      "source": "https://tree-village.jp/"
+      "address": "福岡県福岡市博多区住吉1丁目2-1 キャナルシティ博多",
+      "lat": 33.5904,
+      "lon": 130.4113,
+      "source": "https://canalcity.co.jp/ (キャナルシティ博多 住所)"
     },
     {
       "keys": [
@@ -1583,6 +1583,37 @@
       "lat": 33.588455,
       "lon": 130.401932,
       "source": "https://www.sanrio.co.jp/news/spots/mx-marimocraft-pop-up-store-20261208/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "ツリービレッジ博多店",
+        "트리 빌리지 하카타점",
+        "キャナルシティ博多 オーパ"
+      ],
+      "address": "福岡県福岡市博多区住吉1丁目2-1 キャナルシティ博多",
+      "lat": 33.5904,
+      "lon": 130.4113,
+      "source": "https://canalcity.co.jp/ (キャナルシティ博多 住所)"
+    },
+    {
+      "keys": [
+        "HMV&BOOKS SHIBUYA",
+        "HMV&BOOKS 시부야"
+      ],
+      "address": "東京都渋谷区神南1-21-3 渋谷モディ",
+      "lat": 35.6618,
+      "lon": 139.7007,
+      "source": "https://www.dozle.jp/events/holidaymarket/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "アベノラクバス",
+        "아베노 라쿠바스"
+      ],
+      "address": "大阪府大阪市阿倍野区阿倍野筋1-2-30 あべのHoop 4F",
+      "lat": 34.6451,
+      "lon": 135.5137,
+      "source": "https://www.medicos-e.net/newsdetail/owen/"
     }
   ]
 }
