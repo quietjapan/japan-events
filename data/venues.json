@@ -1614,6 +1614,36 @@
       "lat": 34.6451,
       "lon": 135.5137,
       "source": "https://www.medicos-e.net/newsdetail/owen/"
+    },
+    {
+      "keys": [
+        "きゃらドリ!!BLANC池袋店",
+        "캬라도리!!BLANC 이케부쿠로점"
+      ],
+      "address": "東京都豊島区南池袋2-26-10 アクティオーレ南池袋1F",
+      "lat": 35.72794,
+      "lon": 139.71361,
+      "source": "https://charadri.com/event/kaze-tsugu2701/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "motto cafe 池袋店",
+        "motto cafe 이케부쿠로점"
+      ],
+      "address": "東京都豊島区東池袋1-3-2 前島ビル",
+      "lat": 35.73029,
+      "lon": 139.71333,
+      "source": "https://ienige-cafe.motto-cafe.com/tokyo/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "博多阪急",
+        "하카타 한큐"
+      ],
+      "address": "福岡県福岡市博多区博多駅中央街1-1",
+      "lat": 33.58991,
+      "lon": 130.4204,
+      "source": "https://www.hankyu-dept.co.jp/hakata/event/ (GSI 주소검색)"
     }
   ]
 }

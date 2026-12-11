@@ -773,7 +773,7 @@
       "start": "2026-12-11",
       "end": "2026-12-27",
       "official_url": "https://games.parco.jp/news/detail/?id=166",
-      "pending_reason": "PARCO GAMES 공식 페이지 504로 원문 미확인 (2026-12-04, collabo-cafe.com 대조 단서) [12/8 재확인: games.parco.jp 여전히 504] [12/10 재확인: games.parco.jp 여전히 504]",
+      "pending_reason": "PARCO GAMES 공식 페이지 504로 원문 미확인 (2026-12-04, collabo-cafe.com 대조 단서) [12/8 재확인: games.parco.jp 여전히 504] [12/10 재확인: games.parco.jp 여전히 504] [12/11: 캘린더 재확인 생략]",
       "checked_date": "2026-12-04",
       "translation_check": true
     },
@@ -863,29 +863,6 @@
       "lat": 33.587925,
       "lon": 130.400894,
       "translation_check": true
-    },
-    {
-      "checked_date": "2026-12-06",
-      "added": "2026-12-06",
-      "source_tier": "sns",
-      "translation_check": true,
-      "id": "pend-csm-reze-omatsuri-popup-shibuya-modi",
-      "title_ko": "극장판 체인소맨 레제편 OMATSURI POP UP SHOP -한여름의 엔니치- (시부야 모디)",
-      "title_ja": "劇場版『チェンソーマン レゼ篇』OMATSURI POP UP SHOP –ひと夏の縁日–",
-      "category": "팝업스토어",
-      "area": "도쿄",
-      "region": "tokyo",
-      "venue": "시부야 모디 7층",
-      "start": "2026-12-18",
-      "end": "2027-01-04",
-      "official_url": "https://x.com/CSM_MATSURISHOP",
-      "source_url": "https://collabo-cafe.com/events/collabo/chainsawman-reze-omatsuri-popup-shop-2026-2027-pre-info/",
-      "map_query": "東京都渋谷区神南1-21-3 渋谷モディ",
-      "notes": "12/31~1/3 휴업(공식 X 이미지 기준). 상품 라인업 후일 공개.",
-      "lead_source": "다른 캘린더(collabo-cafe.com) 대조",
-      "pending_reason": "공식 발표가 X(@CSM_MATSURISHOP) 이미지뿐이고 공식 웹페이지·PR TIMES 원문에 날짜 텍스트 없음 (2026-12-06). 마루이 공식 페이지 게재되면 게시",
-      "lat": 35.6618,
-      "lon": 139.7007
     },
     {
       "checked_date": "2026-12-06",
@@ -1214,113 +1191,6 @@
       "translation_check": true
     },
     {
-      "id": "pend-ohei-popup-shibuya-sakura-stage",
-      "title_ko": "『건방진 새 오헤이』(小生意気な鳥のおーへい) POP-UP STORE (TO POP-UP 시부야 사쿠라 스테이지점)",
-      "title_ja": "『小生意気な鳥のおーへい調子のって店だすっぽいin渋谷サクラステージ店』POP-UP STORE",
-      "category": "팝업스토어",
-      "area": "도쿄",
-      "region": "tokyo",
-      "venue": "TO POP-UP 시부야 사쿠라 스테이지점 (SHIBUYA SIDE 3층)",
-      "start": "2027-01-22",
-      "end": "2027-01-26",
-      "official_url": "https://prtimes.jp/main/html/rd/p/000000232.000174060.html",
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000232.000174060.html",
-      "map_query": "東京都渋谷区桜丘町1-4 渋谷サクラステージ",
-      "lat": 35.657001,
-      "lon": 139.702011,
-      "checked_date": "2026-12-08",
-      "lead_source": "이로하 12/8 저녁 제보 (T-22, 공식 재확인)",
-      "pending_reason": "2027년 1월 하순 시작 회기(공식 확인 완료). 굿즈는 제1탄만 공개, 「続報をお待ちください」. 시기 되면 게시 (2026-12-08, 이로하 제보)",
-      "notes": "10:00~21:00. 미니 아크릴 스탠드 랜덤 전 10종 825엔, 아크릴 키홀더 전 5종 1,100엔. 1/23·24 카루메 선생 사인회는 LivePocket 추첨(응모 12/7 12:00~12/17 23:59, 발표 12/24 18:00). 「予約申込料金 無料」는 사인회 응모 요금이라 입장 무료 표시로 쓰지 않음. 한국어 공식 제목 미확인이라 일본어 원제 병기.",
-      "translation_check": true
-    },
-    {
-      "checked_date": "2026-12-09",
-      "verified_at": "2026-12-09",
-      "source_tier": "official",
-      "added": "2026-12-09",
-      "lead_source": "이로하 12/9 저녁 제보 (T-23, 공식 재확인)",
-      "translation_check": true,
-      "id": "pend-osaka-9090-chiikawa-2-popup-shinsaibashi-parco",
-      "title_ko": "9090 × 치이카와 제2탄 POPUP TOUR (신사이바시 PARCO 9층)",
-      "title_ja": "9090 × ちいかわ 第2弾 POPUP TOUR",
-      "category": "팝업스토어",
-      "area": "오사카",
-      "region": "osaka",
-      "venue": "신사이바시 PARCO 9층",
-      "start": "2027-01-22",
-      "end": "2027-01-31",
-      "reservation": "LINE 「mogily」 사전 신청제 (1차 추첨·2차 선착순)",
-      "price": "어패럴 7,900~14,900엔 · 굿즈 400~7,200엔 (세금 포함)",
-      "official_url": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
-      "map_query": "大阪府大阪市中央区心斎橋筋1丁目8-3",
-      "notes": "영업 10:00~20:00. 국내 회장은 LINE 「mogily」 사전 신청제(1차 추첨·2차 선착순). 1차 추첨 응모 2026/12/8(화) 13:00~12/14(월) 13:59, 당첨 발표 12/16(수) 13:00(LINE), 2차 접수(선착순) 12/17(목) 13:00~. 신청에는 본인 얼굴 사진 등록이 필요하고, 입장 때 본인 확인을 해요. 국내 회장은 입장 틀별 완전 교체제·오더 시트제. 어패럴은 통상 판매, 굿즈는 전부 수주 판매(수주 기간 2027/1/8~2/28). 상품 예: 90 Logo Zip Hoodie 13,900엔, Leopard Zip Hoodie 12,900엔, Gal Oversized Sweater 14,900엔, Fleece Zip Hoodie 11,900엔, 마스코트 키홀더 2,900엔, 마스코트 백팩 5,900엔, 트레이딩 마커 참 컴플리트 박스 7,200엔, 캔배지 컴플리트 박스 3,200엔. POPUP 한정 랜덤 단품: 트레이딩 마커 참 900엔, 캔배지 400엔. 나고야 회장(2/10~2/21)과 해외 회장(상하이·홍콩·서울·타이베이)은 게재 지역이 아니에요.",
-      "summary_ko": "스트리트 브랜드 9090과 『치이카와』의 콜라보 제2탄 POPUP TOUR예요. 지난번 인기였던 「밀가루 갸루」에 더해 「평상복 갸루」 「흰 갸루」가 새로 나와요. 국내 회장은 LINE 사전 신청제예요.",
-      "summary_source": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
-      "thumbnail": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-d8683460da9421d714e1ee2dd3e6f268-3900x2194.jpg",
-      "thumbnail_source": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
-      "gallery": [
-        {
-          "group": "공식 메인 비주얼",
-          "img": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-d8683460da9421d714e1ee2dd3e6f268-3900x2194.jpg",
-          "full": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-d8683460da9421d714e1ee2dd3e6f268-3900x2194.jpg",
-          "caption_ko": "9090 × 치이카와 제2탄 POPUP TOUR 메인 비주얼",
-          "source": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html"
-        },
-        {
-          "group": "어패럴",
-          "img": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-2c12bd7be034886d6aa32b08bae165c9-3240x1350.png",
-          "full": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-2c12bd7be034886d6aa32b08bae165c9-3240x1350.png",
-          "caption_ko": "90 Logo Zip Hoodie (Black, Brown, Light Blue, Heather White) 13,900엔",
-          "source": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
-          "price": "13,900엔 (세금 포함)"
-        },
-        {
-          "group": "어패럴",
-          "img": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-c3ac6430bea128e2d32bedb099cf7b82-3240x1350.png",
-          "full": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-c3ac6430bea128e2d32bedb099cf7b82-3240x1350.png",
-          "caption_ko": "Fleece Pants (Black, Light Blue, Brown, Pink) 9,900엔",
-          "source": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
-          "price": "9,900엔 (세금 포함)"
-        },
-        {
-          "group": "굿즈",
-          "img": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-fc100fa38e7c13faaec6bba6d98a89d9-1080x1350.png",
-          "full": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-fc100fa38e7c13faaec6bba6d98a89d9-1080x1350.png",
-          "caption_ko": "클래식 텀블러 (치이카와/하치와레/우사기/모몽가) 각 3,900엔",
-          "source": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html"
-        },
-        {
-          "group": "굿즈",
-          "img": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-fe0558125632a6dca5652523a7c2cfc8-1081x1351.png",
-          "full": "https://prcdn.freetls.fastly.net/release_image/34263/211/34263-211-fe0558125632a6dca5652523a7c2cfc8-1081x1351.png",
-          "caption_ko": "폼폼 키홀더 (치이카와/하치와레/우사기/모몽가)",
-          "source": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html"
-        }
-      ],
-      "gallery_source": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
-      "gallery_note": "이미지는 주식회사 YZ 공식 보도자료(PR TIMES) 이미지예요",
-      "series": "9090-chiikawa-2-popup-tour-2027",
-      "evidence": [
-        {
-          "url": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
-          "tier": "official",
-          "quote": "TOKYO｜ZeroBase渋谷 2027年1月8日（金）〜2027年1月17日（日） 営業時間 11:00〜21:00 OSAKA｜心斎橋PARCO 9F 2027年1月22日（金）〜2027年1月31日（日） 営業時間 10:00〜20:00 FUKUOKA｜福岡PARCO 2F 2027年2月5日（金）〜2027年2月28日（日） 営業時間 10:00〜20:30",
-          "checked": "2026-12-09"
-        },
-        {
-          "url": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
-          "tier": "official",
-          "quote": "※国内会場は、混雑緩和のためLINE「mogily」による事前申込制（1次抽選・2次先着順）となります。",
-          "checked": "2026-12-09"
-        }
-      ],
-      "pending_reason": "2027년 1월 하순 시작 회기(공식 PR TIMES 확인 완료). 같은 투어의 도쿄 회장(1/8~1/17)은 게시. 시기 되면 게시 (2026-12-09, 이로하 제보)",
-      "lat": 34.6745,
-      "lon": 135.5012
-    },
-    {
       "checked_date": "2026-12-09",
       "verified_at": "2026-12-09",
       "source_tier": "official",
@@ -1569,6 +1439,90 @@
       "map_query": "東京都渋谷区神南1-21-3",
       "lat": 35.6618,
       "lon": 139.7007
+    },
+    {
+      "checked_date": "2026-12-11",
+      "translation_check": true,
+      "lead_source": "이로하 12/10 저녁 제보 (공식 1kuji 확인)",
+      "id": "pend-kuji-cho-kaguyahime2",
+      "title_ko": "이치방쿠지 초(超) 가구야 공주!",
+      "title_ja": "一番くじ 超かぐや姫！",
+      "category": "쿠지",
+      "area": "전국",
+      "region": "all",
+      "venue": "전국 판매처",
+      "start": "2027-04-24",
+      "end": null,
+      "price": "1회 870엔 (세금 포함)",
+      "official_url": "https://1kuji.com/products/cho-kaguyahime2",
+      "source_url": "https://1kuji.com/products/cho-kaguyahime2",
+      "evidence": [
+        {
+          "url": "https://1kuji.com/products/cho-kaguyahime2",
+          "tier": "official",
+          "quote": "店頭販売：2027年04月24日(土)より順次発売予定 ■メーカー希望小売価格：1回870円(税10％込)",
+          "checked": "2026-12-11"
+        }
+      ],
+      "notes": "공식 라인업 일부 공개: A상 카구야 피규어(약 18cm)·B상 사카요리 이로하 피규어(약 16cm)·라스트원상 츠키미 야치요 피규어(약 18cm).",
+      "pending_reason": "공식 확인 완료(발매일·가격·A/B/라스트원상). 발매가 2027/4/24로 4개월 이상 남아 시기 되면 게시 (2026-12-11, 이로하 제보)"
+    },
+    {
+      "checked_date": "2026-12-11",
+      "translation_check": true,
+      "lead_source": "캘린더 대조(collabo-cafe.com) 후 공식 확인",
+      "id": "pend-fukuoka-abdk40-popup-amu-plaza-hakata",
+      "title_ko": "あぶない刑事 40주년 「ABDK40+」 POP UP SHOP (아뮤플라자 하카타)",
+      "title_ja": "あぶない刑事 40th記念 “ABDK40+” POP UP SHOP in アミュプラザ博多署",
+      "category": "팝업스토어",
+      "area": "후쿠오카",
+      "region": "fukuoka",
+      "venue": "아뮤플라자 하카타 6층 (무인양품 쪽 에스컬레이터 옆)",
+      "start": "2026-12-29",
+      "end": "2027-01-11",
+      "official_url": "https://x.com/abdk40th/status/2130588270916780069",
+      "source_url": "https://collabo-cafe.com/events/collabo/abunai-deka-abdk40-popup-amu-plaza-hakata-2026/",
+      "map_query": "福岡県福岡市博多区博多駅中央街1-1",
+      "lat": 33.58991,
+      "lon": 130.4204,
+      "pending_reason": "후쿠오카 회장 기간·장소가 공식 X(@abdk40th)에만 있고 공식 사이트(abdk40.jp)·아뮤플라자 페이지 원문 미확인 (2026-12-11, collabo-cafe.com 대조 단서)"
+    },
+    {
+      "checked_date": "2026-12-11",
+      "translation_check": true,
+      "lead_source": "캘린더 대조(collabo-cafe.com) 후 공식 확인",
+      "id": "pend-fukuoka-jojo-world-popup-fukuoka-parco",
+      "title_ko": "죠죠의 기묘한 모험 「THE★JOJO WORLD」 POP UP (후쿠오카 PARCO)",
+      "title_ja": "『ジョジョの奇妙な冒険』THE★JOJO WORLD POP UP",
+      "category": "팝업스토어",
+      "area": "후쿠오카",
+      "region": "fukuoka",
+      "venue": "후쿠오카 PARCO",
+      "start": "2027-01-02",
+      "end": "2027-01-31",
+      "official_url": "https://jojo-portal.com/special/jojoanime15th/news/post-72/",
+      "source_url": "https://collabo-cafe.com/events/collabo/jojo-parco-grand-bazar-2027/",
+      "map_query": "福岡県福岡市中央区天神2-11-1",
+      "pending_reason": "공식 죠죠 포털에 「全国9エリアのPARCO」·기간만 있고 개최 점포 목록은 PARCO 공식 X 링크뿐(후쿠오카 PARCO 사이트 503) (2026-12-11, collabo-cafe.com 대조 단서)",
+      "lat": 33.5904,
+      "lon": 130.3989
+    },
+    {
+      "checked_date": "2026-12-11",
+      "translation_check": true,
+      "lead_source": "캘린더 대조(collabo-cafe.com) 후 공식 확인",
+      "id": "pend-osaka-ienige-jewel-tale-cafe-motto-osaka",
+      "title_ko": "『家から逃げ出したい私が、うっかり憧れの大魔法使い様を買ってしまったら』 Jewel Tale Cafe (motto cafe 오사카점)",
+      "title_ja": "家から逃げ出したい私が、うっかり憧れの大魔法使い様を買ってしまったら Jewel Tale Cafe",
+      "category": "콜라보카페",
+      "area": "오사카",
+      "region": "osaka",
+      "venue": "motto cafe 오사카점",
+      "start": "2027-02-10",
+      "end": "2027-04-11",
+      "official_url": "https://ienige-cafe.motto-cafe.com/",
+      "source_url": "https://collabo-cafe.com/events/collabo/ienige-jewel-tale-cafe-motto-cafe-2027/",
+      "pending_reason": "2027년 2월 시작 회기(기사 단서, 오사카 공식 페이지 원문은 시기 되면 확인). 도쿄 회장은 게시 (2026-12-11)"
     }
   ],
   "base_date": "2026-11-30"
