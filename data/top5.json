@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-17",
   "range": [
-    "2026-12-04",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
   ],
   "metric": "open_detail(자세히 열람) 이벤트 수, 메인 사이트·본인 접속 제외",
   "items": [
@@ -10,70 +10,14 @@
       "match": "conan-diner",
       "title_ko": "명탐정 코난 다이너 (상설 콜라보 레스토랑)",
       "region": "tokyo",
-      "opens": 12,
-      "users": 4
+      "opens": 4,
+      "users": 2
     },
     {
-      "match": "fukuoka-jujutsu-world-crossstore",
-      "title_ko": "JUJUTSU KAISEN WORLD 하카타 (주술회전)",
-      "region": "fukuoka",
-      "opens": 1,
-      "users": 1
-    },
-    {
-      "match": "tokyo-jujutsu-sunshine-city-prince-hotel",
-      "title_ko": "TV애니 『주술회전』 × 선샤인시티 프린스호텔",
+      "match": "tokyo-haikyu-ball-cafe-boxcafe-harajuku",
+      "title_ko": "하이큐!! 볼과 함께 카페 (BOX cafe&space 큐플라자 하라주쿠)",
       "region": "tokyo",
-      "opens": 1,
-      "users": 1
-    },
-    {
-      "match": "gbc-animetokyo",
-      "title_ko": "걸즈 밴드 크라이 특별 기획전 (이케부쿠로 · 아니메 도쿄 스테이션)",
-      "region": "tokyo",
-      "opens": 1,
-      "users": 1
-    },
-    {
-      "match": "fukuoka-limbus-company-exhibition",
-      "title_ko": "림버스 컴퍼니 -지옥편- EXHIBITION (후쿠오카 미쓰코시)",
-      "region": "fukuoka",
-      "opens": 1,
-      "users": 1
-    },
-    {
-      "match": "fukuoka-bungo-hnaoto-hakata-marui",
-      "title_ko": "문호 스트레이독스 × h.NAOTO 於 마루이 탈옥유희 편 (하카타 마루이)",
-      "region": "fukuoka",
-      "opens": 1,
-      "users": 1
-    },
-    {
-      "match": "osaka-saiki-psychic-diner",
-      "title_ko": "사이키 쿠스오의 재난 콜라보 카페 「ΨCHIC DINER」 (오사카)",
-      "region": "osaka",
-      "opens": 1,
-      "users": 1
-    },
-    {
-      "match": "jujutsu-kanketsuten-shinjuku",
-      "title_ko": "아쿠타미 게게 『주술회전』 완결전 (신주쿠)",
-      "region": "tokyo",
-      "opens": 1,
-      "users": 1
-    },
-    {
-      "match": "tokyo-chiikawa-clinic-tokyoeki",
-      "title_ko": "치이카와 클리닉 (도쿄역 일번가 이치방 플라자)",
-      "region": "tokyo",
-      "opens": 1,
-      "users": 1
-    },
-    {
-      "match": "하이큐!! 네무라세타이 3 (가챠)",
-      "title_ko": "하이큐!! 네무라세타이 3 (가챠)",
-      "region": "all",
-      "opens": 1,
+      "opens": 2,
       "users": 1
     }
   ]

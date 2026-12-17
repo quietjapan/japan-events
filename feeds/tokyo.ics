@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:zg33a1-2026-10-31@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261221
 SUMMARY:페이트/그랜드 오더 콜라보 레스토랑 「영령들의 
@@ -25,7 +25,7 @@ LOCATION:선샤인시티 프린스호텔 B1 「IKEPRI CANVAS」
 END:VEVENT
 BEGIN:VEVENT
 UID:9l7h4j-2026-11-20@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20270118
 SUMMARY:후와후완더 시나모롤 파크
@@ -39,7 +39,7 @@ LOCATION:도쿄돔시티 Gallery AaMo
 END:VEVENT
 BEGIN:VEVENT
 UID:6r9cuv-2026-12-20@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:조시가야 데즈쿠리이치 (수공예 시장)
@@ -53,7 +53,7 @@ LOCATION:조시가야 기시보진도
 END:VEVENT
 BEGIN:VEVENT
 UID:luprtw-2026-10-16@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261221
 SUMMARY:나의 히어로 아카데미아 카페 WE ARE HERO HOLICS
@@ -65,23 +65,8 @@ URL:https://quietjapan.github.io/japan-events/i/luprtw/
 LOCATION:BOX cafe&space 큐플라자 하라주쿠점
 END:VEVENT
 BEGIN:VEVENT
-UID:vjzsmi-2026-10-30@quietjapan.github.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261216
-SUMMARY:데드 바이 데이라이트 × DiCE 콜라보 카페
-DESCRIPTION:『데드 바이 데이라이트』 콜라보 카페예요. 일
- 러스트레이터 키만이 새로 그린 귀여운 킬러들 굿즈와 
- 콜라보 메뉴가 나오고\, 게임 맵 콘셉트의 콜라보룸도 
- 있어요.\n공식: https://www.diskcity.co.jp/topics/detail.php?nid=3308\
- n자세히: https://quietjapan.github.io/japan-events/i/vjzsmi/
-URL:https://quietjapan.github.io/japan-events/i/vjzsmi/
-LOCATION:넷카페 DiCE 이케부쿠로점 (히가시이케부쿠로) 외 (
- 삿포로·센다이·오미야·지유가오카·난바)
-END:VEVENT
-BEGIN:VEVENT
 UID:gbc-animetokyo-2026-11-14@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20270201
 SUMMARY:걸즈 밴드 크라이 특별 기획전 (이케부쿠로 · 아니
@@ -96,7 +81,7 @@ LOCATION:아니메 도쿄 스테이션 (이케부쿠로)
 END:VEVENT
 BEGIN:VEVENT
 UID:chiikawa-park-xmas-2026-2026-11-20@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261226
 SUMMARY:치이카와 파크 크리스마스 (이케부쿠로 선샤인시
@@ -109,22 +94,8 @@ URL:https://quietjapan.github.io/japan-events/i/chiikawa-park-xmas-2026/
 LOCATION:선샤인시티 아넥스 B1F·1F 치이카와 파크
 END:VEVENT
 BEGIN:VEVENT
-UID:jujutsu-yomiuriland-2026-2026-11-06@quietjapan.github.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261214
-SUMMARY:주술회전 「사멸회유」 × 요미우리랜드·HANA·BIYORI
-  콜라보
-DESCRIPTION:유원지 요미우리랜드에서 주술회전 사멸회유 
- 콜라보가 열려요. 콜라보 푸드와 새로 그린 굿즈가 나와
- 요.\n공식: https://jujutsukaisen.jp/news/20261023_01.php\n자세히: ht
- tps://quietjapan.github.io/japan-events/i/jujutsu-yomiuriland-2026/
-URL:https://quietjapan.github.io/japan-events/i/jujutsu-yomiuriland-2026/
-LOCATION:요미우리랜드 · HANA·BIYORI (이나기시)
-END:VEVENT
-BEGIN:VEVENT
 UID:jujutsu-kanketsuten-shinjuku-2026-12-25@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20270126
 SUMMARY:아쿠타미 게게 『주술회전』 완결전 (신주쿠)
@@ -138,7 +109,7 @@ LOCATION:신주쿠 스미토모 빌딩 삼각광장
 END:VEVENT
 BEGIN:VEVENT
 UID:horimiya-cafe-ikebukuro-2026-10-14@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261228
 SUMMARY:호리미야 CAFE 가타기리 고교 문화제 (이케부쿠로)
@@ -149,23 +120,8 @@ URL:https://quietjapan.github.io/japan-events/i/horimiya-cafe-ikebukuro/
 LOCATION:motto cafe 이케부쿠로점
 END:VEVENT
 BEGIN:VEVENT
-UID:hetalia-mixx-garden-2611-ikebukuro-2026-11-13@quietjapan.github.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261214
-SUMMARY:헤타리아 World★Stars × mixx garden 콜라보 카페 (이케
- 부쿠로)
-DESCRIPTION:「헤타리아 World★Stars」 콜라보 카페 도쿄 매장
- 이에요.\n공식: https://mixxgarden.com/event/hetalia_2611/\n자세히:
-  https://quietjapan.github.io/japan-events/i/hetalia-mixx-garden-2611-ikeb
- ukuro/
-URL:https://quietjapan.github.io/japan-events/i/hetalia-mixx-garden-2611-ik
- ebukuro/
-LOCATION:mixx garden 이케부쿠로점 (THE KINDAI 1 IKEBUKURO 4층)
-END:VEVENT
-BEGIN:VEVENT
 UID:kamen-rider-55th-exhibition-yomiuriland-2026-11-21@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20270112
 SUMMARY:가면라이더 55주년 기념 전시 「고고 레츠고! 가면
@@ -181,7 +137,7 @@ LOCATION:요미우리랜드 굿조바 스페이스
 END:VEVENT
 BEGIN:VEVENT
 UID:boukyaku-battery-sharecafe-harakado-2026-12-25@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20270112
 SUMMARY:망각 배터리 콜라보 카페 (하라주쿠 하라카도)
@@ -195,22 +151,8 @@ LOCATION:샤레 CAFE 하라카도점 (도큐 플라자 하라주쿠 하라
  카도 6층)
 END:VEVENT
 BEGIN:VEVENT
-UID:c20k22-2026-10-15@quietjapan.github.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261217
-SUMMARY:귀멸의 칼날 '귀습래 재래 2026' (ufotable DINING 외)
-DESCRIPTION:ufotable 직영 카페에서 열리는 『귀멸의 칼날』 
- 혈귀 테마 이벤트예요. 콜라보 메뉴와 굿즈가 있고 웹숍
-  수주 판매도 해요.\n공식: https://www.ufotable.co.jp/kimetsu/even
- t/demonspickup/return2026/\n자세히: https://quietjapan.github.io/japan-
- events/i/c20k22/
-URL:https://quietjapan.github.io/japan-events/i/c20k22/
-LOCATION:ufotable DINING·DINING-HIROMA-·MOCKTAIL BAR GINZA
-END:VEVENT
-BEGIN:VEVENT
 UID:pgmjlk-2026-10-23@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20270118
 SUMMARY:우케쓰의 이상한 세계전。 (데라다 창고 G1빌딩)
@@ -223,7 +165,7 @@ LOCATION:데라다 창고 G1빌딩 (시나가와구 히가시시나가와)
 END:VEVENT
 BEGIN:VEVENT
 UID:12b9ptq-2026-11-26@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261222
 SUMMARY:「명탐정 코난 다이너」 개업 기념 POP UP SHOP (시부
@@ -239,26 +181,8 @@ URL:https://quietjapan.github.io/japan-events/i/12b9ptq/
 LOCATION:시부야 스트림 3층 이벤트 스페이스
 END:VEVENT
 BEGIN:VEVENT
-UID:tokyo-shinymas-283-popup-bushiroad-akihabara-2026-11-27@quietjapan.gith
- ub.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261214
-SUMMARY:283PRODUCTION POP UP SHOP ~미소\, 그 영겁의 빛~ (샤니마
- 스)
-DESCRIPTION:「아이돌마스터 샤이니 컬러즈」 신규 일러스
- 트 팝업이에요. 1회 결제 3\,000엔(세금 포함)마다 티켓풍 
- 카드(전 3종) 1장을 랜덤으로 줘요.\n공식: https://bushiroad-c
- reative.com/topics/105358/\n자세히: https://quietjapan.github.io/japan-
- events/i/tokyo-shinymas-283-popup-bushiroad-akihabara/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-shinymas-283-popup-bu
- shiroad-akihabara/
-LOCATION:부시로드 크리에이티브 스토어 아키하바라 본점 (
- 애니메이트 아키하바라 ANNEX 5층)
-END:VEVENT
-BEGIN:VEVENT
 UID:tokyo-mairuma-animate-fair-2026-2026-12-05@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261221
 SUMMARY:마계 입문했습니다! 이루마 군 애니메이트 페어
@@ -273,40 +197,8 @@ URL:https://quietjapan.github.io/japan-events/i/tokyo-mairuma-animate-fair-
 LOCATION:애니메이트 이케부쿠로 본점·아키하바라점
 END:VEVENT
 BEGIN:VEVENT
-UID:tokyo-utsuranaindesu-popup-kinokuniya-2026-11-18@quietjapan.github.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261214
-SUMMARY:우츠라나인데스 POP UP SHOP in 기노쿠니야 서점
-DESCRIPTION:만화 『우츠라나인데스(写らナイんです)』 팝
- 업스토어예요. 원작 컷·컬러 일러스트 굿즈(BIG 아크릴 
- 스탠드 각 1\,980엔\, 랜덤 브로마이드 275엔 등)를 먼저 팔
- 고\, 2\,000엔(세금 포함)마다 포스트카드(전 10종) 1장을 
- 골라서 받을 수 있어요.\n공식: https://event.amnibus.com/utsuran
- ain-desu-kinokuniya/\n자세히: https://quietjapan.github.io/japan-events
- /i/tokyo-utsuranaindesu-popup-kinokuniya/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-utsuranaindesu-popup-
- kinokuniya/
-LOCATION:기노쿠니야 서점 신주쿠 본점 8F
-END:VEVENT
-BEGIN:VEVENT
-UID:tokyo-mojibakeka-star-wandering-2026-11-20@quietjapan.github.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261214
-SUMMARY:모지바케카 Star Wandering 온리숍 응원점 (도쿄)
-DESCRIPTION:호러 게임 『모지바케카(文字化化)』 'Star Wanderi
- ng' 온리숍의 응원점이에요. 매장 일부에서 굿즈를 팔고\
- , 2\,200엔 구매마다 인스턴트 사진풍 카드(전 6종)를 줘요
- .\n공식: https://www.animate.co.jp/onlyshop/50917/\n자세히: https://q
- uietjapan.github.io/japan-events/i/tokyo-mojibakeka-star-wandering/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-mojibakeka-star-wande
- ring/
-LOCATION:애니메이트 이케부쿠로 본점 (응원점)
-END:VEVENT
-BEGIN:VEVENT
 UID:tokyo-manosaba-winter-onlyshop-akiba-2026-12-12@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270104
 SUMMARY:마법소녀의 마녀재판 윈터 온리숍 (애니메이트 아
@@ -321,76 +213,8 @@ URL:https://quietjapan.github.io/japan-events/i/tokyo-manosaba-winter-onlys
 LOCATION:애니메이트 아키하바라점 2호관 6층
 END:VEVENT
 BEGIN:VEVENT
-UID:tokyo-medarot-collabocafe-honpo-2026-11-20@quietjapan.github.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261214
-SUMMARY:메다로트 × 콜라보 카페 본포 (도쿄)
-DESCRIPTION:게임 『메다로트』 콜라보 카페예요. 완전 예약
- 제라서 TableCheck에서 미리 예약해야 해요.\n공식: https://ww
- w.collabocafe-honpo.co.jp/event/medarot2611/\n자세히: https://quietjapa
- n.github.io/japan-events/i/tokyo-medarot-collabocafe-honpo/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-medarot-collabocafe-h
- onpo/
-LOCATION:콜라보 카페 본포 아키하바라점
-END:VEVENT
-BEGIN:VEVENT
-UID:tokyo-hunterxhunter-neon-diner-animatecafe-2026-11-13@quietjapan.github
- .io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261216
-SUMMARY:헌터×헌터 NEON DINER 콜라보 카페 (애니메이트 카페 
- 이케부쿠로 3호점)
-DESCRIPTION:『헌터×헌터』 다이너 콘셉트 애니메이트 카페
-  콜라보예요. 다이너 의상 미니 캐릭터 일러스트로 메뉴
- 와 굿즈를 즐길 수 있어요.\n공식: https://www.animatecafe.jp/ev
- ent/ac000779\n자세히: https://quietjapan.github.io/japan-events/i/tokyo
- -hunterxhunter-neon-diner-animatecafe/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-hunterxhunter-neon-di
- ner-animatecafe/
-LOCATION:애니메이트 카페 이케부쿠로 3호점
-END:VEVENT
-BEGIN:VEVENT
-UID:tokyo-mushoku-tensei-dasoku-onlyshop-ikebukuro-2026-11-28@quietjapan.gi
- thub.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261214
-SUMMARY:『무직전생 ~사족편~』 완결 기념 온리숍 (애니메
- 이트 이케부쿠로 본점)
-DESCRIPTION:『무직전생 ~사족편~』 완결 기념 굿즈 숍이에
- 요. 원작 표지 일러스트 태피스트리·캔버스 보드 등을 
- 팔고\, 5\,500엔 이상 구매 시 리후진나 마고노테 선생님 
- 신작 단편 소책자를 줘요.\n공식: https://www.animate.co.jp/only
- shop/51764/\n자세히: https://quietjapan.github.io/japan-events/i/tokyo-
- mushoku-tensei-dasoku-onlyshop-ikebukuro/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-mushoku-tensei-dasoku
- -onlyshop-ikebukuro/
-LOCATION:애니메이트 이케부쿠로 본점 5층 새틀라이트 스페
- 이스
-END:VEVENT
-BEGIN:VEVENT
-UID:tokyo-aonohako-sanrio-premiumshop-ikebukuro-2026-11-20@quietjapan.githu
- b.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261217
-SUMMARY:아오의 하코 × 산리오 캐릭터즈 PremiumShop (이케부
- 쿠로)
-DESCRIPTION:『아오의 하코』와 산리오 캐릭터즈 콜라보 프
- 리미엄숍이에요. 신규 일러스트 굿즈와 패널 전시가 있
- 어요.\n공식: https://premiumshop.tokyo/aonohako/\n자세히: https://q
- uietjapan.github.io/japan-events/i/tokyo-aonohako-sanrio-premiumshop-ikebu
- kuro/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-aonohako-sanrio-premi
- umshop-ikebukuro/
-LOCATION:POP Culture Style IKEBUKURO (이케부쿠로 스퀘어 au Style 
- 내 2층)
-END:VEVENT
-BEGIN:VEVENT
 UID:tokyo-cho-kaguyahime-tokyo-dome-city-2026-11-27@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20270104
 SUMMARY:초(超) 가구야 공주! × 도쿄 돔 시티 ~MEMORIAL WONDER LA
@@ -405,24 +229,8 @@ URL:https://quietjapan.github.io/japan-events/i/tokyo-cho-kaguyahime-tokyo-
 LOCATION:도쿄 돔 시티 어트랙션즈
 END:VEVENT
 BEGIN:VEVENT
-UID:tokyo-lycoris-recoil-popup-machida-modi-2026-12-04@quietjapan.github.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261214
-SUMMARY:리코리스 리코일 POP UP SHOP in 마루이 (마치다 모디·
- 폰초 스타일)
-DESCRIPTION:『리코리스 리코일』 폰초 스타일 팝업의 마치
- 다 모디 회차예요. 입장 무료\, 3\,000엔 이상 구매 시 추
- 첨회가 있어요.\n공식: https://event.amnibus.com/lycoris-recoil-010
- 1-2026/\n자세히: https://quietjapan.github.io/japan-events/i/tokyo-lyco
- ris-recoil-popup-machida-modi/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-lycoris-recoil-popup-
- machida-modi/
-LOCATION:마치다 모디 4층
-END:VEVENT
-BEGIN:VEVENT
 UID:tokyo-heroaca-keio-christmas-fair-2026-11-19@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261226
 SUMMARY:나의 히어로 아카데미아 크리스마스 페어 2026 (게
@@ -437,23 +245,8 @@ URL:https://quietjapan.github.io/japan-events/i/tokyo-heroaca-keio-christma
 LOCATION:게이오 백화점 신주쿠점 (6F cafe AEL·B1F POP UP 등)
 END:VEVENT
 BEGIN:VEVENT
-UID:tokyo-kurobas-buratto-treevillage-2026-11-14@quietjapan.github.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261212
-SUMMARY:쿠로코의 농구 부라토 먹거리 산책 POP UP＆CAFE (트
- 리비리지 도쿄)
-DESCRIPTION:「쿠로코의 농구」 트리비리지 도쿄 팝업+카페
- 예요. 새 일러스트 굿즈와 콜라보 메뉴가 나와요.\n공식:
-  https://tree-village.jp/news/014496.html\n자세히: https://quietjapan.g
- ithub.io/japan-events/i/tokyo-kurobas-buratto-treevillage/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-kurobas-buratto-treev
- illage/
-LOCATION:트리비리지 도쿄점 (도쿄 솔라마치 웨스트야드 4F)
-END:VEVENT
-BEGIN:VEVENT
 UID:tokyo-hinatazaka46-cafe-shinjuku-dishup-2026-11-19@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20270118
 SUMMARY:히나타자카46 CAFE 2026 (신주쿠 DISH UP)
@@ -468,7 +261,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-hinatazaka46-cafe-harajuku-eightspace-2026-11-26@quietjapan.githu
  b.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20270125
 SUMMARY:히나타자카46 CAFE 2026 (하라주쿠 EIGHT SPACE)
@@ -481,22 +274,8 @@ URL:https://quietjapan.github.io/japan-events/i/tokyo-hinatazaka46-cafe-har
 LOCATION:EIGHT SPACE (하라주쿠)
 END:VEVENT
 BEGIN:VEVENT
-UID:tokyo-lotr-25th-popup-magnet-shibuya-2026-11-27@quietjapan.github.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261214
-SUMMARY:반지의 제왕 25주년 POP-UP STORE (시부야 MAGNET)
-DESCRIPTION:영화 『반지의 제왕』 공개 25주년 기념 팝업이
- 에요. 시부야 MAGNET 5층에서 열려요.\n공식: https://prtimes.jp
- /main/html/rd/p/000000630.000053064.html\n자세히: https://quietjapan.gi
- thub.io/japan-events/i/tokyo-lotr-25th-popup-magnet-shibuya/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-lotr-25th-popup-magne
- t-shibuya/
-LOCATION:MAGNET by SHIBUYA109 5F (만화전 시부야 특설)
-END:VEVENT
-BEGIN:VEVENT
 UID:tokyo-daiya-act2-popup-hmv-shibuya-2027-01-21@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270201
 SUMMARY:TV애니 『다이아의 A actⅡ -Second Season-』 POP UP SHOP (H
@@ -513,7 +292,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-spyfamily-masquerade-popup-shibuya-tsutaya-2026-12-10@quietjapan.
  github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261229
 SUMMARY:스파이 패밀리 POP UP SHOP -MASQUERADE- (시부야 츠타야 I
@@ -529,7 +308,7 @@ LOCATION:SHIBUYA TSUTAYA 6층 IP서점 (시부야)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-lovelive-gigo-cafe-akihabara3-2026-11-21@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20270412
 SUMMARY:GiGO 콜라보 카페 아키하바라 3호관 10주년 러브라이
@@ -546,7 +325,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-lovelive-gigo-cafestand-akihabara2-2026-11-21@quietjapan.github.i
  o
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20270412
 SUMMARY:GiGO 콜라보 카페 스탠드 러브라이브! 시리즈 (아키
@@ -561,69 +340,8 @@ URL:https://quietjapan.github.io/japan-events/i/tokyo-lovelive-gigo-cafesta
 LOCATION:GiGO 콜라보 카페 스탠드 아키하바라 2호관
 END:VEVENT
 BEGIN:VEVENT
-UID:tokyo-peropero-sparkles-cafe-shibuya109-2026-11-29@quietjapan.github.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261214
-SUMMARY:페로페로★스파클즈 콜라보 카페 in SHIBUYA109
-DESCRIPTION:TV애니 『페로페로★스파클즈』 첫 콜라보 카페
- 예요. SHIBUYA109 시부야점 8층에서 열리고\, 첫날에는 점두
-  이벤트도 있어요.\n공식: https://prtimes.jp/main/html/rd/p/000002
- 408.000002734.html\n자세히: https://quietjapan.github.io/japan-events/i
- /tokyo-peropero-sparkles-cafe-shibuya109/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-peropero-sparkles-caf
- e-shibuya109/
-LOCATION:SHIBUYA109 시부야점 8층
-END:VEVENT
-BEGIN:VEVENT
-UID:tokyo-daiya-act2-popup-tower-shibuya-2026-12-04@quietjapan.github.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261214
-SUMMARY:TV애니 『다이아의 A actⅡ -Second Season-』 POP UP SHOP in
-  TOWER RECORDS (시부야)
-DESCRIPTION:TV애니 『다이아의 A actⅡ -Second Season-』 타워레
- 코드 팝업이에요. 시부야점에서 헤드폰 콘셉트 신규 그
- 려내리기 굿즈를 팔아요.\n공식: https://event.amnibus.com/diaac
- e2-tower/\n자세히: https://quietjapan.github.io/japan-events/i/tokyo-da
- iya-act2-popup-tower-shibuya/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-daiya-act2-popup-towe
- r-shibuya/
-LOCATION:타워레코드 시부야점
-END:VEVENT
-BEGIN:VEVENT
-UID:tokyo-vintage-artisan-kitaya-20261212-2026-12-12@quietjapan.github.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:시부야 키타야 공원 Vintage & Artisan Market
-DESCRIPTION:시부야 키타야 공원에서 열리는 빈티지·수공예
-  마켓이에요. 방문 입장료는 무료고\, 예약은 필요 없어
- 요.\n공식: https://vintage-artisan-market.com/schedule\n자세히: http
- s://quietjapan.github.io/japan-events/i/tokyo-vintage-artisan-kitaya-20261
- 212/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-vintage-artisan-kitay
- a-20261212/
-LOCATION:시부야구립 키타야 공원 (시부야구 진난 1-7-3)
-END:VEVENT
-BEGIN:VEVENT
-UID:tokyo-vintage-artisan-kitaya-20261213-2026-12-13@quietjapan.github.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:시부야 키타야 공원 Vintage & Artisan Market
-DESCRIPTION:시부야 키타야 공원에서 열리는 빈티지·수공예
-  마켓이에요. 방문 입장료는 무료고\, 예약은 필요 없어
- 요.\n공식: https://vintage-artisan-market.com/schedule\n자세히: http
- s://quietjapan.github.io/japan-events/i/tokyo-vintage-artisan-kitaya-20261
- 213/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-vintage-artisan-kitay
- a-20261213/
-LOCATION:시부야구립 키타야 공원 (시부야구 진난 1-7-3)
-END:VEVENT
-BEGIN:VEVENT
 UID:tokyo-vintage-artisan-kitaya-20261220-2026-12-20@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:시부야 키타야 공원 Vintage & Artisan Market
@@ -638,7 +356,7 @@ LOCATION:시부야구립 키타야 공원 (시부야구 진난 1-7-3)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-vintage-artisan-kitaya-20261226-2026-12-26@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:시부야 키타야 공원 Vintage & Artisan Market
@@ -653,7 +371,7 @@ LOCATION:시부야구립 키타야 공원 (시부야구 진난 1-7-3)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-vintage-artisan-kitaya-20261227-2026-12-27@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:시부야 키타야 공원 Vintage & Artisan Market
@@ -668,7 +386,7 @@ LOCATION:시부야구립 키타야 공원 (시부야구 진난 1-7-3)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-vintage-artisan-kitaya-20270102-2027-01-02@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:시부야 키타야 공원 Vintage & Artisan Market
@@ -683,7 +401,7 @@ LOCATION:시부야구립 키타야 공원 (시부야구 진난 1-7-3)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-vintage-artisan-kitaya-20270103-2027-01-03@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:시부야 키타야 공원 Vintage & Artisan Market
@@ -698,7 +416,7 @@ LOCATION:시부야구립 키타야 공원 (시부야구 진난 1-7-3)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-vintage-artisan-kitaya-20270109-2027-01-09@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:시부야 키타야 공원 Vintage & Artisan Market
@@ -713,7 +431,7 @@ LOCATION:시부야구립 키타야 공원 (시부야구 진난 1-7-3)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-vintage-artisan-kitaya-20270110-2027-01-10@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:시부야 키타야 공원 Vintage & Artisan Market
@@ -728,7 +446,7 @@ LOCATION:시부야구립 키타야 공원 (시부야구 진난 1-7-3)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-vintage-artisan-kitaya-20270111-2027-01-11@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:시부야 키타야 공원 Vintage & Artisan Market
@@ -743,7 +461,7 @@ LOCATION:시부야구립 키타야 공원 (시부야구 진난 1-7-3)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-vintage-artisan-kitaya-20270117-2027-01-17@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:시부야 키타야 공원 Vintage & Artisan Market
@@ -758,7 +476,7 @@ LOCATION:시부야구립 키타야 공원 (시부야구 진난 1-7-3)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-vintage-artisan-kitaya-20270123-2027-01-23@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:시부야 키타야 공원 Vintage & Artisan Market
@@ -773,7 +491,7 @@ LOCATION:시부야구립 키타야 공원 (시부야구 진난 1-7-3)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-vintage-artisan-kitaya-20270124-2027-01-24@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:시부야 키타야 공원 Vintage & Artisan Market
@@ -788,7 +506,7 @@ LOCATION:시부야구립 키타야 공원 (시부야구 진난 1-7-3)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-vintage-artisan-kitaya-20270130-2027-01-30@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:시부야 키타야 공원 Vintage & Artisan Market
@@ -803,7 +521,7 @@ LOCATION:시부야구립 키타야 공원 (시부야구 진난 1-7-3)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-vintage-artisan-kitaya-20270131-2027-01-31@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:시부야 키타야 공원 Vintage & Artisan Market
@@ -818,7 +536,7 @@ LOCATION:시부야구립 키타야 공원 (시부야구 진난 1-7-3)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-chiikawa-clinic-tokyoeki-2026-11-27@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261225
 SUMMARY:치이카와 클리닉 (도쿄역 일번가 이치방 플라자)
@@ -834,7 +552,7 @@ LOCATION:도쿄역 일번가 지하 1층 도쿄 캐릭터 스트리트 이
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-chiikawa-clinic-ginza-2026-11-27@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261228
 SUMMARY:치이카와 클리닉 (긴자 미라이 뮤지엄)
@@ -848,38 +566,9 @@ URL:https://quietjapan.github.io/japan-events/i/tokyo-chiikawa-clinic-ginza
 LOCATION:긴자 미라이 뮤지엄 (긴자 나미키도리 빌딩)
 END:VEVENT
 BEGIN:VEVENT
-UID:tokyo-rakuen-tsuiho-orbcafe-shibuya-2026-11-13@quietjapan.github.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261212
-SUMMARY:낙원추방 마음의 레조넌스 × ORBcafe 콜라보 카페
-DESCRIPTION:극장 애니메이션 『낙원추방 마음의 레조넌스
- 』 개봉 기념 콜라보 카페예요. 특제 콜라보 메뉴와 한
- 정 굿즈가 있어요.\n공식: https://orb-cafe.com/info/1446/\n자세
- 히: https://quietjapan.github.io/japan-events/i/tokyo-rakuen-tsuiho-orbca
- fe-shibuya/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-rakuen-tsuiho-orbcafe
- -shibuya/
-LOCATION:ORBcafe 시부야 코엔도리점 (가와라 빌딩 3층)
-END:VEVENT
-BEGIN:VEVENT
-UID:tokyo-charisma-cafe-5th-ikebukuro-2026-11-14@quietjapan.github.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261214
-SUMMARY:축 5주년 카리스마 카페 (이케부쿠로 Commune Plaza)
-DESCRIPTION:초인적 셰어하우스 스토리 『카리스마』 5주년 
- 기념 카페예요. 캐릭터별 메뉴와 굿즈가 있어요.\n공식: 
- https://crsmcafe-5thanniv.charisma-house.com/\n자세히: https://quietjap
- an.github.io/japan-events/i/tokyo-charisma-cafe-5th-ikebukuro/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-charisma-cafe-5th-ike
- bukuro/
-LOCATION:Commune Plaza (이케부쿠로\, UPROVEMENT 5층)
-END:VEVENT
-BEGIN:VEVENT
 UID:tokyo-hirano-kohta-popup-junkudo-ikebukuro-2026-11-13@quietjapan.github
  .io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20270104
 SUMMARY:히라노 코우타★대박람회 POP UP STORE (준쿠도 이케
@@ -894,24 +583,8 @@ URL:https://quietjapan.github.io/japan-events/i/tokyo-hirano-kohta-popup-ju
 LOCATION:준쿠도 서점 이케부쿠로 본점 1층
 END:VEVENT
 BEGIN:VEVENT
-UID:tokyo-luluttolilly-popup-volks-akiba-2026-11-27@quietjapan.github.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261214
-SUMMARY:마법의 자매 룰룻릴리 POP UP SHOP (보크스 아키하바
- 라 하비천국2)
-DESCRIPTION:『마법의 자매 룰룻릴리』 팝업이에요. B2 태피
- 스트리·무릎 담요·멀티 태피스트리 노렌 등 생활 굿즈
- 를 팔아요.\n공식: https://aniclo.jp/pages/popup-lulutto-lilly\n자
- 세히: https://quietjapan.github.io/japan-events/i/tokyo-luluttolilly-pop
- up-volks-akiba/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-luluttolilly-popup-vo
- lks-akiba/
-LOCATION:보크스 아키하바라 하비천국2 1층
-END:VEVENT
-BEGIN:VEVENT
 UID:tokyo-sugushinu-ten-final-kichijoji-2026-12-05@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261228
 SUMMARY:흡혈귀는 툭하면 죽는다展 연재 10주년 기념 파티 F
@@ -926,41 +599,9 @@ URL:https://quietjapan.github.io/japan-events/i/tokyo-sugushinu-ten-final-k
 LOCATION:기치조지 갤러리 제논
 END:VEVENT
 BEGIN:VEVENT
-UID:tokyo-kazeno-hanuman-ten-yurakucho-marui-2026-11-27@quietjapan.github.i
- o
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261214
-SUMMARY:바람의 백원신 출판 기념전 (유라쿠초 마루이)
-DESCRIPTION:다키카와 요의 소설 『바람의 백원신』 신장판 
- 출간 기념전이에요. 문고판 일러스트의 이노마타 무츠
- 미와 신장판 일러스트레이터의 작품을 전시해요.\n공식:
-  https://edition-88.com/blogs/blog/kazeno-hanuman-exhibition2026\n자세
- 히: https://quietjapan.github.io/japan-events/i/tokyo-kazeno-hanuman-ten-
- yurakucho-marui/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-kazeno-hanuman-ten-yu
- rakucho-marui/
-LOCATION:유라쿠초 마루이 8F SPACE3
-END:VEVENT
-BEGIN:VEVENT
-UID:tokyo-doraemon-popup-ikebukuro-parco-2026-11-27@quietjapan.github.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261214
-SUMMARY:I'm Doraemon POP-UP STORE (이케부쿠로 PARCO)
-DESCRIPTION:도라에몽 채널 공식으로 열리는 「I'm Doraemon POP-
- UP STORE」 이케부쿠로 회장이에요. 12월 2일 도라미 생일
- 을 테마로 한 아이템을 팔아요.\n공식: https://www.dora-world.
- com/contents/2684\n자세히: https://quietjapan.github.io/japan-events/i/
- tokyo-doraemon-popup-ikebukuro-parco/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-doraemon-popup-ikebuk
- uro-parco/
-LOCATION:이케부쿠로 PARCO 본관 지하 2층 POP UP SPACE「SPOT」
-END:VEVENT
-BEGIN:VEVENT
 UID:tokyo-punks-triangle-popup-shinjuku-marui-2026-12-11@quietjapan.github.
  io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261221
 SUMMARY:PUNKS△TRIANGLE POP UP SHOP (신주쿠 마루이 아넥스)
@@ -975,7 +616,7 @@ LOCATION:신주쿠 마루이 아넥스 3층 캘린다리움 4
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-tsukiuta-popup-medicos-shibuya-2026-12-23@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20270107
 SUMMARY:츠키우타. POP UP SHOP (MEDICOS SHOP 시부야)
@@ -991,7 +632,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-yoroi-shinden-samurai-trooper-popup-medicos-shibuya-2026-12-08@qu
  ietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261221
 SUMMARY:갑진전 사무라이 트루퍼 POP UP SHOP (MEDICOS SHOP 시부
@@ -1008,7 +649,7 @@ LOCATION:MEDICOS SHOP 시부야 (MAGNET by SHIBUYA109 5층)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-kamiina-botan-popup-volks-akiba-2026-12-19@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270104
 SUMMARY:가미이나 보탄\, 취한 모습은 백합의 꽃 POP UP SHOP (
@@ -1024,26 +665,9 @@ URL:https://quietjapan.github.io/japan-events/i/tokyo-kamiina-botan-popup-v
 LOCATION:볼크스 아키하바라 호비천국2 7층
 END:VEVENT
 BEGIN:VEVENT
-UID:tokyo-lovelive-sunshine-popup-hmv-shibuya-2026-12-02@quietjapan.github.
- io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261216
-SUMMARY:러브라이브! 선샤인!!×HMV POP UP SHOP (HMV&BOOKS 시부야)
-DESCRIPTION:『러브라이브! 선샤인!!』과 HMV의 팝업이에요. 
- 시부야에서 너스메이드 테마 새로 그린 일러스트 굿즈
- 를 선행 판매해요. 아트레 아키하바라 팝업과는 다른 행
- 사예요.\n공식: https://www.lovelive-anime.jp/news/01_6782.html\n자
- 세히: https://quietjapan.github.io/japan-events/i/tokyo-lovelive-sunshin
- e-popup-hmv-shibuya/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-lovelive-sunshine-pop
- up-hmv-shibuya/
-LOCATION:HMV&BOOKS SHIBUYA (시부야 모디 내)
-END:VEVENT
-BEGIN:VEVENT
 UID:tokyo-horimiya-15th-popup-yurakucho-marui-2026-12-04@quietjapan.github.
  io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261221
 SUMMARY:호리미야 15th POP UP SHOP (유라쿠초 마루이)
@@ -1059,7 +683,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-saint-seiya-chugai-grace-cafe-shibuya-2026-12-03@quietjapan.githu
  b.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261231
 SUMMARY:성투사 성시 × Chugai Grace Cafe (시부야점)
@@ -1075,7 +699,7 @@ LOCATION:Chugai Grace Cafe 시부야점 (그랜드 도쿄 시부야 빌딩
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-promised-neverland-tree-village-2026-12-12@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270109
 SUMMARY:약속의 네버랜드 POP UP SHOP & CAFE (트리 빌리지 도쿄)
@@ -1090,26 +714,9 @@ LOCATION:트리 빌리지 도쿄점 (도쿄 소라마치 이스트야드 1
  층)
 END:VEVENT
 BEGIN:VEVENT
-UID:tokyo-watatabe-popup-amnibus-white-shibuya-2026-11-27@quietjapan.github
- .io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261214
-SUMMARY:나를 먹고 싶은\, 괴물 POP UP SHOP (AMNIBUS STORE -white- 
- 시부야 모디)
-DESCRIPTION:『나를 먹고 싶은\, 괴물』 팝업이에요. 새 굿즈
- 를 먼저 판매하고 AMNIBUS STORE -white- 구매 특전을 줘요.\n
- 공식: https://store.amnibus.com/wata-tabe-storewhite/\n자세히: https:
- //quietjapan.github.io/japan-events/i/tokyo-watatabe-popup-amnibus-white-s
- hibuya/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-watatabe-popup-amnibu
- s-white-shibuya/
-LOCATION:AMNIBUS STORE -white- (시부야 모디 4층)
-END:VEVENT
-BEGIN:VEVENT
 UID:tokyo-jujutsu-sunshine-city-prince-hotel-2026-12-26@quietjapan.github.i
  o
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20270326
 SUMMARY:TV애니 『주술회전』 × 선샤인시티 프린스호텔
@@ -1126,7 +733,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-persona30-kei-mochizuki-shibuya-loft-2026-12-16@quietjapan.github
  .io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20270108
 SUMMARY:모치즈키 케이 × PERSONA 30th ANNIVERSARY (시부야 로프
@@ -1143,26 +750,8 @@ URL:https://quietjapan.github.io/japan-events/i/tokyo-persona30-kei-mochizu
 LOCATION:시부야 로프트 1층 마사카 스테이지
 END:VEVENT
 BEGIN:VEVENT
-UID:tokyo-tokyo-revengers-tojikomerare-hmv-shibuya-2026-11-28@quietjapan.gi
- thub.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261214
-SUMMARY:도쿄 리벤저스 갇혀버렸어 ver. POP UP SHOP (HMV&BOOKS SHI
- BUYA)
-DESCRIPTION:TV 애니메이션 『도쿄 리벤저스』의 「갇혀버렸
- 어 ver.」 굿즈 팝업이에요. 굿즈 판매·구매 특전은 전 
- 매장 공통이고\, 전시는 시부야 POP UP SHOP에서만 해요.\n
- 공식: https://www.hmv.co.jp/news/article/260909161/\n자세히: https://
- quietjapan.github.io/japan-events/i/tokyo-tokyo-revengers-tojikomerare-hmv
- -shibuya/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-tokyo-revengers-tojik
- omerare-hmv-shibuya/
-LOCATION:HMV&BOOKS SHIBUYA (시부야 모디 내)
-END:VEVENT
-BEGIN:VEVENT
 UID:tokyo-tokyo-ghoul-popup-donki-akihabara-2026-12-04@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261228
 SUMMARY:도쿄 구울 POP UP SHOP (돈키호테 아키하바라점)
@@ -1178,7 +767,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-creamy-mami-tokimeki-popup-hmv-shibuya-2026-12-29@quietjapan.gith
  ub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20270112
 SUMMARY:ときめきタイムスリップ 마법의 천사 크리미 마미
@@ -1195,7 +784,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-kinnikuman-favorite-collection-popup-tac-2026-12-04@quietjapan.gi
  thub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261221
 SUMMARY:킨니쿠맨 POP UP SHOP 「FAVORITE COLLECTION」 (도쿄 애니
@@ -1210,27 +799,9 @@ URL:https://quietjapan.github.io/japan-events/i/tokyo-kinnikuman-favorite-c
 LOCATION:도쿄 애니메 센터 in DNP PLAZA SHIBUYA (시부야 MODI 2층)
 END:VEVENT
 BEGIN:VEVENT
-UID:tokyo-nikke-autumn-vacation-popup-volks-akiba-2026-11-28@quietjapan.git
- hub.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261214
-SUMMARY:승리의 여신: 니케 × HobbyJAPAN POP UP STORE 오텀 버케
- 이션 Ver. (보크스 아키하바라)
-DESCRIPTION:『승리의 여신: 니케』 「오텀 버케이션 Ver.」 
- 새 일러스트 굿즈 팝업이에요. 등신대 패널 전시와 구매
-  특전이 있어요.\n공식: https://www.volks.co.jp/blog_sr/akiba2/2026
- /11/13/033494.html\n자세히: https://quietjapan.github.io/japan-events/i
- /tokyo-nikke-autumn-vacation-popup-volks-akiba/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-nikke-autumn-vacation
- -popup-volks-akiba/
-LOCATION:보크스 아키하바라 호비천국2 6층 이벤트 스페이
- 스
-END:VEVENT
-BEGIN:VEVENT
 UID:tokyo-sf6-hololive-cafe3-capcomcafe-ikebukuro-2026-11-28@quietjapan.git
  hub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261218
 SUMMARY:스트리트 파이터 6 × 홀로라이브 콜라보 카페 제3
@@ -1247,26 +818,8 @@ LOCATION:캡콤 카페 이케부쿠로점 (그랜드스케이프 이케부
  쿠로 3층)
 END:VEVENT
 BEGIN:VEVENT
-UID:tokyo-girls-band-cry-sukajan-popup-kotobukiya-2026-12-04@quietjapan.git
- hub.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261214
-SUMMARY:걸즈 밴드 크라이 스카잔 POP UP (고토부키야 아키하
- 바라관·다치카와 본점)
-DESCRIPTION:『걸즈 밴드 크라이』 새 일러스트(스카잔) 팝
- 업이에요. 고토부키야 아키하바라관·다치카와 본점에
- 서 굿즈를 팔고 스탠디 패널을 전시해요.\n공식: https://ww
- w.kotobukiya.co.jp/event/detail/1422/\n자세히: https://quietjapan.githu
- b.io/japan-events/i/tokyo-girls-band-cry-sukajan-popup-kotobukiya/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-girls-band-cry-sukaja
- n-popup-kotobukiya/
-LOCATION:고토부키야 아키하바라관 1층 / 고토부키야 다치
- 카와 본점
-END:VEVENT
-BEGIN:VEVENT
 UID:tokyo-sidem-mfes2026-gratte-2026-12-01@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270114
 SUMMARY:아이돌마스터 SideM Mフェス2026 × 애니메이트 그라
@@ -1282,27 +835,8 @@ LOCATION:애니메이트 그라테 이케부쿠로 본점·애니메이트
  거리점·아키하바라 ANNEX·시부야·기치조지 파르코
 END:VEVENT
 BEGIN:VEVENT
-UID:tokyo-orangeroad-takada-akemi-exhibition-edition88-2026-12-03@quietjapa
- n.github.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261214
-SUMMARY:「변덕쟁이 오렌지☆로드」 다카다 아케미 화집 
- 출간 기념전 (EDITION88 고탄다)
-DESCRIPTION:다카다 아케미 『변덕쟁이 오렌지☆로드』 화
- 집 출간 기념전이에요. 표지 그려내리기 원화 전시와 신
- 작 판화·기념 굿즈 판매가 있어요.\n공식: https://edition-88
- .com/blogs/blog/orangeroad-exhibit2026_gotanda\n자세히: https://quietja
- pan.github.io/japan-events/i/tokyo-orangeroad-takada-akemi-exhibition-edit
- ion88/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-orangeroad-takada-ake
- mi-exhibition-edition88/
-LOCATION:EDITION88 플래그십숍 (도쿄 디자인센터 1층\, 고탄다
- )
-END:VEVENT
-BEGIN:VEVENT
 UID:tokyo-otagal-cosplay-cafe-ichigaya-2026-12-11@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261221
 SUMMARY:오타쿠에게 상냥한 갸루는 없다?! 코스프레 킷사 (
@@ -1318,7 +852,7 @@ LOCATION:이치가야 (지요다구 구단키타 4-2-15)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-kimetsu-rerun-cafe-yukaku-1-2026-11-25@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20270112
 SUMMARY:귀멸의 칼날 전편 재방송 콜라보 카페 ~맺은 인연~ 
@@ -1336,7 +870,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-tokimeki-memorial-popup-2026winter-yurakucho-2026-12-10@quietjapa
  n.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261228
 SUMMARY:도키메키 메모리얼 POP UP SHOP 2026 Winter (유라쿠초 마
@@ -1353,7 +887,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-owarinoseraph-dressup-popup-shinjuku-marui-2026-12-11@quietjapan.
  github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261221
 SUMMARY:종말의 세라프 POP UP SHOP in 마루이 (신주쿠 마루이 
@@ -1371,7 +905,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-takahashi-kazuki-yugioh-artworks-exhibition-2026-12-12@quietjapan
  .github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270222
 SUMMARY:다카하시 카즈키 원화전 YU-GI-OH! ART WORKS (크리에이
@@ -1388,7 +922,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-bluearchive-popup-junkudo-ikebukuro-2026-12-02@quietjapan.github.
  io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20270101
 SUMMARY:블루 아카이브 POP UP STORE in 마루젠 준쿠도 서점 2026
@@ -1405,7 +939,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-meitantei-precure-cafe-sweetspara-shinjuku-2026-11-26@quietjapan.
  github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261228
 SUMMARY:명탐정 프리큐어! × 스위츠 파라다이스 콜라보 카
@@ -1423,7 +957,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-gakumas-gearbeat-popup-atre-akihabara-2026-12-24@quietjapan.githu
  b.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20270112
 SUMMARY:학원 아이돌마스터 팝업스토어 2026 ~Gearbeat Concerto~ 
@@ -1440,7 +974,7 @@ LOCATION:아이돌마스터 오피셜숍 아트레 아키하바라점
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-bandori-ournotes-gratte-2026-12-21@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20270201
 SUMMARY:BanG Dream! Our Notes × 애니메이트 그라테 (도쿄)
@@ -1457,7 +991,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-bluearchive-sunshine-aquarium-abydos-2026-12-11@quietjapan.github
  .io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270118
 SUMMARY:선샤인 수족관 × 블루 아카이브 「아비도스 아쿠
@@ -1475,7 +1009,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-gochiusa-atre-desuka-akihabara-2026-2026-12-11@quietjapan.github.
  io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261226
 SUMMARY:『주문은 토끼입니까? BLOOM』 「주문은 아트레입니
@@ -1491,7 +1025,7 @@ LOCATION:아트레 아키하바라1 2F 이벤트 스페이스
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-natsume-popup-loft4-ikebukuro-2026-12-11@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261228
 SUMMARY:나츠메 우인장 POP UP STORE in 로프트 제4막 (이케부쿠
@@ -1508,7 +1042,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-boueibu-eternal-love-popup2-medicos-shinjuku-2026-12-19@quietjapa
  n.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270106
 SUMMARY:극장판 「미남고교 지구방위부 ETERNAL LOVE!」 POP UP S
@@ -1524,7 +1058,7 @@ LOCATION:MEDICOS SHOP 신주쿠 (신주쿠 마루이 아넥스 2F)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-gnosia-cafe-dqo-loop3-akihabara-2026-12-18@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270125
 SUMMARY:TV애니 「그노시아」 × 콜라보 카페 본포 cafe D.Q.O. 
@@ -1541,7 +1075,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-nakamurakun-cafe-mixxgarden-ikebukuro-2026-12-18@quietjapan.githu
  b.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270125
 SUMMARY:TV애니 「힘내라! 나카무라 군!!」 × mixx garden (이케
@@ -1558,7 +1092,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-jjk-phanpara-3rd-onlyshop-ikebukuro-2026-12-26@quietjapan.github.
  io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20270112
 SUMMARY:주술회전 팬텀 퍼레이드 환영야행본포 3주년 POP UP 
@@ -1574,24 +1108,9 @@ LOCATION:애니메이트 이케부쿠로 본점 5F 새틀라이트 스페
  이스
 END:VEVENT
 BEGIN:VEVENT
-UID:tokyo-korinojoheki-ten-shibuya-modi-2026-11-28@quietjapan.github.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261214
-SUMMARY:얼음의 성벽 전 (시부야 모디)
-DESCRIPTION:아가사와 코우차의 만화 『얼음의 성벽』 첫 전
- 시회예요. 청춘의 궤적을 돌아보는 전시와 기념 굿즈 판
- 매가 있고\, 유료 입장 시 특전 카드를 랜덤으로 1장 줘
- 요.\n공식: https://korinojoheki-ten.com/\n자세히: https://quietjapan
- .github.io/japan-events/i/tokyo-korinojoheki-ten-shibuya-modi/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-korinojoheki-ten-shib
- uya-modi/
-LOCATION:시부야 모디 7F 마루이노아니메
-END:VEVENT
-BEGIN:VEVENT
 UID:tokyo-40madeni10-thechara-cafe-ikebukuro-2026-12-24@quietjapan.github.i
  o
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20270111
 SUMMARY:40까지 하고 싶은 10가지 × THE캬라 CAFE (이케부쿠로)
@@ -1607,7 +1126,7 @@ LOCATION:그랜드스케이프 이케부쿠로 2F 「THE캬라 CAFE 그랜
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-aoppella-thechara-cafe-stand-tdc-2026-12-11@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261228
 SUMMARY:아오페라 -aoppella!?- × THE캬라 CAFE STAND (도쿄돔시티)
@@ -1622,7 +1141,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-shoujo-seikan-popup-medicos-shinjuku-2026-12-22@quietjapan.github
  .io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20270112
 SUMMARY:소녀 성간 표류기 POP UP SHOP (MEDICOS SHOP 신주쿠)
@@ -1637,7 +1156,7 @@ LOCATION:MEDICOS SHOP 신주쿠 (신주쿠 마루이 아넥스 2F)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-lisagas-french-heart-popup-keio-2026-11-27@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261229
 SUMMARY:리사와 가스파르 「French Heart POP-UP SHOP」 (게이오 
@@ -1654,7 +1173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-garupan-retropop-cafe-share-harakado-2026-12-11@quietjapan.github
  .io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261221
 SUMMARY:걸즈 앤 판처 레트로 팝 카페 at 샤레 CAFE (하라카도
@@ -1670,27 +1189,9 @@ LOCATION:샤레 CAFE 하라카도점 (도큐 플라자 하라주쿠 하라
  카도 6층)
 END:VEVENT
 BEGIN:VEVENT
-UID:tokyo-inazuma-victoryroad-popup-shibuya-modi-2026-12-04@quietjapan.gith
- ub.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261214
-SUMMARY:이나즈마 일레븐 영웅들의 빅토리 로드 POP UP SHOP (
- 시부야 모디)
-DESCRIPTION:『이나즈마 일레븐 영웅들의 빅토리 로드』 팝
- 업이에요. ‘걸음’을 콘셉트로 새로 그린 일러스트 굿
- 즈를 먼저 팔고\, 구매 추첨회와 스탠딩 패널 전시도 있
- 어요.\n공식: https://event.amnibus.com/inazuma-victory-road-0101/\n자
- 세히: https://quietjapan.github.io/japan-events/i/tokyo-inazuma-victoryr
- oad-popup-shibuya-modi/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-inazuma-victoryroad-p
- opup-shibuya-modi/
-LOCATION:시부야 모디 7층
-END:VEVENT
-BEGIN:VEVENT
 UID:tokyo-zombie-sagashitemasu-popup-amnibus-blue-2026-12-04@quietjapan.git
  hub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261221
 SUMMARY:TV 애니메이션 #좀비 찾고 있습니다 POP UP SHOP (AMNIBUS
@@ -1707,7 +1208,7 @@ LOCATION:AMNIBUS STORE -blue- (MAGNET by SHIBUYA109 5층)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-girlsbandcry-popup-magnet-jol-2026-12-11@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261221
 SUMMARY:걸즈 밴드 크라이 POP UP STORE (MAGNET by SHIBUYA109 JOL Coll
@@ -1723,7 +1224,7 @@ LOCATION:JOL Collab Store (MAGNET by SHIBUYA109 5층)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-hasunosora-popup-amnibus-white-2026-12-12@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261228
 SUMMARY:러브라이브! 하스노소라 여학원 스쿨 아이돌 클럽 
@@ -1741,7 +1242,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-drstone-gochisho-popup-eeo-ikebukuro-2026-12-11@quietjapan.github
  .io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261224
 SUMMARY:닥터 스톤 오지장 대집합 POP UP STORE (eeo 이케부쿠로
@@ -1758,7 +1259,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-jjk-neon-collection-shinjuku-marui-annex-2026-12-04@quietjapan.gi
  thub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261221
 SUMMARY:주술회전 사멸회유 네온 컬렉션 POP UP SHOP (신주쿠 
@@ -1775,7 +1276,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-chihaya-restart-popup-kirara-fuz-shinjuku-2026-12-05@quietjapan.g
  ithub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261221
 SUMMARY:치하야 리스타트! POP UP SHOP (신주쿠 마루이 아넥스)
@@ -1790,26 +1291,9 @@ LOCATION:키라라&FUZ 오피셜 스토어 (신주쿠 마루이 아넥스 2
  층)
 END:VEVENT
 BEGIN:VEVENT
-UID:tokyo-hitsugi-kuro-popup-kirara-fuz-shinjuku-2026-12-03@quietjapan.gith
- ub.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261217
-SUMMARY:관을 짊어진 쿠로。 회중여화 POP UP SHOP (신주쿠 마
- 루이 아넥스)
-DESCRIPTION:『관을 짊어진 쿠로。』 새 일러스트 굿즈 팝업
- 이에요. 1\,000엔마다 특전 일러스트 카드를 줘요.\n공식: 
- https://kirara-fuz-store.jp/event/kuro/\n자세히: https://quietjapan.git
- hub.io/japan-events/i/tokyo-hitsugi-kuro-popup-kirara-fuz-shinjuku/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-hitsugi-kuro-popup-ki
- rara-fuz-shinjuku/
-LOCATION:키라라&FUZ 오피셜 스토어 (신주쿠 마루이 아넥스 2
- 층)
-END:VEVENT
-BEGIN:VEVENT
 UID:tokyo-mahoyaku-stage-5th-exhibition-sunshine-2027-01-02@quietjapan.gith
  ub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270118
 SUMMARY:무대 『마법사의 약속』 5주년 전 ~Grand Wardrobe Exhibi
@@ -1826,7 +1310,7 @@ LOCATION:이케부쿠로 선샤인시티 전시홀 B (문화회관빌딩 4
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-sengoku-alive-35th-gratte-2026-12-11@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270112
 SUMMARY:전국 A LIVE 3.5주년 기념 × 애니메이트 그라테 (도쿄
@@ -1844,7 +1328,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-drstone-hanafuda-popup-magnet-charaditional-2026-12-25@quietjapan
  .github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20270112
 SUMMARY:Dr.STONE POP UP SHOP by 캐러디셔널 토이 (MAGNET by SHIBUYA10
@@ -1860,7 +1344,7 @@ LOCATION:MAGNET by SHIBUYA109 6층 이벤트 스페이스
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-m1-kanjou-bakuhatsu-ten-laforet-2026-12-12@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261227
 SUMMARY:M-1 감정 폭발전 (도쿄 · 라포레 뮤지엄 하라주쿠)
@@ -1875,7 +1359,7 @@ LOCATION:라포레 뮤지엄 하라주쿠 (라포레 하라주쿠 6층)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-windbreaker-sweetspara2-shinjuku-2026-12-01@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261228
 SUMMARY:WIND BREAKER × 스위츠 파라다이스 제2탄 (신주쿠 동쪽
@@ -1894,7 +1378,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-drstone-ten-kagaku-oukoku-museum-sunshine-2026-12-10@quietjapan.g
  ithub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20270105
 SUMMARY:TV 애니메이션 Dr.STONE전 과학왕국 뮤지엄 (이케부쿠
@@ -1912,7 +1396,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-mahoiku-restart-xmas-popup-volks-akiba-2026-12-12@quietjapan.gith
  ub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261228
 SUMMARY:『마법소녀 육성계획 restart』 POP-UP SHOP (볼크스 아
@@ -1927,25 +1411,9 @@ URL:https://quietjapan.github.io/japan-events/i/tokyo-mahoiku-restart-xmas-
 LOCATION:볼크스 아키하바라 호비천국2 1층 특설 회장
 END:VEVENT
 BEGIN:VEVENT
-UID:tokyo-mdzs-trump-popup-ikebukuro-loft-2026-12-01@quietjapan.github.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261217
-SUMMARY:마도조사 POP UP STORE in 로프트 (이케부쿠로 로프트)
-DESCRIPTION:중국 라디오 드라마 『마도조사』의 트럼프 테
- 마 새 일러스트 굿즈 팝업이에요. 위무선·남망기 등 7명
- 의 아크릴 스탠드·키홀더·태피스트리를 팔아요.\n공식:
-  https://www.cocollabo.net/pages/mdzs_2026\n자세히: https://quietjapan.
- github.io/japan-events/i/tokyo-mdzs-trump-popup-ikebukuro-loft/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-mdzs-trump-popup-ikeb
- ukuro-loft/
-LOCATION:이케부쿠로 로프트 11층 캐릭터 잡화 매장 (池袋ロ
- フト)
-END:VEVENT
-BEGIN:VEVENT
 UID:tokyo-racing-miku-2026-popup-akiba-fan-cube-2026-11-28@quietjapan.githu
  b.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20270104
 SUMMARY:레이싱 미쿠 POP UP STORE in AKIBA FAN CUBE (아키하바라)
@@ -1960,7 +1428,7 @@ LOCATION:AKIBA FAN CUBE (아키하바라 AKIBA1131빌딩 2층)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-nijisanji-sweetspara17-shinjuku-2026-12-29@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20270125
 SUMMARY:니지산지 × 스위츠 파라다이스 콜라보 카페 제17탄
@@ -1978,7 +1446,7 @@ LOCATION:스위츠 파라다이스 신주쿠 동쪽 출구점 (신주쿠 FF
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-nijisanji-sweetspara17-ueno-2026-12-29@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20270125
 SUMMARY:니지산지 × 스위츠 파라다이스 콜라보 카페 제17탄
@@ -1995,7 +1463,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-hololive-dreams-tokyo-station-1bangai-2026-12-25@quietjapan.githu
  b.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20270108
 SUMMARY:연말연시도 호로드리! 도쿄역 이치방가이 스페셜 
@@ -2015,7 +1483,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-shugochara-20th-genga-ten-solamachi-2026-12-12@quietjapan.github.
  io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261228
 SUMMARY:캐릭캐릭 체인지(しゅごキャラ！) 20주년 기념 원
@@ -2031,7 +1499,7 @@ LOCATION:도쿄 소라마치 5층 스페이스 634
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-bluelock-animatecafe-stand-hareza-2026-12-01@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270113
 SUMMARY:블루 록 × 애니메이트 카페 (스탠드 Hareza 이케부쿠
@@ -2050,7 +1518,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-ginpachi3z-popup-tvtokyo-honpo-tokyo-2026-12-11@quietjapan.github
  .io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261228
 SUMMARY:3학년 Z반 긴파치 선생 POP UP SHOP (테레토 혼포 도쿄
@@ -2068,7 +1536,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-senbonzakura-15th-exhibition-yurakucho-marui-2026-12-19@quietjapa
  n.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270112
 SUMMARY:센본자쿠라전 -15th Anniversary Exhibition- (유라쿠초 마
@@ -2084,7 +1552,7 @@ LOCATION:유라쿠초 마루이 7층 SUKI PLACE
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-utapri-shinelive-gratte-2026-12-17@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20270125
 SUMMARY:노래의☆왕자님♪ Shining Live (Switch) 발매 기념 그라
@@ -2103,7 +1571,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-shintenipuri-pickup-visual-lounge-tower-shibuya-2026-12-04@quietj
  apan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261219
 SUMMARY:신 테니스의 왕자 Pickup Visual Lounge (타워레코드 시
@@ -2120,7 +1588,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-needygirl-noemie-popup-yurakucho-marui-2026-12-11@quietjapan.gith
  ub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261221
 SUMMARY:NOÉMIE × NEEDY GIRL OVERDOSE 콜라보 POP UP (유라쿠초 마
@@ -2138,7 +1606,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-yoroiden-samurai-trooper-popup-tokyo-anime-center-2026-12-04@quie
  tjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261221
 SUMMARY:요로이덴 사무라이 트루퍼 POP UP SHOP 「겨울의 약속
@@ -2156,7 +1624,7 @@ LOCATION:東京アニメセンター in DNP PLAZA SHIBUYA (시부야 MODI 2
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-newpsg-stellamap-cafe-akihabara-2026-12-04@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261221
 SUMMARY:New 팬티 & 스타킹 with 가터벨트 × STELLAMAP CAFE (아키
@@ -2174,7 +1642,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-badgirl-ribbon-popup-kirara-fuz-shinjuku-2026-12-19@quietjapan.gi
  thub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270109
 SUMMARY:배드 걸 POP UP SHOP (키라라&FUZ 오피셜 스토어 신주쿠
@@ -2192,7 +1660,7 @@ LOCATION:키라라&FUZ 오피셜 스토어 (신주쿠 마루이 아넥스 2
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-shirotan-nonbiri-fuwafuwa-skytree-2026-12-19@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270120
 SUMMARY:시로탄 느긋느긋 푹신푹신전 (도쿄 스카이트리)
@@ -2208,7 +1676,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-ooe-themepark-popup-medicos-shibuya-2026-12-17@quietjapan.github.
  io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20270120
 SUMMARY:오에(大穢) 테마파크 Ver. POP UP STORE (MEDICOS SHOP 시부
@@ -2224,7 +1692,7 @@ LOCATION:MEDICOS SHOP 시부야 (MAGNET by SHIBUYA109 5층)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-orekuchi-popup-medicos-shibuya-2026-12-17@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261229
 SUMMARY:내 입술이 노려지고 있습니다 POP UP STORE (MEDICOS SHOP 
@@ -2241,7 +1709,7 @@ LOCATION:MEDICOS SHOP 시부야 (MAGNET by SHIBUYA109 5층)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-ranma-game-center-popup-magnet-2026-12-10@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261226
 SUMMARY:란마 1/2 "GAME CENTER" POP UP STORE (MAGNET by SHIBUYA109)
@@ -2257,7 +1725,7 @@ LOCATION:MAGNET by SHIBUYA109 5층
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-yurionice-10th-gratte-2026-12-08@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20270113
 SUMMARY:유리!!! on ICE 10주년 × 애니메이트 그라테 (도쿄)
@@ -2273,7 +1741,7 @@ LOCATION:애니메이트 그라테 이케부쿠로 본점·애니메이트
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-art-of-miku-popup-hmv-shibuya-2027-01-08@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270118
 SUMMARY:ART OF MIKU POP-UP SHOP (HMV&BOOKS SHIBUYA)
@@ -2289,7 +1757,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-mahoyaku-7th-store-colymore-ikebukuro-2026-11-26@quietjapan.githu
  b.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261221
 SUMMARY:마법사의 약속 7th Anniversary Store (coly more! 이케부쿠
@@ -2306,7 +1774,7 @@ LOCATION:coly more! 이케부쿠로 PARCO점 (이케부쿠로 파르코 본
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-frieren-winter-journey-boxcafe-2026-12-17@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20270208
 SUMMARY:장송의 프리렌 Cafe ~Winter Journey~ (신주쿠)
@@ -2322,7 +1790,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-tsukiuta-sixgravity-oshiado-harajuku-2026-12-01@quietjapan.github
  .io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270112
 SUMMARY:츠키우타。 Six Gravity × 홍차 전문점 오시아도 콜라
@@ -2340,7 +1808,7 @@ LOCATION:홍차 전문점 오시아도 하라주쿠 (2층) · 홍차 전문
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-chiikawa-tokyobanana-popup-ueno-2026-12-01@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261222
 SUMMARY:치이카와 × 도쿄바나나 POP UP STORE (JR 우에노역)
@@ -2355,7 +1823,7 @@ LOCATION:JR 우에노역 중앙 개찰구 밖 그랜드 콘코스 행사장
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-ooe-switch-gratte-2026-12-24@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20270125
 SUMMARY:오에(大穢) Nintendo Switch 발매 기념 그라테 (이케부
@@ -2372,7 +1840,7 @@ LOCATION:애니메이트 그라테 이케부쿠로 본점 외 (아키하바
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-rofmao-newarrivals-gratte-2026-11-28@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261221
 SUMMARY:니지산지 ROF-MAO New Arrivals 페어 개최 기념 그라테 (
@@ -2390,7 +1858,7 @@ LOCATION:애니메이트 그라테 이케부쿠로 본점 외 (아키하바
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-kuroshitsuji-20th-gratte-1-2026-12-14@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20270201
 SUMMARY:흑집사 20주년 기념 프로젝트 in 애니메이트 개최 
@@ -2407,26 +1875,9 @@ LOCATION:애니메이트 그라테 이케부쿠로 본점 외 (아키하바
  라 ANNEX·애니메이트 거리점·시부야·기치조지 파르코)
 END:VEVENT
 BEGIN:VEVENT
-UID:tokyo-wanpaku-toukenranbu-6-popup-ikebukuro-2026-12-05@quietjapan.githu
- b.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261214
-SUMMARY:와판쿠! 토우켄 란부 제6탄 POP UP SHOP (이케부쿠로)
-DESCRIPTION:산리오가 디자인한 귀여운 「와판쿠! 토우켄 란
- 부」 제6탄 POP UP SHOP이에요. 누케마루·사사누키 등 제6
- 탄 10자루의 캔배지·아크릴 쁘띠 스탠드 같은 신상품이 
- 나와요.\n공식: https://touken-ranbu.athree3pr.com/dai6dan/\n자세히
- : https://quietjapan.github.io/japan-events/i/tokyo-wanpaku-toukenranbu-6-
- popup-ikebukuro/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-wanpaku-toukenranbu-6
- -popup-ikebukuro/
-LOCATION:산리오 애니메 스토어 이케부쿠로 P'PARCO점
-END:VEVENT
-BEGIN:VEVENT
 UID:tokyo-kusuriya-movie-popup-toppa-base-akiba-2026-12-12@quietjapan.githu
  b.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261226
 SUMMARY:극장판 약사의 혼잣말 「망비의 비보」 POP UP SHOP (T
@@ -2445,7 +1896,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-hanamaruobake-birthday-sweets-popup-shibuya-2026-12-01@quietjapan
  .github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261222
 SUMMARY:하나마루 오바케 하나마루 버스데이 스위츠 POP-UP S
@@ -2463,7 +1914,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-watanare-lolita-popup-gamers-akihabara-2026-12-19@quietjapan.gith
  ub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270104
 SUMMARY:와타나레 (내가 연인이 될 수 있을 리 없잖아\, 무
@@ -2480,7 +1931,7 @@ LOCATION:AKIHABARA 게이머즈 본점
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-maimichan-popup-shibuya109-2026-12-11@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261223
 SUMMARY:마이니치 미짱 POP UP STORE ~마이니치 마트 SHIBUYA109점
@@ -2495,26 +1946,9 @@ URL:https://quietjapan.github.io/japan-events/i/tokyo-maimichan-popup-shibu
 LOCATION:SHIBUYA109 시부야점 지하 1층 DISP!!!
 END:VEVENT
 BEGIN:VEVENT
-UID:tokyo-ranma-animatecafe-ikebukuro-honten-2026-12-07@quietjapan.github.i
- o
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261214
-SUMMARY:TV 애니 「란마 1/2」 애니메이트 카페 출장판 (애니
- 메이트 이케부쿠로 본점)
-DESCRIPTION:TV 애니 『란마 1/2』 애니메이트 카페 출장판이
- 에요. 물·뜨거운 물에 잠긴 듯한 北村みなみ 작가 신규 
- 일러스트와 함께 드링크를 테이크아웃으로 즐겨요.\n공
- 식: https://ranma-pr.com/special/animatecafe/\n자세히: https://quietja
- pan.github.io/japan-events/i/tokyo-ranma-animatecafe-ikebukuro-honten/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-ranma-animatecafe-ike
- bukuro-honten/
-LOCATION:애니메이트 이케부쿠로 본점
-END:VEVENT
-BEGIN:VEVENT
 UID:tokyo-yurionice-10th-animatecafe-stand-ikebukuro4-2026-12-08@quietjapan
  .github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20270113
 SUMMARY:유리!!! on ICE 10주년 × 애니메이트 카페 스탠드 (이
@@ -2531,7 +1965,7 @@ LOCATION:애니메이트 카페 스탠드 이케부쿠로 4호점 (오토
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-rayearth-popup-ogaki-azabudai-2026-12-09@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20270113
 SUMMARY:TV 애니 「마법기사 레이어스」 POP UP STORE (오가키 
@@ -2549,7 +1983,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-rayearth-cafe-princess-hibiya-okuroji-2026-12-19@quietjapan.githu
  b.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270112
 SUMMARY:마법기사 레이어스 × 프린세스 카페 콜라보 카페 (
@@ -2567,7 +2001,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-orangeroad-takada-akemi-artbook-edition88-2026-12-10@quietjapan.g
  ithub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261228
 SUMMARY:다카다 아케미 『변덕쟁이 오렌지 로드』 화집 출
@@ -2586,7 +2020,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-umamusume-cinderellagray-gengaten-sunshine-2026-12-19@quietjapan.
  github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270112
 SUMMARY:우마무스메 신데렐라 그레이 원화전 (이케부쿠로 
@@ -2603,7 +2037,7 @@ LOCATION:이케부쿠로 선샤인시티 전시홀 A (월드 임포트 마
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-ff40th-exhibition-tnm-hyokeikan-2027-01-08@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270405
 SUMMARY:파이널 판타지 40주년 기념전 「끝없는 판타지의 
@@ -2619,7 +2053,7 @@ LOCATION:도쿄국립박물관 표경관 (우에노 공원)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-dqm4-cafe-sqex-cafeshop-shinjuku-2026-12-03@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20270129
 SUMMARY:드래곤 퀘스트 몬스터즈 4 콜라보 카페 (SQUARE ENIX Ca
@@ -2638,7 +2072,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-windbreaker-popup-2612-kotsukaikan-2026-12-04@quietjapan.github.i
  o
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261218
 SUMMARY:WIND BREAKER POP UP SHOP (도쿄 교통회관)
@@ -2655,7 +2089,7 @@ LOCATION:도쿄 교통회관 (유라쿠초)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-sakamotodays-fairytale-eeo-2701-2027-01-08@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270121
 SUMMARY:사카모토 데이즈 동화 POP UP STORE (이케부쿠로 P'PARCO
@@ -2672,7 +2106,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-dgrayman-sanrio-popup-yurakucho-2612-2026-12-09@quietjapan.github
  .io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20270120
 SUMMARY:D.Gray-man × 산리오 캐릭터즈 POP UP SHOP (유라쿠초 마
@@ -2689,7 +2123,7 @@ LOCATION:유라쿠초 마루이 8층
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-kyuketsuki-thechara-cafe-2612-2026-12-11@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261222
 SUMMARY:흡혈귀는 툭하면 죽는다 2 × THE캐릭터 CAFE (그랜드
@@ -2706,7 +2140,7 @@ LOCATION:THE캐릭터 CAFE 그랜드스케이프 이케부쿠로점 (2층)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-seijindansei3-capcomcafe-2612-2026-12-18@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270115
 SUMMARY:성인남성 3인조 × 캡콤 카페 (이케부쿠로점)
@@ -2723,7 +2157,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-kusuriya-movie-cafe-boxcafe-ikebukuro-2026-12-11@quietjapan.githu
  b.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270118
 SUMMARY:극장판 약사의 혼잣말 「망비의 비보」 카페 (BOX ca
@@ -2741,7 +2175,7 @@ LOCATION:BOX cafe&space 그랜드스케이프 이케부쿠로점 (B1층)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-haikyu-ball-cafe-boxcafe-harajuku-2026-12-24@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20270208
 SUMMARY:하이큐!! 볼과 함께 카페 (BOX cafe&space 큐플라자 하
@@ -2760,7 +2194,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-lovelive-sunshine-denim-popup-gamers-akihabara-2026-12-11@quietja
  pan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270104
 SUMMARY:러브라이브! 선샤인!! POP UP SHOP 데님 의상 ver. (AKIHAB
@@ -2779,7 +2213,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-achannel-popup-kirara-fuz-shinjuku-2026-12-26@quietjapan.github.i
  o
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20270112
 SUMMARY:A채널 POP UP SHOP (키라라&FUZ 오피셜 스토어\, 신주쿠 
@@ -2798,7 +2232,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-lovelive-superstar-cutie-sheep-popup-amiami-2026-12-25@quietjapan
  .github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20270112
 SUMMARY:러브라이브! 슈퍼스타!! POP UP SHOP in 아미아미 (아키
@@ -2815,28 +2249,9 @@ URL:https://quietjapan.github.io/japan-events/i/tokyo-lovelive-superstar-cu
 LOCATION:아미아미 아키하바라 피규어 타워점
 END:VEVENT
 BEGIN:VEVENT
-UID:tokyo-aotomidori-cafe-sharecafe-yurakucho-2026-12-04@quietjapan.github.
- io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261214
-SUMMARY:아오토미도리(青と碧) 콜라보 카페 (샤레CAFE 유라
- 쿠초 마루이)
-DESCRIPTION:실사 드라마로도 방영 중인 만화 『青と碧』 콜
- 라보 카페예요. 캐릭터 이미지 메뉴를 주문하면 페이퍼 
- 코스터를 주고\, 새로 그린 아오·미도리 일러스트 아크
- 릴 코스터(770엔)도 살 수 있어요. 12/4~12/13 유라쿠초 마루
- 이 8층에서 열려요.\n공식: https://shop.anique.jp/blogs/news/aotom
- idori\n자세히: https://quietjapan.github.io/japan-events/i/tokyo-aotomi
- dori-cafe-sharecafe-yurakucho/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-aotomidori-cafe-share
- cafe-yurakucho/
-LOCATION:洒落CAFE théâtre 유라쿠초 마루이점 (8층)
-END:VEVENT
-BEGIN:VEVENT
 UID:tokyo-machikado-mazoku-popup-kirara-fuz-store-2026-12-24@quietjapan.git
  hub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20270108
 SUMMARY:마치카도 마조쿠 POP UP SHOP 「고양이와 장난」 (키
@@ -2856,7 +2271,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-shinepost-winter-popup-shinjuku-market-space-2026-12-24@quietjapa
  n.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20270107
 SUMMARY:샤인포스트 겨울 사복 POP UP SHOP (신주쿠 마켓 스페
@@ -2875,7 +2290,7 @@ LOCATION:신주쿠 마켓 스페이스 (JR 신주쿠역 중앙 동쪽 개
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-kodocha-popup-loft-vol2-ikebukuro-2026-12-04@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261221
 SUMMARY:코도모노 오모차(こどものおもちゃ) POP UP STORE in 
@@ -2893,7 +2308,7 @@ LOCATION:이케부쿠로 로프트 11층 버라이어티 잡화 매장
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-jojo-cafe-parco-shibuya-2026-12-19@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270302
 SUMMARY:죠죠의 기묘한 모험 The Animation CAFE BY PARCO vol.1 (시
@@ -2910,7 +2325,7 @@ LOCATION:THE GUEST CAFE BY PARCO 시부야 PARCO점 (시부야 PARCO 6층)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-gits-charadri-akihabara-2701-2027-01-08@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270201
 SUMMARY:공각기동대 THE GHOST IN THE SHELL × 캬라도리!! (아키하
@@ -2927,7 +2342,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-kizumono-hanayome-medicos-shop-shibuya-2026-12-08@quietjapan.gith
  ub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261222
 SUMMARY:키즈모노노 하나요메(傷モノの花嫁) POP UP (MEDICOS SH
@@ -2945,7 +2360,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-kizumono-hanayome-charaum-ikebukuro-2026-12-08@quietjapan.github.
  io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261222
 SUMMARY:키즈모노노 하나요메(傷モノの花嫁) 테이크아웃 
@@ -2963,7 +2378,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-bproject-11th-popup-shinjuku-marui-annex-2026-12-26@quietjapan.gi
  thub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20270111
 SUMMARY:B-PROJECT 11th Anniversary POP UP SHOP (신주쿠 마루이 아넥
@@ -2980,7 +2395,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-uo10-uoto-10th-exhibition-yurakucho-2026-12-19@quietjapan.github.
  io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270224
 SUMMARY:우오토 데뷔 10주년전 UO10. (유라쿠초 뮤지엄)
@@ -2997,7 +2412,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-mwam-pop-up-mission-cafe-shibuya-tsutaya-2026-12-28@quietjapan.gi
  thub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20270112
 SUMMARY:MAN WITH A "POP UP" MISSION CAFE (SHIBUYA TSUTAYA)
@@ -3012,25 +2427,9 @@ URL:https://quietjapan.github.io/japan-events/i/tokyo-mwam-pop-up-mission-c
 LOCATION:SHIBUYA TSUTAYA 7층 콜라보레이션 카페
 END:VEVENT
 BEGIN:VEVENT
-UID:tokyo-osomatsu-popup-medicos-shinjuku-2026-12-01@quietjapan.github.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261215
-SUMMARY:TV 애니 「오소마츠 상」 POP UP SHOP (MEDICOS SHOP 신주
- 쿠)
-DESCRIPTION:『오소마츠 상』 팝업이에요. 「속박 남친」 테
- 마로 새로 그린 여섯 쌍둥이 일러스트 굿즈와 등신대 패
- 널이 있고\, 사면 클리어 카드 특전을 줘요.\n공식: https:/
- /www.medicos-e.net/newsdetail/osomatsusan_2026/\n자세히: https://quietj
- apan.github.io/japan-events/i/tokyo-osomatsu-popup-medicos-shinjuku/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-osomatsu-popup-medico
- s-shinjuku/
-LOCATION:MEDICOS SHOP 신주쿠 (신주쿠 마루이 아넥스 2층)
-END:VEVENT
-BEGIN:VEVENT
 UID:tokyo-avengers-doomsday-cafe-shibuya-excel-hotel-2026-12-04@quietjapan.
  github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261221
 SUMMARY:어벤져스: 둠스데이 인스파이어드 카페 (시부야 엑
@@ -3050,7 +2449,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-rilakkuma-kimetsu-popup-yurakucho-marui-2027-01-09@quietjapan.git
  hub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270125
 SUMMARY:리락쿠마 × 귀멸의 칼날 POP UP SHOP (유라쿠초 마루
@@ -3068,7 +2467,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-korinojoheki-popup-shinjuku-market-eeo-2026-12-10@quietjapan.gith
  ub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261224
 SUMMARY:TV 애니 「얼음의 성벽」 POP UP SHOP (신주쿠 마켓 스
@@ -3087,7 +2486,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-moriarty-ten-10th-ikebukuro-animate-2026-12-18@quietjapan.github.
  io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270119
 SUMMARY:우국의 모리아티 전 -10th anniversary- (이케부쿠로 애
@@ -3104,7 +2503,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-shunkashuto-daikosha-onlyshop-ikebukuro-2026-12-05@quietjapan.git
  hub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261221
 SUMMARY:춘하추동 대행자 봄의 춤 온리숍 (애니메이트 이케
@@ -3123,7 +2522,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-aipri-onegai-bazurium-cafe-share-fleur-shinjuku-2026-12-07@quietj
  apan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20270112
 SUMMARY:부탁해 아이프리 오네가이★버즈리움 카페 at 샤레
@@ -3141,7 +2540,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-aikatsu-stars-10th-colorful-check-share-fleur-2027-01-16@quietjap
  an.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270201
 SUMMARY:아이카츠 스타즈! 10주년 기념 콜라보 카페 【컬러
@@ -3160,7 +2559,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-iruma-ifmafia-popup-yurakucho-marui-2026-12-25@quietjapan.github.
  io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20270112
 SUMMARY:마계학교 이루마 군 × if 마피아 POP UP SHOP (유라쿠
@@ -3178,7 +2577,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-haruhi-100ban-popup-yurakucho-marui-2026-12-25@quietjapan.github.
  io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20270111
 SUMMARY:스즈미야 하루히의 우울 100쇄 돌파 기념 POP UP STORE 
@@ -3193,27 +2592,9 @@ URL:https://quietjapan.github.io/japan-events/i/tokyo-haruhi-100ban-popup-y
 LOCATION:유라쿠초 마루이 8층 스페이스2
 END:VEVENT
 BEGIN:VEVENT
-UID:tokyo-youjitsu-festa2026-raw-yurakucho-marui-2026-11-21@quietjapan.gith
- ub.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261214
-SUMMARY:어서 오세요 실력지상주의 교실에 페스타 2026 RAW (
- 유라쿠초 마루이)
-DESCRIPTION:『어서 오세요 실력지상주의 교실에』 전시 이
- 벤트예요. 전시와 신상품 판매가 있고\, 물판 3\,000엔마
- 다 꽝 없는 가라폰을 돌릴 수 있어요.\n공식: https://www.010
- 1.co.jp/086/event/detail.html?article_seq=144853&article_type=sto\n자세
- 히: https://quietjapan.github.io/japan-events/i/tokyo-youjitsu-festa2026-
- raw-yurakucho-marui/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-youjitsu-festa2026-ra
- w-yurakucho-marui/
-LOCATION:유라쿠초 마루이 8층 SPACE1
-END:VEVENT
-BEGIN:VEVENT
 UID:tokyo-yominotsugai-popup-yurakucho-marui-2026-12-11@quietjapan.github.i
  o
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261221
 SUMMARY:황천의 츠가이 POP UP SHOP (유라쿠초 마루이)
@@ -3229,7 +2610,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-umamusume-houkago-musou-hands-2612-2026-12-18@quietjapan.github.i
  o
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270112
 SUMMARY:우마무스메 프리티 더비 POP UP SHOP #방과후 무쌍 선
@@ -3248,7 +2629,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-kusuriya-movie-baseyard-harajuku-shinjuku-2026-12-11@quietjapan.g
  ithub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270204
 SUMMARY:극장판 약사의 혼잣말 「망비의 비보」 SPECIAL POPUP 
@@ -3268,7 +2649,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-chiikawa-pocket-popup5-seibu-ikebukuro-2026-12-19@quietjapan.gith
  ub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270118
 SUMMARY:치이카와 포켓 POP UP STORE 제5탄 (세이부 이케부쿠로
@@ -3287,7 +2668,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-sonic-kanahei-popup-champdeherbe-ueno-2026-12-18@quietjapan.githu
  b.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270114
 SUMMARY:소닉 & 프렌즈 × 카나헤이의 소동물 POP UP SHOP (샹 
@@ -3304,7 +2685,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-ikemen-cybird-shop-shinjuku-marui-annex-2026-12-08@quietjapan.git
  hub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261218
 SUMMARY:이케멘 시리즈 CYBIRD SHOP (신주쿠 마루이 아넥스)
@@ -3320,7 +2701,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-adelie-penguin-oshigoto-popup-kinokuniya-shinjuku-2026-12-15@quie
  tjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20270104
 SUMMARY:허무 귀여운 아델리펭귄 POPUP SHOP ~한계 아슬아슬 
@@ -3338,7 +2719,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-matsui-yusei-gengaten-yurakucho-marui-2027-01-15@quietjapan.githu
  b.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270125
 SUMMARY:마츠이 유세이 원화전 ~The Appeal of Human~ (유라쿠초 
@@ -3356,7 +2737,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-vertexforce-final-popup-yurakucho-marui-2026-12-18@quietjapan.git
  hub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270111
 SUMMARY:TV 애니메이션 『버텍스 포스』 최종화 기념 POP-UP S
@@ -3372,25 +2753,8 @@ URL:https://quietjapan.github.io/japan-events/i/tokyo-vertexforce-final-pop
 LOCATION:유라쿠초 마루이 8층 SPACE4
 END:VEVENT
 BEGIN:VEVENT
-UID:tokyo-inomata-mutsumi-artworks-yurakucho-marui-2026-11-27@quietjapan.gi
- thub.io
-DTSTAMP:20261211T014610Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261214
-SUMMARY:이노마타 무츠미 Artworks (유라쿠초 마루이)
-DESCRIPTION:『테일즈 오브』 시리즈 캐릭터 디자인으로 알
- 려진 일러스트레이터 이노마타 무츠미의 판화(88그래프)
- ·굿즈 전시 판매회예요.\n공식: https://www.0101.co.jp/086/event
- /detail.html?article_seq=145738&article_type=sto\n자세히: https://quiet
- japan.github.io/japan-events/i/tokyo-inomata-mutsumi-artworks-yurakucho-ma
- rui/
-URL:https://quietjapan.github.io/japan-events/i/tokyo-inomata-mutsumi-artwo
- rks-yurakucho-marui/
-LOCATION:유라쿠초 마루이 8층 SUKI PLACE SPACE3
-END:VEVENT
-BEGIN:VEVENT
 UID:tokyo-pinkheartjam-smilebase-ikebukuro-2027-01-07@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270126
 SUMMARY:『핑크 하트 잼』 Collaboration Cafe in SMILE BASE CAFE (이
@@ -3409,7 +2773,7 @@ LOCATION:SMILE BASE CAFE 이케부쿠로점 (CIC 이케부쿠로 빌딩 지
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-silverpalace-gratte-1-2026-12-11@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270125
 SUMMARY:『실버 팰리스』(白銀の城)×그라테 제1탄 (이케부
@@ -3429,7 +2793,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-nippon-sangoku-popup-popculturestyle-ikebukuro-2026-12-18@quietja
  pan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270112
 SUMMARY:일본삼국 POP UP SHOP (POP Culture Style IKEBUKURO)
@@ -3447,7 +2811,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-nippon-sangoku-eejanaika-cafe-share-yurakucho-2026-12-18@quietjap
  an.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261228
 SUMMARY:일본삼국 콜라보 카페 「ええじゃないか」 재연 (
@@ -3465,7 +2829,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-date-a-live-kadomix-popup-amnibus-green-2026-12-18@quietjapan.git
  hub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270112
 SUMMARY:『데이트 어 라이브』(KADOMIX) POP UP SHOP (AMNIBUS STORE -
@@ -3482,7 +2846,7 @@ LOCATION:AMNIBUS STORE -green- (시부야 모디 3층)
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-86-popup-ueno-marui-2026-12-19@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270105
 SUMMARY:TV 애니 『86―에이티식스―』 POP UP SHOP (우에노 마
@@ -3499,7 +2863,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-osananajimi-complex-popup-ikebukuro-pparco-2026-12-22@quietjapan.
  github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20270106
 SUMMARY:소꿉친구 콤플렉스 POP UP SHOP (이케부쿠로 P'PARCO)
@@ -3515,7 +2879,7 @@ LOCATION:이케부쿠로 P'PARCO 3층
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-gyakuten-saiban-25th-cafe-charaum-2026-12-02@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20270112
 SUMMARY:역전재판 시리즈 25주년 콜라보 카페 (캐라움 카페)
@@ -3532,7 +2896,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-daiseijo-drinkstand-fair-stellamap-akiba-2026-12-10@quietjapan.gi
  thub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261228
 SUMMARY:TV 애니 「転生した大聖女は、聖女であることをひ
@@ -3554,7 +2918,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-littletwinstars-munyugurumi-popup-tokyoeki-2026-12-11@quietjapan.
  github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261225
 SUMMARY:리틀트윈스타즈 POP UP STORE × 무뉴구루미 파티오 (
@@ -3573,7 +2937,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-idolish7-harmony-lounge-mofmof-patisserie-ikebukuro2-2026-12-11@q
  uietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270114
 SUMMARY:아이돌리쉬 세븐 Harmony Lounge / 모프모프 퍼레이드 
@@ -3593,7 +2957,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-idolish7-harmony-lounge-mofmof-gratte-2026-12-11@quietjapan.githu
  b.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270114
 SUMMARY:아이돌리쉬 세븐 Harmony Lounge / 모프모프 퍼레이드 
@@ -3612,7 +2976,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-hellokitty-50-arts-book-popup-ikebukuro-parco-2026-12-11@quietjap
  an.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270112
 SUMMARY:HELLO KITTY 50 ARTS BOOK POP-UP STORE (이케부쿠로 PARCO 본관
@@ -3631,7 +2995,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-kinpri-kuppyramune-amocafe-ikebukuro-2026-12-15@quietjapan.github
  .io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261231
 SUMMARY:『KING OF PRISM-Tri-Star Act-』×쿠피 라무네 콜라보 카
@@ -3650,7 +3014,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-bungo-stray-dogs-shuccho-popup2-ichiban-plaza-2027-01-08@quietjap
  an.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270122
 SUMMARY:문호 스트레이독스 “출장” POP UP SHOP 제2탄 (도쿄 
@@ -3669,7 +3033,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-9090-chiikawa-2-popup-zerobase-shibuya-2027-01-08@quietjapan.gith
  ub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270118
 SUMMARY:9090 × 치이카와 제2탄 POPUP TOUR (ZeroBase 시부야)
@@ -3685,7 +3049,7 @@ LOCATION:ZeroBase 시부야
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-genshin-cafe-yurakucho-marui-2027-01-20@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:원신 CAFE (상설 콜라보 카페)
@@ -3702,7 +3066,7 @@ LOCATION:유라쿠초 마루이 3층
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-utapri-shining-live-switch-gratte-2026-12-17@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20270125
 SUMMARY:노래의☆왕자님♪ Shining Live (Nintendo Switch) 발매 기
@@ -3721,7 +3085,7 @@ LOCATION:애니메이트 그라테 이케부쿠로 본점·아키하바라
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-dqm4-sqex-cafe-shinjuku-2026-12-03@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20270129
 SUMMARY:드래곤 퀘스트 몬스터즈 4 콜라보 카페 (SQUARE ENIX Ca
@@ -3741,7 +3105,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-garupan-retropop-sharecafe-harakado-2026-12-11@quietjapan.github.
  io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261221
 SUMMARY:걸즈 앤 판처 더 러브러브 작전입니다! 레트로 팝 
@@ -3761,7 +3125,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-korinojoheki-popup-medicos-shinjuku-2027-01-15@quietjapan.github.
  io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270129
 SUMMARY:TV 애니 「얼음의 성벽」 POP UP SHOP (MEDICOS SHOP 신주
@@ -3779,7 +3143,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-nipponsangoku-popup-medicos-shinjuku-2027-01-07@quietjapan.github
  .io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270120
 SUMMARY:TV 애니 「일본삼국」 POP UP SHOP (MEDICOS SHOP 신주쿠)
@@ -3796,7 +3160,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-poppy-playtime-popup-sunshine-alta-2026-12-11@quietjapan.github.i
  o
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261224
 SUMMARY:파피 플레이타임 POP UP STORE (이케부쿠로 선샤인시
@@ -3814,7 +3178,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-koias-popup-kirara-fuz-store-shinjuku-2027-01-09@quietjapan.githu
  b.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270125
 SUMMARY:「사랑하는 소행성」 POP UP SHOP (키라라＆FUZ 오피셜
@@ -3833,7 +3197,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-tigerandbunny-zutto-aibou-tokyo-anime-center-2027-01-22@quietjapa
  n.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270301
 SUMMARY:TIGER & BUNNY 기획전 「언제까지나 파트너.」 (도쿄 
@@ -3851,7 +3215,7 @@ LOCATION:도쿄 애니메 센터 in DNP PLAZA SHIBUYA (시부야 모디 2
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-dozle-holiday-market-hmv-shibuya-2026-12-16@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261231
 SUMMARY:도즐사 POP UP SHOP 『Holiday MARKET』 (HMV&BOOKS SHIBUYA)
@@ -3868,7 +3232,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-jjk-phanpara-3rd-popup-animate-ikebukuro-2026-12-26@quietjapan.gi
  thub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20270112
 SUMMARY:주술회전 팬텀 퍼레이드 환영야행본포 3rd anniversary
@@ -3887,7 +3251,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-ff40th-exhibition-tokyo-national-museum-2027-01-08@quietjapan.git
  hub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270405
 SUMMARY:파이널 판타지 40주년 기념전 「끝없는 판타지의 
@@ -3906,7 +3270,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-csm-reze-omatsuri-popup-shibuya-modi-2026-12-18@quietjapan.github
  .io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270105
 SUMMARY:극장판 체인소맨 레제편 OMATSURI POP UP SHOP -한여름의
@@ -3924,7 +3288,7 @@ LOCATION:시부야 모디 7층 이벤트 스페이스
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-ohei-popup-shibuya-sakura-stage-2027-01-22@quietjapan.github.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270127
 SUMMARY:『건방진 새 오헤이』(小生意気な鳥のおーへい) PO
@@ -3942,7 +3306,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-kaze-tsugu-charadri-blanc-ikebukuro-2701-2027-01-08@quietjapan.gi
  thub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270201
 SUMMARY:TV 애니 『風を継ぐもの』 × 캬라도리!!BLANC (이케
@@ -3961,7 +3325,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-ienige-jewel-tale-cafe-motto-ikebukuro-2027-01-06@quietjapan.gith
  ub.io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270308
 SUMMARY:『家から逃げ出したい私が、うっかり憧れの大魔
@@ -3981,7 +3345,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-bluelock-caravan-2027-shibuya-modi-2027-01-08@quietjapan.github.i
  o
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270118
 SUMMARY:블루 록 2027 CARAVAN -MOKOMOKO SHEEP TRAIL- (시부야 모디)
@@ -3997,7 +3361,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-rilakkuma-anime-popup-shibuya-modi-2026-12-18@quietjapan.github.i
  o
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261228
 SUMMARY:애니 『리락쿠마』 POP-UP SHOP (시부야 모디)
@@ -4014,7 +3378,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-yukanclub-exhibition-yurakucho-marui-2026-12-19@quietjapan.github
  .io
-DTSTAMP:20261211T014610Z
+DTSTAMP:20261217T013536Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270112
 SUMMARY:「有閑倶楽部展」 (유라쿠초 마루이)
@@ -4026,5 +3390,654 @@ DESCRIPTION:만화 『有閑倶楽部』의 원화전이에요. 아름다
 URL:https://quietjapan.github.io/japan-events/i/tokyo-yukanclub-exhibition-
  yurakucho-marui/
 LOCATION:유라쿠초 마루이 8층 SUKI PLACE 1
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-cyberpunk-edgerunners2-popup-shinjuku-marui-annex-2026-12-11@quie
+ tjapan.github.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20270105
+SUMMARY:『사이버펑크: 엣지러너즈 2』(Cyberpunk: Edgerunners２)
+  POP-UP SHOP (신주쿠 마루이 아넥스)
+DESCRIPTION:이번 시즌 공개작 「사이버펑크: 엣지러너즈 2
+ 」의 POP-UP SHOP이 신주쿠 마루이 아넥스 2층 이벤트 스페
+ 이스에 기간 한정으로 열려요. 어패럴과 굿즈를 팔고\, 5
+ \,500엔마다 오리지널 굿즈 추첨회에 참여할 수 있어요.\n
+ 공식: https://www.0101.co.jp/005/event/detail.html?article_seq=145327&ar
+ ticle_type=sto\n자세히: https://quietjapan.github.io/japan-events/i/tok
+ yo-cyberpunk-edgerunners2-popup-shinjuku-marui-annex/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-cyberpunk-edgerunners
+ 2-popup-shinjuku-marui-annex/
+LOCATION:신주쿠 마루이 아넥스 2층 이벤트 스페이스
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-bluearchive-tokusetsuten-animate-akiba-annex-2026-12-19@quietjapa
+ n.github.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270201
+SUMMARY:블루 아카이브 특설전 in 애니메이트 아키하바라 AN
+ NEX
+DESCRIPTION:애니메이트 아키하바라 ANNEX 7층에서 열리는 『
+ 블루 아카이브』 특설전이에요. 역대 상품 복각 판매와 
+ 전시가 있고 입장은 무료예요.\n공식: https://prtimes.jp/main/
+ html/rd/p/000009298.000016756.html\n자세히: https://quietjapan.github.i
+ o/japan-events/i/tokyo-bluearchive-tokusetsuten-animate-akiba-annex/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-bluearchive-tokusetsu
+ ten-animate-akiba-annex/
+LOCATION:애니메이트 아키하바라 ANNEX 7층
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-shingeki-popup-marui-vol5-shinjuku-marui-men-2026-12-25@quietjapa
+ n.github.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270111
+SUMMARY:TV 애니 『진격의 거인』 POP UP SHOP in 마루이 vol.5 (
+ 신주쿠 마루이 멘)
+DESCRIPTION:신주쿠 마루이 멘에서 열리는 『진격의 거인』 
+ POP UP SHOP 다섯 번째 회차예요. 새 굿즈 판매와 리바이 생
+ 일(12/25) 기념 구매 특전이 있어요.\n공식: https://event.amnib
+ us.com/shingeki-0101-vol5/\n자세히: https://quietjapan.github.io/japan-
+ events/i/tokyo-shingeki-popup-marui-vol5-shinjuku-marui-men/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-shingeki-popup-marui-
+ vol5-shinjuku-marui-men/
+LOCATION:신주쿠 마루이 멘 8층 이벤트 스페이스
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-nijisanji-tower-records-cafe-ikebukuro-2026-12-24@quietjapan.gith
+ ub.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270125
+SUMMARY:니지산지 × TOWER RECORDS CAFE 콜라보 카페 (이케부쿠
+ 로점)
+DESCRIPTION:TOWER RECORDS CAFE에서 열리는 『니지산지』 콜라보
+  카페예요. 콜라보 메뉴와 특전이 있고\, 연말연시(12/31~1
+ /4)는 쉬어요.\n공식: https://www.medicos-e.net/newsdetail/nijisanji_
+ cafe/\n자세히: https://quietjapan.github.io/japan-events/i/tokyo-nijisa
+ nji-tower-records-cafe-ikebukuro/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-nijisanji-tower-recor
+ ds-cafe-ikebukuro/
+LOCATION:TOWER RECORDS CAFE 이케부쿠로점
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-onimai-popup-themepark-volks-akiba-2026-12-25@quietjapan.github.i
+ o
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270112
+SUMMARY:오빠는 끝! (お兄ちゃんはおしまい！) POP UP SHOP ~테
+ 마파크~ (보크스 아키하바라)
+DESCRIPTION:『오빠는 끝!』 테마파크 콘셉트 POP UP SHOP 도쿄 
+ 회장이에요. 보크스 아키하바라 호비 천국2 1층에서 열
+ 려요.\n공식: https://www.hobbystock.jp/sp/sm/onimai/\n자세히: https
+ ://quietjapan.github.io/japan-events/i/tokyo-onimai-popup-themepark-volks-
+ akiba/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-onimai-popup-themepar
+ k-volks-akiba/
+LOCATION:보크스 아키하바라 호비 천국2 1층
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-hanakappa-vv-popup-lumine-est-shinjuku-2026-12-26@quietjapan.gith
+ ub.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270112
+SUMMARY:빌리지 뱅가드 × 하나캇파 POP UP (루미네 에스트 신
+ 주쿠)
+DESCRIPTION:빌리지 뱅가드의 『하나캇파(はなかっぱ)』 순
+ 회 POP UP이에요. 하나캇파 굿즈와 회장 노벨티가 있어요.
+ \n공식: https://www.village-v.co.jp/popup/031691/\n자세히: https://qu
+ ietjapan.github.io/japan-events/i/tokyo-hanakappa-vv-popup-lumine-est-shin
+ juku/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-hanakappa-vv-popup-lu
+ mine-est-shinjuku/
+LOCATION:루미네 에스트 신주쿠
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-hanakappa-vv-popup-kameido-clock-2027-01-16@quietjapan.github.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270201
+SUMMARY:빌리지 뱅가드 × 하나캇파 POP UP (카메이도 클락)
+DESCRIPTION:빌리지 뱅가드의 『하나캇파(はなかっぱ)』 순
+ 회 POP UP이에요. 하나캇파 굿즈와 회장 노벨티가 있어요.
+ \n공식: https://www.village-v.co.jp/popup/031691/\n자세히: https://qu
+ ietjapan.github.io/japan-events/i/tokyo-hanakappa-vv-popup-kameido-clock/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-hanakappa-vv-popup-ka
+ meido-clock/
+LOCATION:카메이도 클락
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-ultraman-60th-popup-divercity-2026-12-23@quietjapan.github.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20270201
+SUMMARY:ULTRAMAN 60th ANNIVERSARY POP-UP STORE (다이버시티 도쿄 플
+ 라자)
+DESCRIPTION:울트라맨 시리즈 60주년 기념 POP-UP STORE가 다이
+ 버시티 도쿄 플라자에서 열려요. 인기 「후와누이」 봉
+ 제인형도 팔아요.\n공식: https://m-78.jp/news/post-8082\n자세히
+ : https://quietjapan.github.io/japan-events/i/tokyo-ultraman-60th-popup-di
+ vercity/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-ultraman-60th-popup-d
+ ivercity/
+LOCATION:다이버시티 도쿄 플라자 2층 DiverCity+
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-otomate-market-winter2026-shinjuku-marui-annex-2026-12-25@quietja
+ pan.github.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270105
+SUMMARY:OTOMATE MARKET winter2026 (신주쿠 마루이 아넥스)
+DESCRIPTION:오토메이트(여성향 게임 브랜드) 겨울 마켓 신
+ 주쿠 회장이에요. 「고양이와 함께」 테마 새 일러스트 
+ 굿즈를 팔아요.\n공식: https://www.0101.co.jp/005/event/detail.html
+ ?article_seq=145954&article_type=sto\n자세히: https://quietjapan.github
+ .io/japan-events/i/tokyo-otomate-market-winter2026-shinjuku-marui-annex/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-otomate-market-winter
+ 2026-shinjuku-marui-annex/
+LOCATION:신주쿠 마루이 아넥스 6층 칼렌다리움6
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-kadokawa-jashin-kanshasai-2026-kinshicho-marui-2026-12-19@quietja
+ pan.github.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261228
+SUMMARY:KADOKAWA × OIOI 사신감사제(邪神感謝祭) 2026 ~Merry Cthul
+ humas~ (긴시초 마루이)
+DESCRIPTION:KADOKAWA의 크툴루 신화 테마 상품을 모은 기간 한
+ 정 숍이에요. 12/19·20에는 체험회도 열려요.\n공식: https:/
+ /www.0101.co.jp/054/event/detail.html?article_seq=145971&article_type=sto\
+ n자세히: https://quietjapan.github.io/japan-events/i/tokyo-kadokawa-jas
+ hin-kanshasai-2026-kinshicho-marui/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-kadokawa-jashin-kansh
+ asai-2026-kinshicho-marui/
+LOCATION:긴시초 마루이 1층 이벤트 스페이스
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-inazuma-victoryroad-popup-shinjuku-marui-men-2026-12-25@quietjapa
+ n.github.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270112
+SUMMARY:「이나즈마 일레븐 영웅들의 빅토리 로드」 POP UP S
+ HOP (신주쿠 마루이 멘)
+DESCRIPTION:『이나즈마 일레븐 영웅들의 빅토리 로드』 POP 
+ UP SHOP이에요. 새 일러스트 굿즈와 특전 클리어 카드\, 특
+ 대 패널 전시가 있어요.\n공식: https://www.0101.co.jp/074/event/
+ detail.html?article_seq=145997&article_type=sto\n자세히: https://quietj
+ apan.github.io/japan-events/i/tokyo-inazuma-victoryroad-popup-shinjuku-mar
+ ui-men/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-inazuma-victoryroad-p
+ opup-shinjuku-marui-men/
+LOCATION:신주쿠 마루이 멘 8층 이벤트 스페이스
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-date-a-live-v-popup-shinjuku-marui-men-2026-12-26@quietjapan.gith
+ ub.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270111
+SUMMARY:애니 「데이트 어 라이브 V」 POP UP SHOP (신주쿠 마
+ 루이 멘)
+DESCRIPTION:애니 「데이트 어 라이브 V」 POP UP SHOP이 신주쿠
+  마루이 멘 8층에서 열려요.\n공식: https://www.0101.co.jp/074/e
+ vent/detail.html?article_seq=144822&article_type=sto\n자세히: https://q
+ uietjapan.github.io/japan-events/i/tokyo-date-a-live-v-popup-shinjuku-maru
+ i-men/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-date-a-live-v-popup-s
+ hinjuku-marui-men/
+LOCATION:신주쿠 마루이 멘 8층 이벤트 스페이스
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-drstone-science-on-ice-cafe-xcafe-2026-12-18@quietjapan.github.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270125
+SUMMARY:Dr.STONE 콜라보 카페 SCIENCE ON ICE (X CAFE TOKYO)
+DESCRIPTION:『Dr.STONE』 겨울 테마 콜라보 카페 도쿄 회장이
+ 에요. 크리스마스·센쿠 생일 한정 메뉴가 있고\, 12/18~24
+ 에는 굿즈를 팔지 않아요.\n공식: https://www.ipft-cafe.com/dr-s
+ tone-science-on-ice\n자세히: https://quietjapan.github.io/japan-events/
+ i/tokyo-drstone-science-on-ice-cafe-xcafe/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-drstone-science-on-ic
+ e-cafe-xcafe/
+LOCATION:X CAFE TOKYO (무코지마)
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-kurobas-gigo-cafe-2612-ikebukuro-2026-12-19@quietjapan.github.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270222
+SUMMARY:쿠로코의 농구 × GiGO 콜라보 카페 (GiGO 콜라보 카페
+  이케부쿠로 2호관)
+DESCRIPTION:조리사 차림 새 일러스트의 『쿠로코의 농구』 
+ × GiGO 콜라보 카페예요. 기간 중 메뉴가 3번 바뀌어요.\n
+ 공식: https://prtimes.jp/main/html/rd/p/000001245.000034930.html\n자세
+ 히: https://quietjapan.github.io/japan-events/i/tokyo-kurobas-gigo-cafe-2
+ 612-ikebukuro/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-kurobas-gigo-cafe-261
+ 2-ikebukuro/
+LOCATION:GiGO 콜라보 카페 이케부쿠로 2호관 · GiGO 아키하바
+ 라 2호관(스탠드)
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-phineas-ferb-popup-characolle-sakurastage-2026-12-22@quietjapan.g
+ ithub.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20270112
+SUMMARY:피니와 퍼브 POP UP (시부야 사쿠라 스테이지 캬라코
+ 레)
+DESCRIPTION:디즈니 애니 『피니와 퍼브』 POP UP이 시부야 사
+ 쿠라 스테이지 캬라코레에서 열려요.\n공식: https://marimoc
+ raft.co.jp/event/paf1222/\n자세히: https://quietjapan.github.io/japan-e
+ vents/i/tokyo-phineas-ferb-popup-characolle-sakurastage/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-phineas-ferb-popup-ch
+ aracolle-sakurastage/
+LOCATION:시부야 사쿠라 스테이지 SHIBUYA 사이드 3층 「캬라
+ 코레」
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-skiphix-debut-popup-openbase-shibuya-2026-12-18@quietjapan.github
+ .io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261228
+SUMMARY:SKI:PHIX DEBUT POPUP (OPENBASE SHIBUYA)
+DESCRIPTION:ANYCOLOR의 신규 그룹 SKI:PHIX 데뷔 기념 팝업이에
+ 요. 예약 없이 무료로 들어갈 수 있어요.\n공식: https://www
+ .shics.jp/news/957599650\n자세히: https://quietjapan.github.io/japan-ev
+ ents/i/tokyo-skiphix-debut-popup-openbase-shibuya/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-skiphix-debut-popup-o
+ penbase-shibuya/
+LOCATION:OPENBASE SHIBUYA 1층
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-tsukumizu-world-2027-volks-akiba-2026-12-18@quietjapan.github.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270112
+SUMMARY:츠쿠미즈 월드 2027 (つくみずわーるど2027) (보크스 
+ 아키하바라)
+DESCRIPTION:『소녀종말여행』 작가 츠쿠미즈의 작품 세계 P
+ OP UP이에요. 보크스 아키하바라 호비 천국2 6층에서 열려
+ 요.\n공식: https://www.volks.co.jp/blog_sr/akiba2/2026/12/15/033750.htm
+ l\n자세히: https://quietjapan.github.io/japan-events/i/tokyo-tsukumizu-
+ world-2027-volks-akiba/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-tsukumizu-world-2027-
+ volks-akiba/
+LOCATION:보크스 아키하바라 호비 천국2 6층 이벤트 스페이
+ 스
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-specialite-woat-popup-shibuya-modi-2026-12-18@quietjapan.github.i
+ o
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270118
+SUMMARY:すぺしゃりて(스페샤리테) × WOAT 겨울 POP UP STORE (
+ 시부야 모디)
+DESCRIPTION:게임 실황 그룹 『すぺしゃりて』와 WOAT의 겨울
+  한정 POP UP이에요. 크리스마스·설날 테마 굿즈와 멤버 
+ 등신대 패널이 있어요.\n공식: https://www.woat.jp/news/specialit
+ ewoat\n자세히: https://quietjapan.github.io/japan-events/i/tokyo-specia
+ lite-woat-popup-shibuya-modi/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-specialite-woat-popup
+ -shibuya-modi/
+LOCATION:WOAT (시부야 모디)
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-full-throttle4-cafe-shibuya109-2026-12-18@quietjapan.github.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270101
+SUMMARY:Full Throttle4 CAFE in SHIBUYA109 (HoneyWorks)
+DESCRIPTION:HoneyWorks의 밴드 「Full Throttle4」 콜라보 카페가 S
+ HIBUYA109 8층에서 열려요. 콜라보 메뉴와 굿즈가 있어요.\n
+ 공식: https://honeyworks.jp/news/11918/\n자세히: https://quietjapan.g
+ ithub.io/japan-events/i/tokyo-full-throttle4-cafe-shibuya109/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-full-throttle4-cafe-s
+ hibuya109/
+LOCATION:SHIBUYA109 시부야 8층
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-trickcal-curemaid-cafe-akihabara-2026-12-24@quietjapan.github.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270125
+SUMMARY:트릭컬 모찌모찌 볼살 대작전 × 큐어메이드 카페 (
+ 아키하바라)
+DESCRIPTION:한국 게임 『트릭컬 리바이브』 일본판 콜라보 
+ 카페예요(테이크아웃 전용). 첫 4일은 추첨 정리권으로 
+ 입장해요.\n공식: https://www.curemaid.jp/collab_cafe/trickcal2026/\n
+ 자세히: https://quietjapan.github.io/japan-events/i/tokyo-trickcal-cure
+ maid-cafe-akihabara/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-trickcal-curemaid-caf
+ e-akihabara/
+LOCATION:큐어메이드 카페 (오노덴 빌딩\, 아키하바라)
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-oni-no-hanayome-popup-shosen-2026-12-25@quietjapan.github.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270112
+SUMMARY:「오니의 신부(鬼の花嫁)」 POP UP SHOP (서천 북타워
+ ·서천 그란데)
+DESCRIPTION:「오니의 신부」 새 일러스트 굿즈 POP UP SHOP이 
+ 아키하바라 서천 북타워와 진보초 서천 그란데에서 열
+ 려요.\n공식: https://prtimes.jp/main/html/rd/p/000009363.000016756.htm
+ l\n자세히: https://quietjapan.github.io/japan-events/i/tokyo-oni-no-han
+ ayome-popup-shosen/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-oni-no-hanayome-popup
+ -shosen/
+LOCATION:서천 북타워 8층(아키하바라) / 서천 그란데 2층(진
+ 보초)
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-iidx-jubeat-popup-volks-akiba-2026-12-26@quietjapan.github.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270112
+SUMMARY:beatmania IIDX & jubeat POP UP SHOP (보크스 아키하바라)
+DESCRIPTION:코나미 리듬게임 『beatmania IIDX』·『jubeat』 POP U
+ P SHOP이 보크스 아키하바라에서 열려요.\n공식: https://even
+ t.amnibus.com/2dx-jubeat-volks/\n자세히: https://quietjapan.github.io/j
+ apan-events/i/tokyo-iidx-jubeat-popup-volks-akiba/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-iidx-jubeat-popup-vol
+ ks-akiba/
+LOCATION:보크스 아키하바라 호비 천국2 6층
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-kamen-rider-55th-aomi-coffee-collab-2027-01-07@quietjapan.github.
+ io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270201
+SUMMARY:가면라이더 55주년 × 아오미 커피(青海珈琲) 커피 
+ 콜라보 카페
+DESCRIPTION:가면라이더 55주년 기념 커피 콜라보예요. 도쿄 
+ 아오미 커피 7개 점포와 스위츠 파라다이스 테이크아웃 
+ 점포에서 열려요.\n공식: https://www.sweets-paradise.jp/collaborat
+ ion/kamen-rider/coffee\n자세히: https://quietjapan.github.io/japan-even
+ ts/i/tokyo-kamen-rider-55th-aomi-coffee-collab/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-kamen-rider-55th-aomi
+ -coffee-collab/
+LOCATION:아오미 커피 이케부쿠로·간다·이이다바시·구단
+ ·진보초점 (본점·TOC아리아케점은 1/29까지)
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-ragnarok3-popup-medicos-shinjuku-2701-2027-01-09@quietjapan.githu
+ b.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270121
+SUMMARY:종말의 발키리 Ⅲ POP UP SHOP (MEDICOS SHOP 신주쿠)
+DESCRIPTION:『종말의 발키리 Ⅲ』 POP UP SHOP이 메디코스 숍 
+ 신주쿠에서 열려요.\n공식: https://www.medicos-e.net/newsdetail/r
+ agnarok2/\n자세히: https://quietjapan.github.io/japan-events/i/tokyo-ra
+ gnarok3-popup-medicos-shinjuku-2701/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-ragnarok3-popup-medic
+ os-shinjuku-2701/
+LOCATION:MEDICOS SHOP 신주쿠 (신주쿠 마루이 아넥스 2층)
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-boukyaku-popup-medicos-shinjuku-2701-2027-01-15@quietjapan.github
+ .io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270128
+SUMMARY:망각 배터리 POP UP SHOP (MEDICOS SHOP 신주쿠)
+DESCRIPTION:『망각 배터리』 POP UP SHOP 도쿄 회장이에요. 메
+ 디코스 숍 신주쿠에서 열려요.\n공식: https://www.medicos-e.ne
+ t/newsdetail/boukyaku/\n자세히: https://quietjapan.github.io/japan-even
+ ts/i/tokyo-boukyaku-popup-medicos-shinjuku-2701/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-boukyaku-popup-medico
+ s-shinjuku-2701/
+LOCATION:MEDICOS SHOP 신주쿠 (신주쿠 마루이 아넥스 2층)
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-kamisama-kitsune-popup-medicos-shinjuku-2701-2027-01-21@quietjapa
+ n.github.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270204
+SUMMARY:신님 여우와 샐러리맨(かみさまキツネとサラリー
+ マン) POP UP SHOP (MEDICOS SHOP 신주쿠)
+DESCRIPTION:『かみさまキツネとサラリーマン』 POP UP SHOP이
+  메디코스 숍 신주쿠에서 열려요.\n공식: https://www.medicos-
+ e.net/newsdetail/kamisama_kitsune/\n자세히: https://quietjapan.github.i
+ o/japan-events/i/tokyo-kamisama-kitsune-popup-medicos-shinjuku-2701/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-kamisama-kitsune-popu
+ p-medicos-shinjuku-2701/
+LOCATION:MEDICOS SHOP 신주쿠 (신주쿠 마루이 아넥스 2층)
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-milkysubway-chugai-grace-cafe-shibuya-2027-01-07@quietjapan.githu
+ b.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270201
+SUMMARY:은하특급 밀키☆서브웨이 × Chugai Grace Cafe (시부야)
+DESCRIPTION:『은하특급 밀키☆서브웨이』 콜라보 카페 시
+ 부야 회장이에요. 선착 예약은 12/18 17시부터 받아요.\n공
+ 식: https://chugai-grace-cafe.jp/collaboration/milkysubway_shibuya/\n자
+ 세히: https://quietjapan.github.io/japan-events/i/tokyo-milkysubway-chug
+ ai-grace-cafe-shibuya/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-milkysubway-chugai-gr
+ ace-cafe-shibuya/
+LOCATION:Chugai Grace Cafe 시부야 (그랜드 도쿄 시부야 빌딩 6
+ 층)
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-hyakuemu-movie-popup-magnet-2701-2027-01-15@quietjapan.github.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270125
+SUMMARY:극장 애니 『100미터.(ひゃくえむ。)』 POP UP (MAGNET b
+ y SHIBUYA109)
+DESCRIPTION:극장 애니 『ひゃくえむ。』 POP UP이 MAGNET by SHIB
+ UYA109 5층에서 열려요.\n공식: https://prtimes.jp/main/html/rd/p/00
+ 0009332.000016756.html\n자세히: https://quietjapan.github.io/japan-even
+ ts/i/tokyo-hyakuemu-movie-popup-magnet-2701/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-hyakuemu-movie-popup-
+ magnet-2701/
+LOCATION:MAGNET by SHIBUYA109 5층 JOL Collab Store
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-mahoyaku-7th-tokubetsu-tenji-park-tower-hall-2027-01-29@quietjapa
+ n.github.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:마법사의 약속 7주년 특별 전시 「다섯 나라 기행(
+ 五カ国紀行)」 (신주쿠 파크 타워 홀)
+DESCRIPTION:『마법사의 약속』 7주년 특별 전시예요. 3일간
+ 만 열리고 날짜·시간 지정 입장권(1\,500엔)이 필요해요.\
+ n공식: https://mahoyaku.com/news/event20270129/\n자세히: https://quie
+ tjapan.github.io/japan-events/i/tokyo-mahoyaku-7th-tokubetsu-tenji-park-to
+ wer-hall/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-mahoyaku-7th-tokubets
+ u-tenji-park-tower-hall/
+LOCATION:신주쿠 파크 타워 홀
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-beyblade-x-popup-tokyo-anime-center-2701-2027-01-07@quietjapan.gi
+ thub.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270125
+SUMMARY:BEYBLADE X POP UP (도쿄 애니메 센터)
+DESCRIPTION:『BEYBLADE X』 POP UP이 시부야 도쿄 애니메 센터에
+ 서 열려요. 입장은 무료예요.\n공식: https://tokyoanimecenter.j
+ p/event/popup-beybladex2701/\n자세히: https://quietjapan.github.io/japa
+ n-events/i/tokyo-beyblade-x-popup-tokyo-anime-center-2701/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-beyblade-x-popup-toky
+ o-anime-center-2701/
+LOCATION:도쿄 애니메 센터 DNP PLAZA SHIBUYA (시부야 모디 2층)
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-gintama-raden-cafe-treevillage-2027-01-09@quietjapan.github.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270206
+SUMMARY:TV 애니 『은혼』 은의 나전 카페 in 트리비리지 (도
+ 쿄 솔라마치)
+DESCRIPTION:나전 장식 기모노 차림 새 일러스트의 『은혼』
+  카페가 트리비리지 도쿄점에서 열려요.\n공식: https://tre
+ e-village.jp/news/014501.html\n자세히: https://quietjapan.github.io/jap
+ an-events/i/tokyo-gintama-raden-cafe-treevillage/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-gintama-raden-cafe-tr
+ eevillage/
+LOCATION:트리비리지 도쿄점 (도쿄 솔라마치)
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-takagi-popup-tower-shinjuku-vol2-2027-01-08@quietjapan.github.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270118
+SUMMARY:『짓궂은 타카기 양』 POP UP SHOP in TOWER RECORDS vol.2 (
+ 신주쿠점)
+DESCRIPTION:『짓궂은 타카기 양』 POP UP SHOP 두 번째 회차가 
+ 타워레코드 신주쿠점에서 열려요.\n공식: https://event.amnib
+ us.com/takagi3-tower-vol2/\n자세히: https://quietjapan.github.io/japan-
+ events/i/tokyo-takagi-popup-tower-shinjuku-vol2/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-takagi-popup-tower-sh
+ injuku-vol2/
+LOCATION:타워레코드 신주쿠점
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-paradox-live-on-stage-popup-shinjuku-marui-annex-2027-01-09@quiet
+ japan.github.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270118
+SUMMARY:Paradox Live on Stage POP UP STORE (신주쿠 마루이 아넥스)
+DESCRIPTION:힙합 미디어믹스 『Paradox Live』 무대판 POP UP STOR
+ E예요.\n공식: https://www.0101.co.jp/005/event/detail.html?article_seq
+ =146375&article_type=sto\n자세히: https://quietjapan.github.io/japan-ev
+ ents/i/tokyo-paradox-live-on-stage-popup-shinjuku-marui-annex/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-paradox-live-on-stage
+ -popup-shinjuku-marui-annex/
+LOCATION:신주쿠 마루이 아넥스 2층 이벤트 스페이스
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-shuuen-no-virche-5th-shop-shinjuku-marui-annex-2027-01-22@quietja
+ pan.github.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270201
+SUMMARY:종원의 빌슈(終遠のヴィルシュ) 5주년 숍 (신주쿠 
+ 마루이 아넥스)
+DESCRIPTION:오토메 게임 『終遠のヴィルシュ』 5주년 기념 
+ 숍 신주쿠 회장이에요.\n공식: https://www.0101.co.jp/005/event/d
+ etail.html?article_seq=146257&article_type=sto\n자세히: https://quietja
+ pan.github.io/japan-events/i/tokyo-shuuen-no-virche-5th-shop-shinjuku-maru
+ i-annex/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-shuuen-no-virche-5th-
+ shop-shinjuku-marui-annex/
+LOCATION:신주쿠 마루이 아넥스 6층 칼렌다리움6
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-cypic-10th-exhibition-yurakucho-marui-2027-01-16@quietjapan.githu
+ b.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270208
+SUMMARY:Cypic 10th 전 (유라쿠초 마루이)
+DESCRIPTION:온라인 크리에이터 그룹 Cypic 결성 10주년 전시
+ 예요. 이플러스 일시 지정권(사전 성인 1\,600엔)이 필요
+ 해요.\n공식: https://www.0101.co.jp/086/event/detail.html?article_seq=
+ 146096&article_type=sto\n자세히: https://quietjapan.github.io/japan-eve
+ nts/i/tokyo-cypic-10th-exhibition-yurakucho-marui/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-cypic-10th-exhibition
+ -yurakucho-marui/
+LOCATION:유라쿠초 마루이 8층 SUKI PLACE1
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-golden-kamuy-valentine-popup-yurakucho-marui-2027-01-16@quietjapa
+ n.github.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270215
+SUMMARY:『골든 카무이』 VALENTINE COLLECTION 2027 POP UP STORE (유
+ 라쿠초 마루이)
+DESCRIPTION:『골든 카무이』 발렌타인 테마 POP UP STORE가 유
+ 라쿠초 마루이 7층에서 열려요.\n공식: https://www.0101.co.jp/
+ 086/event/detail.html?article_seq=146294&article_type=sto\n자세히: http
+ s://quietjapan.github.io/japan-events/i/tokyo-golden-kamuy-valentine-popup
+ -yurakucho-marui/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-golden-kamuy-valentin
+ e-popup-yurakucho-marui/
+LOCATION:유라쿠초 마루이 7층 이벤트 스페이스
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-kusuriya-movie-popup-shinjuku-marui-annex-2026-12-25@quietjapan.g
+ ithub.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270111
+SUMMARY:극장판 약사의 혼잣말 「망비의 비보」 POP UP SHOP (
+ 신주쿠 마루이 아넥스)
+DESCRIPTION:극장판 『약사의 혼잣말』 POP UP SHOP 도쿄 회장
+ 이에요. 난바(2월)·하카타(3월)로 순회해요.\n공식: https:/
+ /www.0101.co.jp/005/event/detail.html?article_seq=145561&article_type=sto\
+ n자세히: https://quietjapan.github.io/japan-events/i/tokyo-kusuriya-mov
+ ie-popup-shinjuku-marui-annex/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-kusuriya-movie-popup-
+ shinjuku-marui-annex/
+LOCATION:신주쿠 마루이 아넥스 3층 칼렌다리움4
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-nijigasaki-aquacity-odaiba-tokimeki-fes-2027-01-22@quietjapan.git
+ hub.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270401
+SUMMARY:아쿠아시티 오다이바 × 러브라이브! 니지가사키 
+ 학원 스쿨 아이돌 동호회 TOKIMEKI 페스 ~천공에서 온 초대
+ 장~
+DESCRIPTION:아쿠아시티 오다이바와 『러브라이브! 니지가
+ 사키』의 콜라보 이벤트예요. 1/22부터 3/31까지 열려요.\n
+ 공식: https://www.lovelive-anime.jp/news/01_6928.html\n자세히: https:
+ //quietjapan.github.io/japan-events/i/tokyo-nijigasaki-aquacity-odaiba-tok
+ imeki-fes/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-nijigasaki-aquacity-o
+ daiba-tokimeki-fes/
+LOCATION:아쿠아시티 오다이바
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-bintroll-collabo-paradise-ginza-2027-01-23@quietjapan.github.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270219
+SUMMARY:BinTRoLL × 스위츠 파라다이스 콜라보 카페 (COLLABO PAR
+ ADISE 긴자점)
+DESCRIPTION:BinTRoLL 콜라보 카페 도쿄 회장(COLLABO PARADISE 긴자
+ 점)이에요.\n공식: https://www.sweets-paradise.jp/collaboration/bintr
+ oll\n자세히: https://quietjapan.github.io/japan-events/i/tokyo-bintroll
+ -collabo-paradise-ginza/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-bintroll-collabo-para
+ dise-ginza/
+LOCATION:COLLABO PARADISE 긴자점
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-heroaca-yomiuriland-2701-2027-01-08@quietjapan.github.io
+DTSTAMP:20261217T013536Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270301
+SUMMARY:나의 히어로 아카데미아 in 요미우리랜드
+DESCRIPTION:요미우리랜드에서 열리는 『나의 히어로 아카
+ 데미아』 콜라보 이벤트예요. 첫 4일(1/8~1/11)은 사전 추
+ 첨으로 입장을 제한해요.\n공식: https://event.amnibus.com/heroa
+ ca-yomiuriland/\n자세히: https://quietjapan.github.io/japan-events/i/to
+ kyo-heroaca-yomiuriland-2701/
+URL:https://quietjapan.github.io/japan-events/i/tokyo-heroaca-yomiuriland-2
+ 701/
+LOCATION:요미우리랜드
 END:VEVENT
 END:VCALENDAR
