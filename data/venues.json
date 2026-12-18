@@ -1724,6 +1724,91 @@
       "lat": 34.668633,
       "lon": 135.502213,
       "source": "https://shibuyatsutaya.tsite.jp/article/2977.html (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "Tokyo Anime Terminal",
+        "TAT (Tokyo Anime Terminal)",
+        "TAT 하라주쿠",
+        "ルポンテビル"
+      ],
+      "address": "東京都渋谷区神宮前1-14-2 ルポンテビル",
+      "lat": 35.671341,
+      "lon": 139.703308,
+      "source": "https://x.com/TAT_harajuku/status/2133502512275804531 (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "세계堂新宿本店",
+        "세카이도 신주쿠 본점",
+        "世界堂新宿本店"
+      ],
+      "address": "東京都新宿区新宿3-1-1",
+      "lat": 35.689674,
+      "lon": 139.706268,
+      "source": "https://www.sekaido.co.jp/store/77 (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "Annex Aoyama",
+        "PASONA SQUARE",
+        "아넥스 아오야마"
+      ],
+      "address": "東京都港区南青山3-1-30",
+      "lat": 35.668217,
+      "lon": 139.715881,
+      "source": "https://nijigennomori.com/2026/12/16/dqisland-1317/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "丸〆",
+        "마루지메"
+      ],
+      "address": "東京都台東区浅草2-7-13",
+      "lat": 35.714573,
+      "lon": 139.794113,
+      "source": "https://p-m-c.jp/shiriagari_oyaji/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "アニメイト吉祥寺パルコ",
+        "애니메이트 기치조지 파르코"
+      ],
+      "address": "東京都武蔵野市吉祥寺本町1-5-1 吉祥寺PARCO 7F",
+      "lat": 35.70348,
+      "lon": 139.578171,
+      "source": "https://www.animate.co.jp/shop/kichijoji/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "SOOTANG HOBBY OMOTESANDO",
+        "SOOTANG HOBBY 오모테산도",
+        "スータンホビー"
+      ],
+      "address": "東京都渋谷区神宮前4-26-12",
+      "lat": 35.66851,
+      "lon": 139.707291,
+      "source": "https://bushiroad-creative.com/topics/108124/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "FavoteriA 池袋2号館",
+        "FavoteriA 이케부쿠로 2호관"
+      ],
+      "address": "東京都豊島区東池袋1-14-12",
+      "lat": 35.730541,
+      "lon": 139.715179,
+      "source": "https://favoteria.com/about (池袋2号館·3号館 공통 주소, GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "FavoteriA なんばWEST",
+        "FavoteriA 난바 WEST"
+      ],
+      "address": "大阪府大阪市中央区難波1-2-3",
+      "lat": 34.66777,
+      "lon": 135.503067,
+      "source": "https://favoteria.com/about (なんばWEST·EAST 공통 주소, GSI 주소검색)"
     }
   ]
 }
