@@ -22108,142 +22108,6 @@
       "checked_date": "2026-11-22",
       "verified_at": "2026-11-22",
       "source_tier": "official",
-      "added": "2026-11-22",
-      "lead_source": "다른 캘린더(collabo-cafe.com) 대조 → 공식 확인",
-      "id": "tokyo-jjk-phanpara-3rd-onlyshop-ikebukuro",
-      "title_ko": "주술회전 팬텀 퍼레이드 환영야행본포 3주년 POP UP STORE (이케부쿠로)",
-      "title_ja": "呪術廻戦 ファントムパレード 幻影夜行本舗 3rd anniversary POP UP STORE",
-      "category": "팝업스토어",
-      "area": "도쿄",
-      "region": "tokyo",
-      "venue": "애니메이트 이케부쿠로 본점 5F 새틀라이트 스페이스",
-      "start": "2026-12-26",
-      "end": "2027-01-11",
-      "reservation": "추첨 (12/26·27만)",
-      "price": "",
-      "official_url": "https://www.animate.co.jp/onlyshop/50626/",
-      "notes": "12/26·27은 LINE 앱 「mogily」 사전 추첨 입장 (신청 11/16 15:00~11/30 23:59, 결과 12/10 15:00경). 그 외 날짜 자유 입장 안내는 매장 X에서 공지",
-      "map_query": "アニメイト池袋本店",
-      "lat": 35.7311,
-      "lon": 139.7166,
-      "summary_ko": "모바일 게임 「주술회전 팬텀 퍼레이드」 출시 3주년 기념 온리숍 「환영야행본포」예요. 12/26·27은 LINE 「mogily」 사전 추첨 입장권이 필요해요.",
-      "thumbnail": "https://www.animate.co.jp/assets/uploads/2026/11/1792730040-536cfc9851746defd176e42494927165-1920x1355.jpg",
-      "source_url": "https://www.animate.co.jp/onlyshop/50626/",
-      "summary_source": "https://www.animate.co.jp/onlyshop/50626/",
-      "thumbnail_source": "https://www.animate.co.jp/onlyshop/50626/",
-      "evidence": [
-        {
-          "url": "https://www.animate.co.jp/onlyshop/50626/",
-          "tier": "official",
-          "quote": "対象店舗・開催期間 アニメイト池袋本店5Fサテライトスペース・アニメイト大阪日本橋店オンリーショップスペース 2026年12月26日(土)～2027年1月11日(月)",
-          "checked": "2026-11-22"
-        }
-      ],
-      "gallery": [
-        {
-          "group": "굿즈·특전 안내 (공식)",
-          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1792731365-35c8aa5e15ef2170ab689b4f94e98b50-1920x1355.jpg",
-          "caption_ko": "안내 이미지 1",
-          "source": "https://www.animate.co.jp/onlyshop/50626/",
-          "img_fb": "gfb/b869e3c85e6e59a5.webp",
-          "img_local": "img/b869e3c85e6e59a5.webp"
-        },
-        {
-          "group": "굿즈·특전 안내 (공식)",
-          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1794373999-1e169be2075a36cc73f42e35a014d03a-1920x2720.jpg",
-          "caption_ko": "안내 이미지 2",
-          "source": "https://www.animate.co.jp/onlyshop/50626/",
-          "img_fb": "gfb/bf8d214af8fcf006.webp",
-          "img_local": "img/bf8d214af8fcf006.webp"
-        },
-        {
-          "group": "굿즈·특전 안내 (공식)",
-          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1792736220-c28c8e3772898ae6cafa01710557e42a-1920x2720.jpg",
-          "caption_ko": "안내 이미지 3",
-          "source": "https://www.animate.co.jp/onlyshop/50626/",
-          "img_fb": "gfb/baded4d248a70433.webp",
-          "img_local": "img/baded4d248a70433.webp"
-        }
-      ],
-      "gallery_source": "https://www.animate.co.jp/onlyshop/50626/",
-      "gallery_note": "이미지는 공식 사이트 이미지(실제와 다를 수 있음)",
-      "thumb_small": "thumbs/90f98685e2e62bc2.webp",
-      "image_fb": "gfb/90f98685e2e62bc2.webp",
-      "image_local": "img/90f98685e2e62bc2.webp",
-      "title_ko_source": "한국 정식 서비스명"
-    },
-    {
-      "checked_date": "2026-11-22",
-      "verified_at": "2026-11-22",
-      "source_tier": "official",
-      "added": "2026-11-22",
-      "lead_source": "다른 캘린더(collabo-cafe.com) 대조 → 공식 확인",
-      "id": "osaka-jjk-phanpara-3rd-onlyshop-nipponbashi",
-      "title_ko": "주술회전 팬텀 퍼레이드 환영야행본포 3주년 POP UP STORE (오사카 닛폰바시)",
-      "title_ja": "呪術廻戦 ファントムパレード 幻影夜行本舗 3rd anniversary POP UP STORE",
-      "category": "팝업스토어",
-      "area": "오사카",
-      "region": "osaka",
-      "venue": "애니메이트 오사카 닛폰바시점 온리숍 스페이스",
-      "start": "2026-12-26",
-      "end": "2027-01-11",
-      "reservation": "추첨 (12/26·27만)",
-      "price": "",
-      "official_url": "https://www.animate.co.jp/onlyshop/50626/",
-      "notes": "12/26·27은 LINE 앱 「mogily」 사전 추첨 입장 (신청 11/16 15:00~11/30 23:59, 결과 12/10 15:00경). 그 외 날짜 자유 입장 안내는 매장 X에서 공지",
-      "map_query": "大阪府大阪市浪速区日本橋西1-1-3",
-      "summary_ko": "모바일 게임 「주술회전 팬텀 퍼레이드」 출시 3주년 기념 온리숍 「환영야행본포」예요. 12/26·27은 LINE 「mogily」 사전 추첨 입장권이 필요해요.",
-      "thumbnail": "https://www.animate.co.jp/assets/uploads/2026/11/1792730040-536cfc9851746defd176e42494927165-1920x1355.jpg",
-      "source_url": "https://www.animate.co.jp/onlyshop/50626/",
-      "summary_source": "https://www.animate.co.jp/onlyshop/50626/",
-      "thumbnail_source": "https://www.animate.co.jp/onlyshop/50626/",
-      "evidence": [
-        {
-          "url": "https://www.animate.co.jp/onlyshop/50626/",
-          "tier": "official",
-          "quote": "対象店舗・開催期間 アニメイト池袋本店5Fサテライトスペース・アニメイト大阪日本橋店オンリーショップスペース 2026年12月26日(土)～2027年1月11日(月)",
-          "checked": "2026-11-22"
-        }
-      ],
-      "gallery": [
-        {
-          "group": "굿즈·특전 안내 (공식)",
-          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1792731365-35c8aa5e15ef2170ab689b4f94e98b50-1920x1355.jpg",
-          "caption_ko": "안내 이미지 1",
-          "source": "https://www.animate.co.jp/onlyshop/50626/",
-          "img_fb": "gfb/b869e3c85e6e59a5.webp",
-          "img_local": "img/b869e3c85e6e59a5.webp"
-        },
-        {
-          "group": "굿즈·특전 안내 (공식)",
-          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1794373999-1e169be2075a36cc73f42e35a014d03a-1920x2720.jpg",
-          "caption_ko": "안내 이미지 2",
-          "source": "https://www.animate.co.jp/onlyshop/50626/",
-          "img_fb": "gfb/bf8d214af8fcf006.webp",
-          "img_local": "img/bf8d214af8fcf006.webp"
-        },
-        {
-          "group": "굿즈·특전 안내 (공식)",
-          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1792736220-c28c8e3772898ae6cafa01710557e42a-1920x2720.jpg",
-          "caption_ko": "안내 이미지 3",
-          "source": "https://www.animate.co.jp/onlyshop/50626/",
-          "img_fb": "gfb/baded4d248a70433.webp",
-          "img_local": "img/baded4d248a70433.webp"
-        }
-      ],
-      "gallery_source": "https://www.animate.co.jp/onlyshop/50626/",
-      "gallery_note": "이미지는 공식 사이트 이미지(실제와 다를 수 있음)",
-      "lat": 34.6605,
-      "lon": 135.5047,
-      "thumb_small": "thumbs/90f98685e2e62bc2.webp",
-      "image_fb": "gfb/90f98685e2e62bc2.webp",
-      "image_local": "img/90f98685e2e62bc2.webp",
-      "title_ko_source": "한국 정식 서비스명"
-    },
-    {
-      "checked_date": "2026-11-22",
-      "verified_at": "2026-11-22",
-      "source_tier": "official",
       "translation_check": true,
       "added": "2026-11-22",
       "lead_source": "다른 캘린더(collabo-cafe.com) 대조 → 공식 확인",
@@ -22532,126 +22396,6 @@
       "thumb_small": "thumbs/876db17c769db3db.webp",
       "image_fb": "gfb/876db17c769db3db.webp",
       "image_local": "img/876db17c769db3db.webp"
-    },
-    {
-      "checked_date": "2026-11-22",
-      "verified_at": "2026-11-22",
-      "source_tier": "official",
-      "translation_check": true,
-      "added": "2026-11-22",
-      "lead_source": "다른 캘린더(collabo-cafe.com) 대조 → 공식 확인",
-      "id": "tokyo-garupan-retropop-cafe-share-harakado",
-      "title_ko": "걸즈 앤 판처 레트로 팝 카페 at 샤레 CAFE (하라카도점)",
-      "title_ja": "『ガールズ＆パンツァー もっとらぶらぶ作戦です！』レトロポップカフェ at 洒落CAFE",
-      "category": "콜라보카페",
-      "area": "도쿄",
-      "region": "tokyo",
-      "venue": "샤레 CAFE 하라카도점 (도큐 플라자 하라주쿠 하라카도 6층)",
-      "start": "2026-12-11",
-      "end": "2026-12-20",
-      "reservation": "선택 (선착 예약제, 당일 빈자리 시 입장)",
-      "price": "예약 시 드링크 1품(세금 포함 1,320엔) 교환",
-      "official_url": "https://shop.anique.jp/blogs/news/garupan",
-      "notes": "11:00~23:00 (콜라보 메뉴 L.O. 22:00). 푸드코트 방식 매장. 선착 예약 11/20 18:00~방문 당일 10:00 (LivePocket). 굿즈 3,300엔(세금 포함)마다 브로마이드 1장 (랜덤, 전 6종)",
-      "map_query": "東京都渋谷区神宮前6-31-21 東急プラザ原宿ハラカド6F",
-      "lat": 35.66852,
-      "lon": 139.70497,
-      "summary_ko": "『걸즈 앤 판처 더욱더 러브러브 작전입니다!』 「레트로 팝」 테마 콜라보 카페예요. 메뉴 1품 주문마다 오리지널 코스터(전 12종)를 랜덤으로 줘요.",
-      "thumbnail": "https://shop.anique.jp/cdn/shop/articles/GUPretro__KV_1600x.png?v=1792378819",
-      "source_url": "https://shop.anique.jp/blogs/news/garupan",
-      "summary_source": "https://shop.anique.jp/blogs/news/garupan",
-      "thumbnail_source": "https://shop.anique.jp/blogs/news/garupan",
-      "evidence": [
-        {
-          "url": "https://shop.anique.jp/blogs/news/garupan",
-          "tier": "official",
-          "quote": "【東京】 開催店舗 洒落CAFE ハラカド店 期間 2026年12月11日（金）〜12月20日（日） 11:00～23:00（コラボメニュー L.O. 22:00） 場所 東京都渋谷区神宮前6丁目31-21原宿スクエア内 東急プラザ原宿ハラカド6F",
-          "checked": "2026-11-22"
-        }
-      ],
-      "gallery": [
-        {
-          "group": "메뉴·굿즈 (공식)",
-          "img": "https://prcdn.freetls.fastly.net/release_image/48489/395/48489-395-012655470c80fdd440a26e6b4aa89bc5-1276x1790.png",
-          "caption_ko": "메뉴 안내 1",
-          "source": "https://shop.anique.jp/blogs/news/garupan",
-          "img_fb": "gfb/7aa93ca6c00ee576.webp",
-          "img_local": "img/7aa93ca6c00ee576.webp"
-        },
-        {
-          "group": "메뉴·굿즈 (공식)",
-          "img": "https://prcdn.freetls.fastly.net/release_image/48489/395/48489-395-0b65b1beccbfe7b2e4688962e9099a03-1276x1790.png",
-          "caption_ko": "메뉴 안내 2",
-          "source": "https://shop.anique.jp/blogs/news/garupan",
-          "img_fb": "gfb/89d696fe8d42c9a6.webp",
-          "img_local": "img/89d696fe8d42c9a6.webp"
-        }
-      ],
-      "gallery_source": "https://shop.anique.jp/blogs/news/garupan",
-      "gallery_note": "이미지는 공식 사이트 이미지(실제와 다를 수 있음)",
-      "thumb_small": "thumbs/897fdf005c74566d.webp",
-      "image_fb": "gfb/897fdf005c74566d.webp",
-      "image_local": "img/897fdf005c74566d.webp"
-    },
-    {
-      "checked_date": "2026-11-22",
-      "verified_at": "2026-11-22",
-      "source_tier": "official",
-      "translation_check": true,
-      "added": "2026-11-22",
-      "lead_source": "다른 캘린더(collabo-cafe.com) 대조 → 공식 확인",
-      "id": "osaka-garupan-retropop-cafe-share-bigstep",
-      "title_ko": "걸즈 앤 판처 레트로 팝 카페 at 샤레 CAFE (신사이바시 BIGSTEP점)",
-      "title_ja": "『ガールズ＆パンツァー もっとらぶらぶ作戦です！』レトロポップカフェ at 洒落CAFE",
-      "category": "콜라보카페",
-      "area": "오사카",
-      "region": "osaka",
-      "venue": "샤레 CAFE 신사이바시 BIGSTEP점 (빅스텝 3층)",
-      "start": "2026-12-20",
-      "end": "2026-12-27",
-      "reservation": "선택 (선착 예약제, 당일 빈자리 시 입장)",
-      "price": "예약 시 드링크 1품(세금 포함 1,320엔) 교환",
-      "official_url": "https://shop.anique.jp/blogs/news/garupan",
-      "notes": "11:00~22:00 (콜라보 메뉴 L.O. 21:00). 선착 예약 11/20 18:00~방문 당일 10:00 (LivePocket). 굿즈 3,300엔(세금 포함)마다 브로마이드 1장 (랜덤, 전 6종)",
-      "map_query": "大阪府大阪市中央区西心斎橋1-6-14 心斎橋ビッグステップ 3F",
-      "lat": 34.67197,
-      "lon": 135.49872,
-      "summary_ko": "『걸즈 앤 판처 더욱더 러브러브 작전입니다!』 「레트로 팝」 테마 콜라보 카페예요. 메뉴 1품 주문마다 오리지널 코스터(전 12종)를 랜덤으로 줘요.",
-      "thumbnail": "https://shop.anique.jp/cdn/shop/articles/GUPretro__KV_1600x.png?v=1792378819",
-      "source_url": "https://shop.anique.jp/blogs/news/garupan",
-      "summary_source": "https://shop.anique.jp/blogs/news/garupan",
-      "thumbnail_source": "https://shop.anique.jp/blogs/news/garupan",
-      "evidence": [
-        {
-          "url": "https://shop.anique.jp/blogs/news/garupan",
-          "tier": "official",
-          "quote": "【大阪】 開催店舗 洒落CAFE 心斎橋BIGSTEP店 期間 2026年12月20日（日）〜12月27日（日） 11:00～22:00（コラボメニュー L.O. 21:00） 場所 大阪府大阪市中央区西心斎橋 1-6-14 心斎橋ビッグステップ 3F",
-          "checked": "2026-11-22"
-        }
-      ],
-      "gallery": [
-        {
-          "group": "메뉴·굿즈 (공식)",
-          "img": "https://prcdn.freetls.fastly.net/release_image/48489/395/48489-395-012655470c80fdd440a26e6b4aa89bc5-1276x1790.png",
-          "caption_ko": "메뉴 안내 1",
-          "source": "https://shop.anique.jp/blogs/news/garupan",
-          "img_fb": "gfb/7aa93ca6c00ee576.webp",
-          "img_local": "img/7aa93ca6c00ee576.webp"
-        },
-        {
-          "group": "메뉴·굿즈 (공식)",
-          "img": "https://prcdn.freetls.fastly.net/release_image/48489/395/48489-395-0b65b1beccbfe7b2e4688962e9099a03-1276x1790.png",
-          "caption_ko": "메뉴 안내 2",
-          "source": "https://shop.anique.jp/blogs/news/garupan",
-          "img_fb": "gfb/89d696fe8d42c9a6.webp",
-          "img_local": "img/89d696fe8d42c9a6.webp"
-        }
-      ],
-      "gallery_source": "https://shop.anique.jp/blogs/news/garupan",
-      "gallery_note": "이미지는 공식 사이트 이미지(실제와 다를 수 있음)",
-      "thumb_small": "thumbs/897fdf005c74566d.webp",
-      "image_fb": "gfb/897fdf005c74566d.webp",
-      "image_local": "img/897fdf005c74566d.webp"
     },
     {
       "checked_date": "2026-11-22",
@@ -25030,198 +24774,6 @@
       "lon": 139.763657,
       "thumb_small": "thumbs/3f975efb4929cd22.webp",
       "image_local": "img/3f975efb4929cd22.webp"
-    },
-    {
-      "checked_date": "2026-11-26",
-      "verified_at": "2026-11-26",
-      "source_tier": "official",
-      "added": "2026-11-26",
-      "lead_source": "캘린더 대조(collabo-cafe.com) 후 공식 확인",
-      "id": "tokyo-utapri-shinelive-gratte",
-      "title_ko": "노래의☆왕자님♪ Shining Live (Switch) 발매 기념 그라테 (애니메이트 이케부쿠로 본점 외 도쿄)",
-      "area": "도쿄",
-      "region": "tokyo",
-      "venue": "애니메이트 그라테 이케부쿠로 본점 외 (아키하바라 ANNEX·애니메이트 거리점·시부야·기치조지 파르코)",
-      "notes": "라테·쿠키: 이케부쿠로 본점·아키하바라 ANNEX / 라테·쿠키·아이스: 애니메이트 거리점·시부야·기치조지 파르코. 혼잡 시 정리권·구매 수 제한 가능. 연말연시 영업은 각 매장 안내 확인",
-      "map_query": "東京都豊島区東池袋1-20-7 アニメイト池袋本店",
-      "series": "utapri-shinelive-gratte-2026",
-      "title_ja": "「うたの☆プリンスさまっ♪ Shining Live for Nintendo Switch」発売記念グラッテ",
-      "category": "콜라보카페",
-      "start": "2026-12-17",
-      "end": "2027-01-24",
-      "reservation": "불필요",
-      "price": "유상 특전 아크릴 코스터 +650엔 (메뉴 1점당)",
-      "official_url": "https://www.animate.co.jp/gratte/47913/",
-      "source_url": "https://www.animate.co.jp/gratte/47913/",
-      "summary_ko": "『노래의☆왕자님♪ Shining Live』 Switch판 발매 기념 애니메이트 그라테예요. 라테·아이싱 쿠키(일부 점포 아이스)와 고를 수 있는 아크릴 코스터 특전(22종)이 나와요.",
-      "summary_source": "https://www.animate.co.jp/gratte/47913/",
-      "thumbnail": "https://www.animate.co.jp/assets/uploads/2027/08/1787797298-f3fb97b7accbc64851ff5854457281da-1920x1356.jpg",
-      "thumbnail_source": "https://www.animate.co.jp/gratte/47913/",
-      "copyright": "(C)SAOTOME GAKUEN Illust.KLabGames",
-      "gallery": [
-        {
-          "group": "메뉴·특전 (공식 이미지)",
-          "img": "https://www.animate.co.jp/assets/uploads/2027/08/1787797314-382ea5aa8a9768bb6f81ccd5e2e3f2ba-1920x1356.jpg",
-          "caption_ko": "메뉴 안내 이미지",
-          "source": "https://www.animate.co.jp/gratte/47913/",
-          "img_fb": "gfb/4041f1f7140d111f.webp",
-          "img_local": "img/4041f1f7140d111f.webp"
-        },
-        {
-          "group": "메뉴·특전 (공식 이미지)",
-          "img": "https://www.animate.co.jp/assets/uploads/2027/08/1787797293-b6dc3797b71a497c8441202ea20f42fc.jpg",
-          "caption_ko": "유상 특전 고를 수 있는 아크릴 코스터 (22종)",
-          "caption_ja": "有償特典：選べるアクリルコースター（22種）",
-          "price": "메뉴 1점당 +650엔 (세금 포함)",
-          "source": "https://www.animate.co.jp/gratte/47913/",
-          "img_fb": "gfb/acbf8bd5457a9b73.webp",
-          "img_local": "img/acbf8bd5457a9b73.webp"
-        }
-      ],
-      "gallery_source": "https://www.animate.co.jp/gratte/47913/",
-      "gallery_note": "이미지는 애니메이트 공식 사이트 이미지(실제와 다를 수 있음)",
-      "evidence": [
-        {
-          "url": "https://www.animate.co.jp/gratte/47913/",
-          "tier": "official",
-          "quote": "概要 開催期間 2026年12月17日（木） ～2027年1月24日（日） ラテ・クッキー 販売店舗 アニメイトグラッテ池袋本店・秋葉原ANNEX・横浜ビブレ・名古屋・大阪日本橋・岡山 ラテ・クッキー・アイス 販売店舗 アニメイトグラッテアニメイト通り店・渋谷・吉祥寺パルコ・仙台・梅田・ラシック福岡天神",
-          "checked": "2026-11-26"
-        }
-      ],
-      "title_ko_source": "한국 방영 제목 (애니맥스 코리아)",
-      "lat": 35.7303,
-      "lon": 139.7152,
-      "thumb_small": "thumbs/ee7d4a4ee68cfda7.webp",
-      "image_fb": "gfb/ee7d4a4ee68cfda7.webp",
-      "image_local": "img/ee7d4a4ee68cfda7.webp"
-    },
-    {
-      "checked_date": "2026-11-26",
-      "verified_at": "2026-11-26",
-      "source_tier": "official",
-      "added": "2026-11-26",
-      "lead_source": "캘린더 대조(collabo-cafe.com) 후 공식 확인",
-      "id": "osaka-utapri-shinelive-gratte",
-      "title_ko": "노래의☆왕자님♪ Shining Live (Switch) 발매 기념 그라테 (애니메이트 우메다·오사카 닛폰바시)",
-      "area": "오사카",
-      "region": "osaka",
-      "venue": "애니메이트 우메다 (라테·쿠키·아이스) · 애니메이트 오사카 닛폰바시 (라테·쿠키)",
-      "notes": "혼잡 시 정리권·구매 수 제한 가능. 연말연시 영업은 각 매장 안내 확인",
-      "map_query": "大阪府大阪市北区茶屋町10-12 NU茶屋町3階 アニメイト梅田",
-      "series": "utapri-shinelive-gratte-2026",
-      "title_ja": "「うたの☆プリンスさまっ♪ Shining Live for Nintendo Switch」発売記念グラッテ",
-      "category": "콜라보카페",
-      "start": "2026-12-17",
-      "end": "2027-01-24",
-      "reservation": "불필요",
-      "price": "유상 특전 아크릴 코스터 +650엔 (메뉴 1점당)",
-      "official_url": "https://www.animate.co.jp/gratte/47913/",
-      "source_url": "https://www.animate.co.jp/gratte/47913/",
-      "summary_ko": "『노래의☆왕자님♪ Shining Live』 Switch판 발매 기념 애니메이트 그라테예요. 라테·아이싱 쿠키(일부 점포 아이스)와 고를 수 있는 아크릴 코스터 특전(22종)이 나와요.",
-      "summary_source": "https://www.animate.co.jp/gratte/47913/",
-      "thumbnail": "https://www.animate.co.jp/assets/uploads/2027/08/1787797298-f3fb97b7accbc64851ff5854457281da-1920x1356.jpg",
-      "thumbnail_source": "https://www.animate.co.jp/gratte/47913/",
-      "copyright": "(C)SAOTOME GAKUEN Illust.KLabGames",
-      "gallery": [
-        {
-          "group": "메뉴·특전 (공식 이미지)",
-          "img": "https://www.animate.co.jp/assets/uploads/2027/08/1787797314-382ea5aa8a9768bb6f81ccd5e2e3f2ba-1920x1356.jpg",
-          "caption_ko": "메뉴 안내 이미지",
-          "source": "https://www.animate.co.jp/gratte/47913/",
-          "img_fb": "gfb/4041f1f7140d111f.webp",
-          "img_local": "img/4041f1f7140d111f.webp"
-        },
-        {
-          "group": "메뉴·특전 (공식 이미지)",
-          "img": "https://www.animate.co.jp/assets/uploads/2027/08/1787797293-b6dc3797b71a497c8441202ea20f42fc.jpg",
-          "caption_ko": "유상 특전 고를 수 있는 아크릴 코스터 (22종)",
-          "caption_ja": "有償特典：選べるアクリルコースター（22種）",
-          "price": "메뉴 1점당 +650엔 (세금 포함)",
-          "source": "https://www.animate.co.jp/gratte/47913/",
-          "img_fb": "gfb/acbf8bd5457a9b73.webp",
-          "img_local": "img/acbf8bd5457a9b73.webp"
-        }
-      ],
-      "gallery_source": "https://www.animate.co.jp/gratte/47913/",
-      "gallery_note": "이미지는 애니메이트 공식 사이트 이미지(실제와 다를 수 있음)",
-      "evidence": [
-        {
-          "url": "https://www.animate.co.jp/gratte/47913/",
-          "tier": "official",
-          "quote": "概要 開催期間 2026年12月17日（木） ～2027年1月24日（日） ラテ・クッキー 販売店舗 アニメイトグラッテ池袋本店・秋葉原ANNEX・横浜ビブレ・名古屋・大阪日本橋・岡山 ラテ・クッキー・アイス 販売店舗 アニメイトグラッテアニメイト通り店・渋谷・吉祥寺パルコ・仙台・梅田・ラシック福岡天神",
-          "checked": "2026-11-26"
-        }
-      ],
-      "title_ko_source": "한국 방영 제목 (애니맥스 코리아)",
-      "lat": 34.6605,
-      "lon": 135.5047,
-      "thumb_small": "thumbs/ee7d4a4ee68cfda7.webp",
-      "image_fb": "gfb/ee7d4a4ee68cfda7.webp",
-      "image_local": "img/ee7d4a4ee68cfda7.webp"
-    },
-    {
-      "checked_date": "2026-11-26",
-      "verified_at": "2026-11-26",
-      "source_tier": "official",
-      "added": "2026-11-26",
-      "lead_source": "캘린더 대조(collabo-cafe.com) 후 공식 확인",
-      "id": "fukuoka-utapri-shinelive-gratte",
-      "title_ko": "노래의☆왕자님♪ Shining Live (Switch) 발매 기념 그라테 (애니메이트 라식 후쿠오카 텐진)",
-      "area": "후쿠오카",
-      "region": "fukuoka",
-      "venue": "애니메이트 라식 후쿠오카 텐진 (라테·쿠키·아이스)",
-      "notes": "혼잡 시 정리권·구매 수 제한 가능. 연말연시 영업은 매장 안내 확인",
-      "map_query": "福岡県福岡市中央区天神2-1-1 ラシック福岡天神8階",
-      "series": "utapri-shinelive-gratte-2026",
-      "title_ja": "「うたの☆プリンスさまっ♪ Shining Live for Nintendo Switch」発売記念グラッテ",
-      "category": "콜라보카페",
-      "start": "2026-12-17",
-      "end": "2027-01-24",
-      "reservation": "불필요",
-      "price": "유상 특전 아크릴 코스터 +650엔 (메뉴 1점당)",
-      "official_url": "https://www.animate.co.jp/gratte/47913/",
-      "source_url": "https://www.animate.co.jp/gratte/47913/",
-      "summary_ko": "『노래의☆왕자님♪ Shining Live』 Switch판 발매 기념 애니메이트 그라테예요. 라테·아이싱 쿠키(일부 점포 아이스)와 고를 수 있는 아크릴 코스터 특전(22종)이 나와요.",
-      "summary_source": "https://www.animate.co.jp/gratte/47913/",
-      "thumbnail": "https://www.animate.co.jp/assets/uploads/2027/08/1787797298-f3fb97b7accbc64851ff5854457281da-1920x1356.jpg",
-      "thumbnail_source": "https://www.animate.co.jp/gratte/47913/",
-      "copyright": "(C)SAOTOME GAKUEN Illust.KLabGames",
-      "gallery": [
-        {
-          "group": "메뉴·특전 (공식 이미지)",
-          "img": "https://www.animate.co.jp/assets/uploads/2027/08/1787797314-382ea5aa8a9768bb6f81ccd5e2e3f2ba-1920x1356.jpg",
-          "caption_ko": "메뉴 안내 이미지",
-          "source": "https://www.animate.co.jp/gratte/47913/",
-          "img_fb": "gfb/4041f1f7140d111f.webp",
-          "img_local": "img/4041f1f7140d111f.webp"
-        },
-        {
-          "group": "메뉴·특전 (공식 이미지)",
-          "img": "https://www.animate.co.jp/assets/uploads/2027/08/1787797293-b6dc3797b71a497c8441202ea20f42fc.jpg",
-          "caption_ko": "유상 특전 고를 수 있는 아크릴 코스터 (22종)",
-          "caption_ja": "有償特典：選べるアクリルコースター（22種）",
-          "price": "메뉴 1점당 +650엔 (세금 포함)",
-          "source": "https://www.animate.co.jp/gratte/47913/",
-          "img_fb": "gfb/acbf8bd5457a9b73.webp",
-          "img_local": "img/acbf8bd5457a9b73.webp"
-        }
-      ],
-      "gallery_source": "https://www.animate.co.jp/gratte/47913/",
-      "gallery_note": "이미지는 애니메이트 공식 사이트 이미지(실제와 다를 수 있음)",
-      "evidence": [
-        {
-          "url": "https://www.animate.co.jp/gratte/47913/",
-          "tier": "official",
-          "quote": "概要 開催期間 2026年12月17日（木） ～2027年1月24日（日） ラテ・クッキー 販売店舗 アニメイトグラッテ池袋本店・秋葉原ANNEX・横浜ビブレ・名古屋・大阪日本橋・岡山 ラテ・クッキー・アイス 販売店舗 アニメイトグラッテアニメイト通り店・渋谷・吉祥寺パルコ・仙台・梅田・ラシック福岡天神",
-          "checked": "2026-11-26"
-        }
-      ],
-      "title_ko_source": "한국 방영 제목 (애니맥스 코리아)",
-      "lat": 33.587925,
-      "lon": 130.400894,
-      "thumb_small": "thumbs/ee7d4a4ee68cfda7.webp",
-      "image_fb": "gfb/ee7d4a4ee68cfda7.webp",
-      "image_local": "img/ee7d4a4ee68cfda7.webp"
     },
     {
       "checked_date": "2026-11-26",
@@ -31071,46 +30623,6 @@
       "verified_at": "2026-11-30",
       "source_tier": "official",
       "added": "2026-11-30",
-      "id": "tokyo-ff40th-exhibition-tnm-hyokeikan",
-      "lead_source": "캘린더 대조(collabo-cafe.com) 후 공식 확인",
-      "title_ko": "파이널 판타지 40주년 기념전 「끝없는 판타지의 세계」 (도쿄국립박물관 표경관)",
-      "title_ja": "ファイナルファンタジー40周年記念展「終わりなきファンタジーの世界」",
-      "category": "전시·행사",
-      "area": "도쿄",
-      "region": "tokyo",
-      "venue": "도쿄국립박물관 표경관 (우에노 공원)",
-      "start": "2027-01-08",
-      "end": "2027-04-04",
-      "reservation": "필요 (전일 날짜 지정제, 오전/오후 선택)",
-      "price": "얼리버드 날짜 지정권 일반 3,200엔 · 학생 2,400엔 · 중·초등학생 1,100엔 (세금 포함, 굿즈 포함권 별도)",
-      "official_url": "https://www.jp.square-enix.com/ff40th/exhibition/",
-      "source_url": "https://jp.finalfantasy.com/news/6134/",
-      "map_query": "東京都台東区上野公園13-9 東京国立博物館",
-      "lat": 35.717556,
-      "lon": 139.775543,
-      "notes": "9:30~17:00(금·토 등 일부 20:00까지, 입관은 폐관 30분 전까지). 휴관: 월요일(1/11·2/22·3/22·3/29는 개관), 1/12(화)·3/23(화). 역대 타이틀 명장면·음악 전시, 체험형 콘텐츠, 도쿄국립박물관 소장 문화재와 첫 콜라보. 당일 「도하쿠 컬렉션전」도 관람 가능. 1기(1/8~2/5) 티켓은 아소뷰·세븐티켓 등에서 판매 중",
-      "summary_ko": "『파이널 판타지』 시리즈 40주년 기념전이에요. 역대 타이틀 명장면·음악 전시와 체험형 콘텐츠, 도쿄국립박물관 문화재와의 콜라보 전시가 있어요.",
-      "summary_source": "https://www.jp.square-enix.com/ff40th/exhibition/",
-      "thumbnail": "https://www.jp.square-enix.com/ff40th/exhibition/static/img/OGP-ja.jpg",
-      "thumbnail_source": "https://www.jp.square-enix.com/ff40th/exhibition/",
-      "copyright": "© SQUARE ENIX © FF40周年記念展実行委員会",
-      "evidence": [
-        {
-          "url": "https://www.jp.square-enix.com/ff40th/exhibition/",
-          "tier": "official",
-          "quote": "会期 2027年1月8日（金）〜 4月4日（日） 会場 東京国立博物館 表慶館 〒110-8712 東京都台東区上野公園13-9",
-          "checked": "2026-11-30"
-        }
-      ],
-      "thumb_small": "thumbs/b9919c6fa2cdf857.webp",
-      "image_local": "img/b9919c6fa2cdf857.webp",
-      "title_ko_source": "한국 정식 발매 표기"
-    },
-    {
-      "checked_date": "2026-11-30",
-      "verified_at": "2026-11-30",
-      "source_tier": "official",
-      "added": "2026-11-30",
       "id": "all-gacha-hololive-colorful-carabiner-mofushippo",
       "lead_source": "pending 재확인(가샤폰 공식 발매 시기 확정)",
       "title_ko": "홀로라이브 컬러풀 카라비너 모후싯포 마스코트 (가챠)",
@@ -31422,6 +30934,12 @@
           "tier": "official",
           "quote": "事前予約優先でのご利用となり、空席時に限り当日利用が可能です。 ご利用時間は90分制 チャージ料金1,200円が必要です。 毎日12:00に1ヶ月後の日程の予約が開放されます。",
           "checked": "2026-11-30"
+        },
+        {
+          "url": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
+          "tier": "official",
+          "quote": "『Officially Licensed SQUARE ENIX Cafe & Shop SHINJUKU』では、12月3日(木)に発売を迎える『ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ』コラボカフェを、2026年12月3日(木)より開催いたします。 開催期間 2026年12月3日(木)～2027年1月28日(木)",
+          "checked": "2026-12-10"
         }
       ],
       "thumb_small": "thumbs/3872569808106274.webp",
@@ -31454,7 +30972,7 @@
       "map_query": "大阪府大阪市天王寺区悲田院町8-1",
       "lat": 34.648239,
       "lon": 135.516479,
-      "notes": "평일 12:00~20:00 · 토일공휴일 11:00~20:00 (매장 정보 기준, 최신 시간은 예약 사이트 확인). JR 덴노지역 북쪽 출구 도보 3분. POP UP CAFE 한정 메뉴(춤추는 보석맨 세트·모몬자 덮밥 등) 있음. 메뉴 전기 12/3~12/28 · 후기 12/29~1/28. 노벨티 디자인 교체 ①12/3~12/21 ②12/22~1/10 ③1/11~1/28. 90분제(종료 40분 전 L.O.), 모바일 오더, 좌석 지정 불가. 콜라보 메뉴 주문 시 랜덤 코스터. 굿즈 공간은 카페 이용 없이 누구나 입장 가능. LUIDA’S BAR(도쿄·오사카)·ARTNIA(도쿄)와 연동 스탬프 랠리: 전기·후기 각 1회 이용 시 A5 클리어파일",
+      "notes": "평일 12:00~20:00 · 토일공휴일 11:00~20:00 (매장 정보 기준, 최신 시간은 예약 사이트 확인). JR 덴노지역 북쪽 출구 도보 3분. POP UP CAFE 한정 메뉴(춤추는 보석맨 세트·모몬자 덮밥 등) 있음. 메뉴 전기 12/3~12/28 · 후기 12/29~1/28. 노벨티 디자인 교체 ①12/3~12/21 ②12/22~1/10 ③1/11~1/28. 90분제(종료 40분 전 L.O.), 모바일 오더, 좌석 지정 불가. 콜라보 메뉴 주문 시 랜덤 코스터. 굿즈 공간은 카페 이용 없이 누구나 입장 가능. LUIDA’S BAR(도쿄·오사카)·ARTNIA(도쿄)와 연동 스탬프 랠리: 전기·후기 각 1회 이용 시 A5 클리어파일. 요코하마·나고야 POP UP CAFE에서도 동시 개최.",
       "summary_source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collabo/ppc_collaboration_dqm4/",
       "thumbnail_source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collabo/ppc_collaboration_dqm4/",
       "gallery": [
@@ -31695,6 +31213,12 @@
           "tier": "official",
           "quote": "SQUARE ENIX POP UP CAFE OSAKA https://www.tablecheck.com/shops/square-enix-pop-up-osaka/reserve ※予約は1か月先まで可能となります 毎日12:00に1ヶ月後の日程の予約が開放されます。",
           "checked": "2026-11-30"
+        },
+        {
+          "url": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collabo/ppc_collaboration_dqm4/",
+          "tier": "official",
+          "quote": "『SQUARE ENIX POP UP CAFE』各店では、12月3日(木)に発売を迎える『ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ』コラボカフェを、2026年12月3日(木)より開催いたします。 開催期間 2026年12月3日(木)～2027年1月28日(木)",
+          "checked": "2026-12-10"
         }
       ],
       "thumb_small": "thumbs/3872569808106274.webp",
@@ -45241,7 +44765,7 @@
       "map_query": "東京都豊島区東池袋1-20-7",
       "lat": 35.7303,
       "lon": 139.7152,
-      "notes": "라테·쿠키: 이케부쿠로 본점·아키하바라 ANNEX. 라테·쿠키·아이스: 애니메이트 거리점·시부야·기치조지 파르코. 혼잡 시 정리권 안내·구매 수 제한 가능.",
+      "notes": "라테·쿠키: 이케부쿠로 본점·아키하바라 ANNEX. 라테·쿠키·아이스: 애니메이트 거리점·시부야·기치조지 파르코. 혼잡 시 정리권 안내·구매 수 제한 가능. 연말연시 영업은 각 매장 안내 확인",
       "title_ja": "「うたの☆プリンスさまっ♪ Shining Live for Nintendo Switch」発売記念グラッテ",
       "category": "콜라보카페",
       "start": "2026-12-17",
@@ -45259,6 +44783,12 @@
           "tier": "official",
           "quote": "開催期間 2026年12月17日（木） ～2027年1月24日（日） ラテ・クッキー 販売店舗 アニメイトグラッテ池袋本店・秋葉原ANNEX・横浜ビブレ・名古屋・大阪日本橋・岡山 ラテ・クッキー・アイス 販売店舗 アニメイトグラッテアニメイト通り店・渋谷・吉祥寺パルコ・仙台・梅田・ラシック福岡天神",
           "checked": "2026-12-10"
+        },
+        {
+          "url": "https://www.animate.co.jp/gratte/47913/",
+          "tier": "official",
+          "quote": "概要 開催期間 2026年12月17日（木） ～2027年1月24日（日） ラテ・クッキー 販売店舗 アニメイトグラッテ池袋本店・秋葉原ANNEX・横浜ビブレ・名古屋・大阪日本橋・岡山 ラテ・クッキー・アイス 販売店舗 アニメイトグラッテアニメイト通り店・渋谷・吉祥寺パルコ・仙台・梅田・ラシック福岡天神",
+          "checked": "2026-11-26"
         }
       ],
       "gallery": [
@@ -45280,6 +44810,16 @@
           "source": "https://www.animate.co.jp/gratte/47913/",
           "img_fb": "gfb/4041f1f7140d111f.webp",
           "img_local": "img/4041f1f7140d111f.webp"
+        },
+        {
+          "group": "메뉴·특전 (공식 이미지)",
+          "img": "https://www.animate.co.jp/assets/uploads/2027/08/1787797293-b6dc3797b71a497c8441202ea20f42fc.jpg",
+          "caption_ko": "유상 특전 고를 수 있는 아크릴 코스터 (22종)",
+          "caption_ja": "有償特典：選べるアクリルコースター（22種）",
+          "price": "메뉴 1점당 +650엔 (세금 포함)",
+          "source": "https://www.animate.co.jp/gratte/47913/",
+          "img_fb": "gfb/acbf8bd5457a9b73.webp",
+          "img_local": "img/acbf8bd5457a9b73.webp"
         }
       ],
       "gallery_source": "https://www.animate.co.jp/gratte/47913/",
@@ -45289,7 +44829,8 @@
       "thumbnail_source": "https://www.animate.co.jp/gratte/47913/",
       "thumb_small": "thumbs/ee7d4a4ee68cfda7.webp",
       "image_fb": "gfb/ee7d4a4ee68cfda7.webp",
-      "image_local": "img/ee7d4a4ee68cfda7.webp"
+      "image_local": "img/ee7d4a4ee68cfda7.webp",
+      "series": "utapri-shinelive-gratte-2026"
     },
     {
       "checked_date": "2026-12-10",
@@ -45305,7 +44846,7 @@
       "map_query": "大阪府大阪市浪速区日本橋西1-1-3",
       "lat": 34.6605,
       "lon": 135.5047,
-      "notes": "라테·쿠키: 오사카 닛폰바시. 라테·쿠키·아이스: 우메다. 혼잡 시 정리권 안내·구매 수 제한 가능.",
+      "notes": "라테·쿠키: 오사카 닛폰바시. 라테·쿠키·아이스: 우메다. 혼잡 시 정리권 안내·구매 수 제한 가능. 연말연시 영업은 각 매장 안내 확인",
       "title_ja": "「うたの☆プリンスさまっ♪ Shining Live for Nintendo Switch」発売記念グラッテ",
       "category": "콜라보카페",
       "start": "2026-12-17",
@@ -45323,6 +44864,12 @@
           "tier": "official",
           "quote": "開催期間 2026年12月17日（木） ～2027年1月24日（日） ラテ・クッキー 販売店舗 アニメイトグラッテ池袋本店・秋葉原ANNEX・横浜ビブレ・名古屋・大阪日本橋・岡山 ラテ・クッキー・アイス 販売店舗 アニメイトグラッテアニメイト通り店・渋谷・吉祥寺パルコ・仙台・梅田・ラシック福岡天神",
           "checked": "2026-12-10"
+        },
+        {
+          "url": "https://www.animate.co.jp/gratte/47913/",
+          "tier": "official",
+          "quote": "概要 開催期間 2026年12月17日（木） ～2027年1月24日（日） ラテ・クッキー 販売店舗 アニメイトグラッテ池袋本店・秋葉原ANNEX・横浜ビブレ・名古屋・大阪日本橋・岡山 ラテ・クッキー・アイス 販売店舗 アニメイトグラッテアニメイト通り店・渋谷・吉祥寺パルコ・仙台・梅田・ラシック福岡天神",
+          "checked": "2026-11-26"
         }
       ],
       "gallery": [
@@ -45344,6 +44891,16 @@
           "source": "https://www.animate.co.jp/gratte/47913/",
           "img_fb": "gfb/4041f1f7140d111f.webp",
           "img_local": "img/4041f1f7140d111f.webp"
+        },
+        {
+          "group": "메뉴·특전 (공식 이미지)",
+          "img": "https://www.animate.co.jp/assets/uploads/2027/08/1787797293-b6dc3797b71a497c8441202ea20f42fc.jpg",
+          "caption_ko": "유상 특전 고를 수 있는 아크릴 코스터 (22종)",
+          "caption_ja": "有償特典：選べるアクリルコースター（22種）",
+          "price": "메뉴 1점당 +650엔 (세금 포함)",
+          "source": "https://www.animate.co.jp/gratte/47913/",
+          "img_fb": "gfb/acbf8bd5457a9b73.webp",
+          "img_local": "img/acbf8bd5457a9b73.webp"
         }
       ],
       "gallery_source": "https://www.animate.co.jp/gratte/47913/",
@@ -45353,7 +44910,8 @@
       "thumbnail_source": "https://www.animate.co.jp/gratte/47913/",
       "thumb_small": "thumbs/ee7d4a4ee68cfda7.webp",
       "image_fb": "gfb/ee7d4a4ee68cfda7.webp",
-      "image_local": "img/ee7d4a4ee68cfda7.webp"
+      "image_local": "img/ee7d4a4ee68cfda7.webp",
+      "series": "utapri-shinelive-gratte-2026"
     },
     {
       "checked_date": "2026-12-10",
@@ -45369,7 +44927,7 @@
       "map_query": "福岡県福岡市中央区天神2-1-1 ラシック福岡天神8階",
       "lat": 33.587925,
       "lon": 130.400894,
-      "notes": "라테·쿠키·아이스 판매 매장. 혼잡 시 정리권 안내·구매 수 제한 가능.",
+      "notes": "라테·쿠키·아이스 판매 매장. 혼잡 시 정리권 안내·구매 수 제한 가능. 연말연시 영업은 매장 안내 확인",
       "title_ja": "「うたの☆プリンスさまっ♪ Shining Live for Nintendo Switch」発売記念グラッテ",
       "category": "콜라보카페",
       "start": "2026-12-17",
@@ -45387,6 +44945,12 @@
           "tier": "official",
           "quote": "開催期間 2026年12月17日（木） ～2027年1月24日（日） ラテ・クッキー 販売店舗 アニメイトグラッテ池袋本店・秋葉原ANNEX・横浜ビブレ・名古屋・大阪日本橋・岡山 ラテ・クッキー・アイス 販売店舗 アニメイトグラッテアニメイト通り店・渋谷・吉祥寺パルコ・仙台・梅田・ラシック福岡天神",
           "checked": "2026-12-10"
+        },
+        {
+          "url": "https://www.animate.co.jp/gratte/47913/",
+          "tier": "official",
+          "quote": "概要 開催期間 2026年12月17日（木） ～2027年1月24日（日） ラテ・クッキー 販売店舗 アニメイトグラッテ池袋本店・秋葉原ANNEX・横浜ビブレ・名古屋・大阪日本橋・岡山 ラテ・クッキー・アイス 販売店舗 アニメイトグラッテアニメイト通り店・渋谷・吉祥寺パルコ・仙台・梅田・ラシック福岡天神",
+          "checked": "2026-11-26"
         }
       ],
       "gallery": [
@@ -45408,6 +44972,16 @@
           "source": "https://www.animate.co.jp/gratte/47913/",
           "img_fb": "gfb/4041f1f7140d111f.webp",
           "img_local": "img/4041f1f7140d111f.webp"
+        },
+        {
+          "group": "메뉴·특전 (공식 이미지)",
+          "img": "https://www.animate.co.jp/assets/uploads/2027/08/1787797293-b6dc3797b71a497c8441202ea20f42fc.jpg",
+          "caption_ko": "유상 특전 고를 수 있는 아크릴 코스터 (22종)",
+          "caption_ja": "有償特典：選べるアクリルコースター（22種）",
+          "price": "메뉴 1점당 +650엔 (세금 포함)",
+          "source": "https://www.animate.co.jp/gratte/47913/",
+          "img_fb": "gfb/acbf8bd5457a9b73.webp",
+          "img_local": "img/acbf8bd5457a9b73.webp"
         }
       ],
       "gallery_source": "https://www.animate.co.jp/gratte/47913/",
@@ -45417,299 +44991,8 @@
       "thumbnail_source": "https://www.animate.co.jp/gratte/47913/",
       "thumb_small": "thumbs/ee7d4a4ee68cfda7.webp",
       "image_fb": "gfb/ee7d4a4ee68cfda7.webp",
-      "image_local": "img/ee7d4a4ee68cfda7.webp"
-    },
-    {
-      "checked_date": "2026-12-10",
-      "verified_at": "2026-12-10",
-      "source_tier": "official",
-      "added": "2026-12-10",
-      "lead_source": "캘린더 대조(collabo-cafe.com) 후 공식 확인",
-      "translation_check": true,
-      "id": "tokyo-dqm4-sqex-cafe-shinjuku",
-      "title_ko": "드래곤 퀘스트 몬스터즈 4 콜라보 카페 (SQUARE ENIX Cafe & Shop 신주쿠)",
-      "area": "도쿄",
-      "region": "tokyo",
-      "venue": "Officially Licensed SQUARE ENIX Cafe & Shop SHINJUKU (파세라보 타워)",
-      "map_query": "東京都新宿区新宿3-36-1 パセラボタワー",
-      "lat": 35.689774,
-      "lon": 139.701981,
-      "official_url": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
-      "gallery_source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
-      "notes": "메뉴는 전기 12/3~12/28, 후기 12/29~1/28. 특전 디자인은 ①12/3~12/21 ②12/22~1/10 ③1/11~1/28로 교체. 콜라보 메뉴 주문마다 랜덤 코스터, 카페 이용 시 랜덤 런천 매트. 루이다의 주점·ARTNIA 연동 스탬프 랠리(전기·후기 각 1회 이용 시 A5 클리어 파일). 그랜드 메뉴도 계속 제공.",
-      "evidence": [
-        {
-          "url": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
-          "tier": "official",
-          "quote": "『Officially Licensed SQUARE ENIX Cafe & Shop SHINJUKU』では、12月3日(木)に発売を迎える『ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ』コラボカフェを、2026年12月3日(木)より開催いたします。 開催期間 2026年12月3日(木)～2027年1月28日(木)",
-          "checked": "2026-12-10"
-        }
-      ],
-      "title_ja": "『ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ』コラボカフェ",
-      "category": "콜라보카페",
-      "start": "2026-12-03",
-      "end": "2027-01-28",
-      "reservation": "사전 예약 우선 (공석 시 당일 이용 가능, 예약은 1개월 전부터)",
-      "price": "푸드 1,500~2,000엔 · 드링크 770~990엔 · 파르페 1,100엔 (세금 포함)",
-      "thumbnail": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/wp-content/uploads/2026/11/SPC2611_DQM4_%E3%83%90%E3%83%8A%E3%83%BC_%E5%90%84%E7%A8%AE_%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2_500px.jpg",
-      "copyright": "© ARMOR PROJECT/BIRD STUDIO/SQUARE ENIX",
-      "title_ko_source": "일본어 원제 병기 (한국 정식 부제 미확인)",
-      "summary_ko": "『드래곤 퀘스트 몬스터즈 4』 발매 기념 스퀘어 에닉스 카페 콜라보예요. 비앙카·플로라와 몬스터를 모티프로 한 푸드·드링크가 나오고, 메뉴 주문 시 랜덤 코스터, 카페 이용 시 랜덤 런천 매트를 줘요.",
-      "gallery": [
-        {
-          "group": "콜라보 메뉴 (공식)",
-          "img": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/wp-content/uploads/2026/11/dqmmenu_01-1024x1024.jpg",
-          "caption_ko": "아게피피의 텐아게 해피 플레이트",
-          "caption_ja": "アゲぴぴのテンアゲハッピープレート",
-          "price": "2,000엔 (세금 포함)",
-          "source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
-          "img_fb": "gfb/5d12171cde6b12ed.webp",
-          "img_local": "img/5d12171cde6b12ed.webp"
-        },
-        {
-          "group": "콜라보 메뉴 (공식)",
-          "img": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/wp-content/uploads/2026/11/dqmmenu_02-1024x1024.jpg",
-          "caption_ko": "와루보우의 명란 크림 파스타",
-          "caption_ja": "ワルぼうの明太クリームパスタ",
-          "price": "1,500엔 (세금 포함)",
-          "source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
-          "img_fb": "gfb/106167065c7bc850.webp",
-          "img_local": "img/106167065c7bc850.webp"
-        },
-        {
-          "group": "콜라보 메뉴 (공식)",
-          "img": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/wp-content/uploads/2026/11/dqmmenu_03-1024x1024.jpg",
-          "caption_ko": "하나마키드라고 햇볕 쬐며 피크닉",
-          "caption_ja": "はなまきドラゴ ひなたぼっこでピクニック",
-          "price": "1,500엔 (세금 포함)",
-          "source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
-          "img_fb": "gfb/3a7f0456747105c4.webp",
-          "img_local": "img/3a7f0456747105c4.webp"
-        },
-        {
-          "group": "콜라보 메뉴 (공식)",
-          "img": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/wp-content/uploads/2026/11/dqm4menu_04.png",
-          "caption_ko": "데보라의 로즈 크림 티",
-          "caption_ja": "デボラのローズクリームティー",
-          "price": "990엔 (세금 포함)",
-          "source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
-          "img_fb": "gfb/24e9429501170ba4.webp",
-          "img_local": "img/24e9429501170ba4.webp"
-        },
-        {
-          "group": "콜라보 메뉴 (공식)",
-          "img": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/wp-content/uploads/2026/11/dqmmenu_05-1024x1024.jpg",
-          "caption_ko": "와타보우의 블루베리 밀크",
-          "caption_ja": "わたぼうのブルーベリーミルク",
-          "price": "990엔 (세금 포함)",
-          "source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
-          "img_fb": "gfb/34c1744d846969cc.webp",
-          "img_local": "img/34c1744d846969cc.webp"
-        },
-        {
-          "group": "콜라보 메뉴 (공식)",
-          "img": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/wp-content/uploads/2026/11/dqmmenu_06-1024x1024.jpg",
-          "caption_ko": "오야카타키즈치의 망고 밀크티",
-          "caption_ja": "オヤカタきづちのマンゴーミルクティー",
-          "price": "990엔 (세금 포함)",
-          "source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
-          "img_fb": "gfb/551a2ae716330376.webp",
-          "img_local": "img/551a2ae716330376.webp"
-        },
-        {
-          "group": "콜라보 메뉴 (공식)",
-          "img": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/wp-content/uploads/2026/11/dqmmenu_09-1024x1024.jpg",
-          "caption_ko": "비앙카 프루츠 소다 (전기)",
-          "caption_ja": "ビアンカ フルーツソーダ",
-          "price": "880엔 (세금 포함)",
-          "source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
-          "img_fb": "gfb/f0fbb03717e88f5a.webp",
-          "img_local": "img/f0fbb03717e88f5a.webp"
-        },
-        {
-          "group": "콜라보 메뉴 (공식)",
-          "img": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/wp-content/uploads/2026/11/dqmmenu_10-1024x1024.jpg",
-          "caption_ko": "파르페 플로라 (전기)",
-          "caption_ja": "パフェ フローラ",
-          "price": "1,100엔 (세금 포함)",
-          "source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
-          "img_fb": "gfb/e8360795a907ade8.webp",
-          "img_local": "img/e8360795a907ade8.webp"
-        },
-        {
-          "group": "콜라보 메뉴 (공식)",
-          "img": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/wp-content/uploads/2026/11/dqmmenu_11-1024x1024.jpg",
-          "caption_ko": "플로라 밀키 피치 (후기)",
-          "caption_ja": "フローラ ミルキーピーチ",
-          "price": "880엔 (세금 포함)",
-          "source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
-          "img_fb": "gfb/aa9914e913c3d7b6.webp",
-          "img_local": "img/aa9914e913c3d7b6.webp"
-        },
-        {
-          "group": "콜라보 메뉴 (공식)",
-          "img": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/wp-content/uploads/2026/11/dqmmenu_12-1024x1024.jpg",
-          "caption_ko": "파르페 비앙카 (후기)",
-          "caption_ja": "パフェ ビアンカ",
-          "price": "1,100엔 (세금 포함)",
-          "source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
-          "img_fb": "gfb/40dba6e338226a13.webp",
-          "img_local": "img/40dba6e338226a13.webp"
-        }
-      ],
-      "gallery_note": "이미지는 스퀘어 에닉스 카페 공식 이미지(실제와 다를 수 있음)",
-      "source_url": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
-      "summary_source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
-      "thumbnail_source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
-      "thumb_small": "thumbs/7c0c88f398547a6c.webp",
-      "image_fb": "gfb/7c0c88f398547a6c.webp",
-      "image_local": "img/7c0c88f398547a6c.webp"
-    },
-    {
-      "checked_date": "2026-12-10",
-      "verified_at": "2026-12-10",
-      "source_tier": "official",
-      "added": "2026-12-10",
-      "lead_source": "캘린더 대조(collabo-cafe.com) 후 공식 확인",
-      "translation_check": true,
-      "id": "osaka-dqm4-sqex-popup-cafe-osaka",
-      "title_ko": "드래곤 퀘스트 몬스터즈 4 콜라보 카페 (SQUARE ENIX POP UP CAFE 오사카)",
-      "area": "오사카",
-      "region": "osaka",
-      "venue": "SQUARE ENIX POP UP CAFE OSAKA",
-      "map_query": "大阪府大阪市天王寺区悲田院町8-1 アンダの森大阪天王寺タワー3F",
-      "lat": 34.648239,
-      "lon": 135.516479,
-      "official_url": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collabo/ppc_collaboration_dqm4/",
-      "gallery_source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collabo/ppc_collaboration_dqm4/",
-      "notes": "메뉴는 전기 12/3~12/28, 후기 12/29~1/28. 특전 디자인은 ①12/3~12/21 ②12/22~1/10 ③1/11~1/28로 교체. 콜라보 메뉴 주문마다 랜덤 코스터, 카페 이용 시 랜덤 런천 매트. 요코하마·나고야 POP UP CAFE에서도 동시 개최.",
-      "evidence": [
-        {
-          "url": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collabo/ppc_collaboration_dqm4/",
-          "tier": "official",
-          "quote": "『SQUARE ENIX POP UP CAFE』各店では、12月3日(木)に発売を迎える『ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ』コラボカフェを、2026年12月3日(木)より開催いたします。 開催期間 2026年12月3日(木)～2027年1月28日(木)",
-          "checked": "2026-12-10"
-        }
-      ],
-      "title_ja": "『ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ』コラボカフェ",
-      "category": "콜라보카페",
-      "start": "2026-12-03",
-      "end": "2027-01-28",
-      "reservation": "사전 예약 우선 (공석 시 당일 이용 가능, 예약은 1개월 전부터)",
-      "price": "푸드 1,500~2,000엔 · 드링크 770~990엔 · 파르페 1,100엔 (세금 포함)",
-      "thumbnail": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/wp-content/uploads/2026/11/SPC2611_DQM4_%E3%83%90%E3%83%8A%E3%83%BC_%E5%90%84%E7%A8%AE_%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2_500px.jpg",
-      "copyright": "© ARMOR PROJECT/BIRD STUDIO/SQUARE ENIX",
-      "title_ko_source": "일본어 원제 병기 (한국 정식 부제 미확인)",
-      "summary_ko": "『드래곤 퀘스트 몬스터즈 4』 발매 기념 스퀘어 에닉스 카페 콜라보예요. 비앙카·플로라와 몬스터를 모티프로 한 푸드·드링크가 나오고, 메뉴 주문 시 랜덤 코스터, 카페 이용 시 랜덤 런천 매트를 줘요.",
-      "gallery": [
-        {
-          "group": "콜라보 메뉴 (공식)",
-          "img": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/wp-content/uploads/2026/11/dqmmenu_01-1024x1024.jpg",
-          "caption_ko": "아게피피의 텐아게 해피 플레이트",
-          "caption_ja": "アゲぴぴのテンアゲハッピープレート",
-          "price": "2,000엔 (세금 포함)",
-          "source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
-          "img_fb": "gfb/5d12171cde6b12ed.webp",
-          "img_local": "img/5d12171cde6b12ed.webp"
-        },
-        {
-          "group": "콜라보 메뉴 (공식)",
-          "img": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/wp-content/uploads/2026/11/dqmmenu_02-1024x1024.jpg",
-          "caption_ko": "와루보우의 명란 크림 파스타",
-          "caption_ja": "ワルぼうの明太クリームパスタ",
-          "price": "1,500엔 (세금 포함)",
-          "source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
-          "img_fb": "gfb/106167065c7bc850.webp",
-          "img_local": "img/106167065c7bc850.webp"
-        },
-        {
-          "group": "콜라보 메뉴 (공식)",
-          "img": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/wp-content/uploads/2026/11/dqmmenu_03-1024x1024.jpg",
-          "caption_ko": "하나마키드라고 햇볕 쬐며 피크닉",
-          "caption_ja": "はなまきドラゴ ひなたぼっこでピクニック",
-          "price": "1,500엔 (세금 포함)",
-          "source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
-          "img_fb": "gfb/3a7f0456747105c4.webp",
-          "img_local": "img/3a7f0456747105c4.webp"
-        },
-        {
-          "group": "콜라보 메뉴 (공식)",
-          "img": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/wp-content/uploads/2026/11/dqm4menu_04.png",
-          "caption_ko": "데보라의 로즈 크림 티",
-          "caption_ja": "デボラのローズクリームティー",
-          "price": "990엔 (세금 포함)",
-          "source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
-          "img_fb": "gfb/24e9429501170ba4.webp",
-          "img_local": "img/24e9429501170ba4.webp"
-        },
-        {
-          "group": "콜라보 메뉴 (공식)",
-          "img": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/wp-content/uploads/2026/11/dqmmenu_05-1024x1024.jpg",
-          "caption_ko": "와타보우의 블루베리 밀크",
-          "caption_ja": "わたぼうのブルーベリーミルク",
-          "price": "990엔 (세금 포함)",
-          "source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
-          "img_fb": "gfb/34c1744d846969cc.webp",
-          "img_local": "img/34c1744d846969cc.webp"
-        },
-        {
-          "group": "콜라보 메뉴 (공식)",
-          "img": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/wp-content/uploads/2026/11/dqmmenu_06-1024x1024.jpg",
-          "caption_ko": "오야카타키즈치의 망고 밀크티",
-          "caption_ja": "オヤカタきづちのマンゴーミルクティー",
-          "price": "990엔 (세금 포함)",
-          "source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
-          "img_fb": "gfb/551a2ae716330376.webp",
-          "img_local": "img/551a2ae716330376.webp"
-        },
-        {
-          "group": "콜라보 메뉴 (공식)",
-          "img": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/wp-content/uploads/2026/11/dqmmenu_09-1024x1024.jpg",
-          "caption_ko": "비앙카 프루츠 소다 (전기)",
-          "caption_ja": "ビアンカ フルーツソーダ",
-          "price": "880엔 (세금 포함)",
-          "source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
-          "img_fb": "gfb/f0fbb03717e88f5a.webp",
-          "img_local": "img/f0fbb03717e88f5a.webp"
-        },
-        {
-          "group": "콜라보 메뉴 (공식)",
-          "img": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/wp-content/uploads/2026/11/dqmmenu_10-1024x1024.jpg",
-          "caption_ko": "파르페 플로라 (전기)",
-          "caption_ja": "パフェ フローラ",
-          "price": "1,100엔 (세금 포함)",
-          "source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
-          "img_fb": "gfb/e8360795a907ade8.webp",
-          "img_local": "img/e8360795a907ade8.webp"
-        },
-        {
-          "group": "콜라보 메뉴 (공식)",
-          "img": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/wp-content/uploads/2026/11/dqmmenu_11-1024x1024.jpg",
-          "caption_ko": "플로라 밀키 피치 (후기)",
-          "caption_ja": "フローラ ミルキーピーチ",
-          "price": "880엔 (세금 포함)",
-          "source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
-          "img_fb": "gfb/aa9914e913c3d7b6.webp",
-          "img_local": "img/aa9914e913c3d7b6.webp"
-        },
-        {
-          "group": "콜라보 메뉴 (공식)",
-          "img": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/wp-content/uploads/2026/11/dqmmenu_12-1024x1024.jpg",
-          "caption_ko": "파르페 비앙카 (후기)",
-          "caption_ja": "パフェ ビアンカ",
-          "price": "1,100엔 (세금 포함)",
-          "source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_dqm4/",
-          "img_fb": "gfb/40dba6e338226a13.webp",
-          "img_local": "img/40dba6e338226a13.webp"
-        }
-      ],
-      "gallery_note": "이미지는 스퀘어 에닉스 카페 공식 이미지(실제와 다를 수 있음)",
-      "source_url": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collabo/ppc_collaboration_dqm4/",
-      "summary_source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collabo/ppc_collaboration_dqm4/",
-      "thumbnail_source": "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collabo/ppc_collaboration_dqm4/",
-      "thumb_small": "thumbs/7c0c88f398547a6c.webp",
-      "image_fb": "gfb/7c0c88f398547a6c.webp",
-      "image_local": "img/7c0c88f398547a6c.webp"
+      "image_local": "img/ee7d4a4ee68cfda7.webp",
+      "series": "utapri-shinelive-gratte-2026"
     },
     {
       "checked_date": "2026-12-10",
@@ -45728,13 +45011,19 @@
       "lon": 139.70497,
       "start": "2026-12-11",
       "end": "2026-12-20",
-      "notes": "11:00~23:00(콜라보 메뉴 L.O. 22:00). 콜라보 메뉴 1품 주문마다 오리지널 코스터(전 12종) 랜덤 1장(드링크는 아크릴 참, 푸드는 픽 포함). 대상 상품 3,300엔(세금 포함)마다 브로마이드(전 6종) 랜덤 1장. 굿즈만 구매 불가. 예약: 2026/11/20 18:00~방문일 10:00까지 선착순(디포짓 1,320엔).",
+      "notes": "11:00~23:00(콜라보 메뉴 L.O. 22:00). 콜라보 메뉴 1품 주문마다 오리지널 코스터(전 12종) 랜덤 1장(드링크는 아크릴 참, 푸드는 픽 포함). 대상 상품 3,300엔(세금 포함)마다 브로마이드(전 6종) 랜덤 1장. 굿즈만 구매 불가. 예약: 2026/11/20 18:00~방문일 10:00까지 선착순(디포짓 1,320엔). 푸드코트 방식 매장. 예약은 LivePocket.",
       "evidence": [
         {
           "url": "https://shop.anique.jp/blogs/news/garupan",
           "tier": "official",
           "quote": "【東京】 開催店舗 洒落CAFE ハラカド店 期間 2026年12月11日（金）〜12月20日（日） 11:00～23:00（コラボメニュー L.O. 22:00）",
           "checked": "2026-12-10"
+        },
+        {
+          "url": "https://shop.anique.jp/blogs/news/garupan",
+          "tier": "official",
+          "quote": "【東京】 開催店舗 洒落CAFE ハラカド店 期間 2026年12月11日（金）〜12月20日（日） 11:00～23:00（コラボメニュー L.O. 22:00） 場所 東京都渋谷区神宮前6丁目31-21原宿スクエア内 東急プラザ原宿ハラカド6F",
+          "checked": "2026-11-22"
         }
       ],
       "title_ja": "『ガールズ＆パンツァー もっとらぶらぶ作戦です！』レトロポップカフェ at 洒落CAFE",
@@ -45792,13 +45081,19 @@
       "lon": 135.49872,
       "start": "2026-12-20",
       "end": "2026-12-27",
-      "notes": "11:00~22:00(콜라보 메뉴 L.O. 21:00). 콜라보 메뉴 1품 주문마다 오리지널 코스터(전 12종) 랜덤 1장(드링크는 아크릴 참, 푸드는 픽 포함). 대상 상품 3,300엔(세금 포함)마다 브로마이드(전 6종) 랜덤 1장. 굿즈만 구매 불가. 예약: 2026/11/20 18:00~방문일 10:00까지 선착순(디포짓 1,320엔).",
+      "notes": "11:00~22:00(콜라보 메뉴 L.O. 21:00). 콜라보 메뉴 1품 주문마다 오리지널 코스터(전 12종) 랜덤 1장(드링크는 아크릴 참, 푸드는 픽 포함). 대상 상품 3,300엔(세금 포함)마다 브로마이드(전 6종) 랜덤 1장. 굿즈만 구매 불가. 예약: 2026/11/20 18:00~방문일 10:00까지 선착순(디포짓 1,320엔). 예약은 LivePocket.",
       "evidence": [
         {
           "url": "https://shop.anique.jp/blogs/news/garupan",
           "tier": "official",
           "quote": "【大阪】 開催店舗 洒落CAFE 心斎橋BIGSTEP店 期間 2026年12月20日（日）〜12月27日（日） 11:00～22:00（コラボメニュー L.O. 21:00）",
           "checked": "2026-12-10"
+        },
+        {
+          "url": "https://shop.anique.jp/blogs/news/garupan",
+          "tier": "official",
+          "quote": "【大阪】 開催店舗 洒落CAFE 心斎橋BIGSTEP店 期間 2026年12月20日（日）〜12月27日（日） 11:00～22:00（コラボメニュー L.O. 21:00） 場所 大阪府大阪市中央区西心斎橋 1-6-14 心斎橋ビッグステップ 3F",
+          "checked": "2026-11-22"
         }
       ],
       "title_ja": "『ガールズ＆パンツァー もっとらぶらぶ作戦です！』レトロポップカフェ at 洒落CAFE",
@@ -46346,13 +45641,19 @@
       "map_query": "東京都豊島区東池袋1-20-7",
       "lat": 35.7303,
       "lon": 139.7152,
-      "notes": "10:00~21:00. 2,000엔(세금 포함)마다 티켓풍 카드(전 5종) 랜덤 1장(당일 영수증만). 구매 제한: 1인 1회계 오픈 상품 각 5점·랜덤 상품 각 20점. 연말연시 영업시간 변경 가능(공식). EC(Sumzap Store) 2027/1/15~2/5.",
+      "notes": "10:00~21:00. 2,000엔(세금 포함)마다 티켓풍 카드(전 5종) 랜덤 1장(당일 영수증만). 구매 제한: 1인 1회계 오픈 상품 각 5점·랜덤 상품 각 20점. 연말연시 영업시간 변경 가능(공식). EC(Sumzap Store) 2027/1/15~2/5. 12/26·27 LINE 앱 「mogily」 사전 추첨 신청 11/16 15:00~11/30 23:59. 그 외 날짜 자유 입장 안내는 매장 X에서 공지.",
       "evidence": [
         {
           "url": "https://www.animate.co.jp/onlyshop/50626/",
           "tier": "official",
           "quote": "アニメイト池袋本店5Fサテライトスペース・アニメイト大阪日本橋店オンリーショップスペース 2026年12月26日(土)～2027年1月11日(月)",
           "checked": "2026-12-10"
+        },
+        {
+          "url": "https://www.animate.co.jp/onlyshop/50626/",
+          "tier": "official",
+          "quote": "対象店舗・開催期間 アニメイト池袋本店5Fサテライトスペース・アニメイト大阪日本橋店オンリーショップスペース 2026年12月26日(土)～2027年1月11日(月)",
+          "checked": "2026-11-22"
         }
       ],
       "title_ja": "呪術廻戦 ファントムパレード 幻影夜行本舗 3rd anniversary POP UP STORE",
@@ -46397,6 +45698,30 @@
           "source": "https://jujutsuphanpara.jp/kansyasai2026/goods/",
           "img_fb": "gfb/563de66d1e3e1cb5.webp",
           "img_local": "img/563de66d1e3e1cb5.webp"
+        },
+        {
+          "group": "굿즈·특전 안내 (공식)",
+          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1792731365-35c8aa5e15ef2170ab689b4f94e98b50-1920x1355.jpg",
+          "caption_ko": "안내 이미지 1",
+          "source": "https://www.animate.co.jp/onlyshop/50626/",
+          "img_fb": "gfb/b869e3c85e6e59a5.webp",
+          "img_local": "img/b869e3c85e6e59a5.webp"
+        },
+        {
+          "group": "굿즈·특전 안내 (공식)",
+          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1794373999-1e169be2075a36cc73f42e35a014d03a-1920x2720.jpg",
+          "caption_ko": "안내 이미지 2",
+          "source": "https://www.animate.co.jp/onlyshop/50626/",
+          "img_fb": "gfb/bf8d214af8fcf006.webp",
+          "img_local": "img/bf8d214af8fcf006.webp"
+        },
+        {
+          "group": "굿즈·특전 안내 (공식)",
+          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1792736220-c28c8e3772898ae6cafa01710557e42a-1920x2720.jpg",
+          "caption_ko": "안내 이미지 3",
+          "source": "https://www.animate.co.jp/onlyshop/50626/",
+          "img_fb": "gfb/baded4d248a70433.webp",
+          "img_local": "img/baded4d248a70433.webp"
         }
       ],
       "gallery_source": "https://jujutsuphanpara.jp/kansyasai2026/goods/",
@@ -46421,13 +45746,19 @@
       "map_query": "大阪府大阪市浪速区日本橋西1-1-3",
       "lat": 34.6605,
       "lon": 135.5047,
-      "notes": "평일 11:00~20:00, 토일공휴일 10:00~20:00. 2,000엔(세금 포함)마다 티켓풍 카드(전 5종) 랜덤 1장(당일 영수증만). 구매 제한: 1인 1회계 오픈 상품 각 5점·랜덤 상품 각 20점. 연말연시 영업시간 변경 가능(공식). EC(Sumzap Store) 2027/1/15~2/5.",
+      "notes": "평일 11:00~20:00, 토일공휴일 10:00~20:00. 2,000엔(세금 포함)마다 티켓풍 카드(전 5종) 랜덤 1장(당일 영수증만). 구매 제한: 1인 1회계 오픈 상품 각 5점·랜덤 상품 각 20점. 연말연시 영업시간 변경 가능(공식). EC(Sumzap Store) 2027/1/15~2/5. 12/26·27 LINE 앱 「mogily」 사전 추첨 신청 11/16 15:00~11/30 23:59. 그 외 날짜 자유 입장 안내는 매장 X에서 공지.",
       "evidence": [
         {
           "url": "https://www.animate.co.jp/onlyshop/50626/",
           "tier": "official",
           "quote": "アニメイト池袋本店5Fサテライトスペース・アニメイト大阪日本橋店オンリーショップスペース 2026年12月26日(土)～2027年1月11日(月)",
           "checked": "2026-12-10"
+        },
+        {
+          "url": "https://www.animate.co.jp/onlyshop/50626/",
+          "tier": "official",
+          "quote": "対象店舗・開催期間 アニメイト池袋本店5Fサテライトスペース・アニメイト大阪日本橋店オンリーショップスペース 2026年12月26日(土)～2027年1月11日(月)",
+          "checked": "2026-11-22"
         }
       ],
       "title_ja": "呪術廻戦 ファントムパレード 幻影夜行本舗 3rd anniversary POP UP STORE",
@@ -46472,6 +45803,30 @@
           "source": "https://jujutsuphanpara.jp/kansyasai2026/goods/",
           "img_fb": "gfb/563de66d1e3e1cb5.webp",
           "img_local": "img/563de66d1e3e1cb5.webp"
+        },
+        {
+          "group": "굿즈·특전 안내 (공식)",
+          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1792731365-35c8aa5e15ef2170ab689b4f94e98b50-1920x1355.jpg",
+          "caption_ko": "안내 이미지 1",
+          "source": "https://www.animate.co.jp/onlyshop/50626/",
+          "img_fb": "gfb/b869e3c85e6e59a5.webp",
+          "img_local": "img/b869e3c85e6e59a5.webp"
+        },
+        {
+          "group": "굿즈·특전 안내 (공식)",
+          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1794373999-1e169be2075a36cc73f42e35a014d03a-1920x2720.jpg",
+          "caption_ko": "안내 이미지 2",
+          "source": "https://www.animate.co.jp/onlyshop/50626/",
+          "img_fb": "gfb/bf8d214af8fcf006.webp",
+          "img_local": "img/bf8d214af8fcf006.webp"
+        },
+        {
+          "group": "굿즈·특전 안내 (공식)",
+          "img": "https://www.animate.co.jp/assets/uploads/2026/11/1792736220-c28c8e3772898ae6cafa01710557e42a-1920x2720.jpg",
+          "caption_ko": "안내 이미지 3",
+          "source": "https://www.animate.co.jp/onlyshop/50626/",
+          "img_fb": "gfb/baded4d248a70433.webp",
+          "img_local": "img/baded4d248a70433.webp"
         }
       ],
       "gallery_source": "https://jujutsuphanpara.jp/kansyasai2026/goods/",
@@ -46507,7 +45862,7 @@
       "thumbnail": "https://www.jp.square-enix.com/ff40th/exhibition/static/img/OGP-ja.jpg",
       "copyright": "© SQUARE ENIX",
       "title_ko_source": "한국 정식 발매 표기",
-      "notes": "9:30~17:00 (금·토요일 등은 20:00까지, 입관은 폐관 30분 전까지). 휴관: 월요일(1/11·2/22·3/22·3/29는 개관), 1/12, 3/23. 전기 1/8~2/14, 후기 2/16~ 일부 전시 추가. 티켓으로 당일 도쿄국립박물관 상설전도 관람 가능. 티켓 구매자 특전 카드(전 6종 중 랜덤 1장).",
+      "notes": "9:30~17:00 (금·토요일 등은 20:00까지, 입관은 폐관 30분 전까지). 휴관: 월요일(1/11·2/22·3/22·3/29는 개관), 1/12, 3/23. 전기 1/8~2/14, 후기 2/16~ 일부 전시 추가. 티켓으로 당일 도쿄국립박물관 상설전도 관람 가능. 티켓 구매자 특전 카드(전 6종 중 랜덤 1장). 얼리버드 학생 2,400엔 · 중·초등학생 1,100엔(세금 포함). 당일 「도하쿠 컬렉션전」도 관람 가능. 1기(1/8~2/5) 티켓은 아소뷰·세븐티켓 등에서 판매 중.",
       "summary_ko": "『파이널 판타지』 40주년 기념전이 우에노 도쿄국립박물관 효케이칸에서 열려요. 역대 타이틀 명장면·음악 전시와 체험형 콘텐츠, 박물관 소장 문화재와의 첫 콜라보 전시가 있고, 전 일정 날짜·시간대 지정 예매제예요.",
       "evidence": [
         {
@@ -46515,12 +45870,19 @@
           "tier": "official",
           "quote": "会期 2027年1月8日（金）〜 4月4日（日） 休館日 月曜日[ただし、1月11日（月・祝）、2月22日（月）、3月22日（月・祝）、3月29日（月）は開館] 1月12日（火）、3月23日（火） 開館時間 9時30分～17時00分 会場 東京国立博物館 表慶館",
           "checked": "2026-12-10"
+        },
+        {
+          "url": "https://www.jp.square-enix.com/ff40th/exhibition/",
+          "tier": "official",
+          "quote": "会期 2027年1月8日（金）〜 4月4日（日） 会場 東京国立博物館 表慶館 〒110-8712 東京都台東区上野公園13-9",
+          "checked": "2026-11-30"
         }
       ],
       "summary_source": "https://www.jp.square-enix.com/ff40th/exhibition/",
       "thumbnail_source": "https://www.jp.square-enix.com/ff40th/exhibition/",
       "thumb_small": "thumbs/b9919c6fa2cdf857.webp",
-      "image_local": "img/b9919c6fa2cdf857.webp"
+      "image_local": "img/b9919c6fa2cdf857.webp",
+      "gallery": []
     },
     {
       "checked_date": "2026-12-10",
@@ -47692,7 +47054,7 @@
       "title_ja": "にじさんじ×TOWER RECORDS CAFE",
       "category": "콜라보카페",
       "venue": "TOWER RECORDS CAFE 이케부쿠로점",
-      "map_query": "TOWER RECORDS CAFE 池袋店",
+      "map_query": "東京都豊島区南池袋2-22-1 第三高村ビル1階",
       "start": "2026-12-24",
       "end": "2027-01-24",
       "reservation": "공식 특설 페이지 안내 확인",
@@ -47716,7 +47078,9 @@
       ],
       "thumb_small": "thumbs/8b8f506a5f5bee8e.webp",
       "image_fb": "gfb/8b8f506a5f5bee8e.webp",
-      "image_local": "img/8b8f506a5f5bee8e.webp"
+      "image_local": "img/8b8f506a5f5bee8e.webp",
+      "lat": 35.72789,
+      "lon": 139.713898
     },
     {
       "checked_date": "2026-12-17",
@@ -47732,7 +47096,7 @@
       "title_ja": "にじさんじ×TOWER RECORDS CAFE",
       "category": "콜라보카페",
       "venue": "TOWER RECORDS CAFE 오사카 스테이션 시티점",
-      "map_query": "TOWER RECORDS CAFE 大阪ステーションシティ店",
+      "map_query": "大阪府大阪市北区梅田3-1-1 大阪ステーションシティ サウスゲートビルディング15F",
       "start": "2026-12-24",
       "end": "2027-01-24",
       "reservation": "공식 특설 페이지 안내 확인",
@@ -47756,7 +47120,9 @@
       ],
       "thumb_small": "thumbs/8b8f506a5f5bee8e.webp",
       "image_fb": "gfb/8b8f506a5f5bee8e.webp",
-      "image_local": "img/8b8f506a5f5bee8e.webp"
+      "image_local": "img/8b8f506a5f5bee8e.webp",
+      "lat": 34.701881,
+      "lon": 135.496338
     },
     {
       "checked_date": "2026-12-17",
@@ -48048,7 +47414,7 @@
       "title_ja": "KADOKAWA×OIOI 邪神感謝祭2026",
       "category": "팝업스토어",
       "venue": "긴시초 마루이 1층 이벤트 스페이스",
-      "map_query": "錦糸町マルイ",
+      "map_query": "東京都墨田区江東橋3-9-10",
       "start": "2026-12-19",
       "end": "2026-12-27",
       "reservation": "불필요 (자유 입장 예정)",
@@ -48068,8 +47434,8 @@
           "checked": "2026-12-17"
         }
       ],
-      "lat": 37.4928,
-      "lon": 139.9188,
+      "lat": 35.695351,
+      "lon": 139.813736,
       "thumb_small": "thumbs/47600c413cb0e0f9.webp",
       "image_fb": "gfb/47600c413cb0e0f9.webp",
       "image_local": "img/47600c413cb0e0f9.webp"
@@ -48254,7 +47620,7 @@
       "title_ja": "黒子のバスケ×GiGOコラボカフェ",
       "category": "콜라보카페",
       "venue": "GiGO 콜라보 카페 이케부쿠로 2호관 · GiGO 아키하바라 2호관(스탠드)",
-      "map_query": "GiGOコラボカフェ池袋2号館",
+      "map_query": "東京都豊島区東池袋1-21-1 ラグーン池袋ビル B2",
       "start": "2026-12-19",
       "end": "2027-02-21",
       "reservation": "불필요",
@@ -48276,7 +47642,9 @@
       ],
       "thumb_small": "thumbs/bb3a7f5dd23fdc12.webp",
       "image_fb": "gfb/bb3a7f5dd23fdc12.webp",
-      "image_local": "img/bb3a7f5dd23fdc12.webp"
+      "image_local": "img/bb3a7f5dd23fdc12.webp",
+      "lat": 35.730133,
+      "lon": 139.716003
     },
     {
       "checked_date": "2026-12-17",
@@ -48292,7 +47660,7 @@
       "title_ja": "黒子のバスケ×GiGOコラボカフェ",
       "category": "콜라보카페",
       "venue": "GiGO 오사카 도톤보리 본점 (콜라보 카페 스탠드)",
-      "map_query": "GiGO大阪道頓堀本店",
+      "map_query": "大阪府大阪市中央区道頓堀1-8-22 道頓座ビル",
       "start": "2026-12-19",
       "end": "2027-02-21",
       "reservation": "불필요",
@@ -48314,7 +47682,9 @@
       ],
       "thumb_small": "thumbs/bb3a7f5dd23fdc12.webp",
       "image_fb": "gfb/bb3a7f5dd23fdc12.webp",
-      "image_local": "img/bb3a7f5dd23fdc12.webp"
+      "image_local": "img/bb3a7f5dd23fdc12.webp",
+      "lat": 34.668686,
+      "lon": 135.50174
     },
     {
       "checked_date": "2026-12-17",
@@ -48722,7 +48092,7 @@
       "title_ja": "KAMEN RIDER 55th Anniversary × COFFEE COLLABORATION CAFE",
       "category": "콜라보카페",
       "venue": "아오미 커피 이케부쿠로·간다·이이다바시·구단·진보초점 (본점·TOC아리아케점은 1/29까지)",
-      "map_query": "青海珈琲 池袋店",
+      "map_query": "東京都豊島区池袋2-18-1 タムラ第一ビル 1F",
       "start": "2027-01-07",
       "end": "2027-01-31",
       "reservation": "불필요 (테이크아웃 포함)",
@@ -48744,7 +48114,9 @@
       ],
       "thumb_small": "thumbs/05981a33266b1d56.webp",
       "image_fb": "gfb/05981a33266b1d56.webp",
-      "image_local": "img/05981a33266b1d56.webp"
+      "image_local": "img/05981a33266b1d56.webp",
+      "lat": 35.732117,
+      "lon": 139.706024
     },
     {
       "checked_date": "2026-12-17",
@@ -49497,7 +48869,7 @@
       "title_ja": "BinTRoLL×スイーツパラダイス",
       "category": "콜라보카페",
       "venue": "COLLABO PARADISE 긴자점",
-      "map_query": "COLLABO PARADISE 銀座店",
+      "map_query": "東京都中央区銀座2-4-6 銀座ベルビア館7階",
       "start": "2027-01-23",
       "end": "2027-02-18",
       "reservation": "공식 페이지 예약 안내 확인",
@@ -49519,7 +48891,9 @@
       "notes": "",
       "thumb_small": "thumbs/46bebd39f4bb0d37.webp",
       "image_fb": "gfb/46bebd39f4bb0d37.webp",
-      "image_local": "img/46bebd39f4bb0d37.webp"
+      "image_local": "img/46bebd39f4bb0d37.webp",
+      "lat": 35.673977,
+      "lon": 139.766556
     },
     {
       "checked_date": "2026-12-17",
@@ -49682,7 +49056,7 @@
       "title_ja": "TVアニメ『進撃の巨人』POP UP SHOP＜再響＞",
       "category": "팝업스토어",
       "venue": "TSUTAYA EBISUBASHI 지하 1층 오사카 IP서점",
-      "map_query": "TSUTAYA EBISUBASHI",
+      "map_query": "大阪府大阪市中央区道頓堀1丁目8-1",
       "start": "2026-12-23",
       "end": "2027-01-11",
       "reservation": "불필요",
@@ -49704,7 +49078,9 @@
       ],
       "thumb_small": "thumbs/c48e0e95213fcfbf.webp",
       "image_fb": "gfb/c48e0e95213fcfbf.webp",
-      "image_local": "img/c48e0e95213fcfbf.webp"
+      "image_local": "img/c48e0e95213fcfbf.webp",
+      "lat": 34.668633,
+      "lon": 135.502213
     },
     {
       "checked_date": "2026-12-17",

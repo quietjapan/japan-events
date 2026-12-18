@@ -1,14 +1,21 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "range": [
-    "2026-12-10",
-    "2026-12-16"
+    "2026-12-11",
+    "2026-12-17"
   ],
   "metric": "open_detail(자세히 열람) 이벤트 수, 메인 사이트·본인 접속 제외",
   "items": [
     {
       "match": "conan-diner",
       "title_ko": "명탐정 코난 다이너 (상설 콜라보 레스토랑)",
+      "region": "tokyo",
+      "opens": 7,
+      "users": 5
+    },
+    {
+      "match": "tokyo-bluearchive-tokusetsuten-animate-akiba-annex",
+      "title_ko": "블루 아카이브 특설전 in 애니메이트 아키하바라 ANNEX",
       "region": "tokyo",
       "opens": 4,
       "users": 2
@@ -18,6 +25,48 @@
       "title_ko": "하이큐!! 볼과 함께 카페 (BOX cafe&space 큐플라자 하라주쿠)",
       "region": "tokyo",
       "opens": 2,
+      "users": 1
+    },
+    {
+      "match": "kuji-happykuji-avengers-doomsday",
+      "title_ko": "Happy쿠지 마블 『어벤져스: 둠스데이』",
+      "region": "all",
+      "opens": 1,
+      "users": 1
+    },
+    {
+      "match": "tokyo-shingeki-popup-marui-vol5-shinjuku-marui-men",
+      "title_ko": "TV 애니 『진격의 거인』 POP UP SHOP in 마루이 vol.5 (신주쿠 마루이 멘)",
+      "region": "tokyo",
+      "opens": 1,
+      "users": 1
+    },
+    {
+      "match": "tokyo-iidx-jubeat-popup-volks-akiba",
+      "title_ko": "beatmania IIDX & jubeat POP UP SHOP (보크스 아키하바라)",
+      "region": "tokyo",
+      "opens": 1,
+      "users": 1
+    },
+    {
+      "match": "gbc-animetokyo",
+      "title_ko": "걸즈 밴드 크라이 특별 기획전 (이케부쿠로 · 아니메 도쿄 스테이션)",
+      "region": "tokyo",
+      "opens": 1,
+      "users": 1
+    },
+    {
+      "match": "tokyo-kusuriya-movie-popup-shinjuku-marui-annex",
+      "title_ko": "극장판 약사의 혼잣말 「망비의 비보」 POP UP SHOP (신주쿠 마루이 아넥스)",
+      "region": "tokyo",
+      "opens": 1,
+      "users": 1
+    },
+    {
+      "match": "tokyo-csm-reze-omatsuri-popup-shibuya-modi",
+      "title_ko": "극장판 체인소맨 레제편 OMATSURI POP UP SHOP -한여름의 엔니치- (시부야 모디)",
+      "region": "tokyo",
+      "opens": 1,
       "users": 1
     }
   ]

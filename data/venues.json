@@ -1644,6 +1644,86 @@
       "lat": 33.58991,
       "lon": 130.4204,
       "source": "https://www.hankyu-dept.co.jp/hakata/event/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "錦糸町マルイ",
+        "긴시초 마루이"
+      ],
+      "address": "東京都墨田区江東橋3-9-10",
+      "lat": 35.695351,
+      "lon": 139.813736,
+      "source": "준호 지정 주소 墨田区江東橋3-9-10 (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "TOWER RECORDS CAFE 池袋店",
+        "TOWER RECORDS CAFE 이케부쿠로점"
+      ],
+      "address": "東京都豊島区南池袋2-22-1 第三高村ビル1階",
+      "lat": 35.72789,
+      "lon": 139.713898,
+      "source": "https://towershibuya.jp/news/2026/12/09/238451 (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "TOWER RECORDS CAFE 大阪ステーションシティ店",
+        "TOWER RECORDS CAFE 오사카 스테이션 시티점"
+      ],
+      "address": "大阪府大阪市北区梅田3-1-1 大阪ステーションシティ サウスゲートビルディング15F",
+      "lat": 34.701881,
+      "lon": 135.496338,
+      "source": "https://towershibuya.jp/news/2026/12/09/238451 (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "GiGOコラボカフェ池袋2号館",
+        "GiGO 콜라보 카페 이케부쿠로 2호관"
+      ],
+      "address": "東京都豊島区東池袋1-21-1 ラグーン池袋ビル B2",
+      "lat": 35.730133,
+      "lon": 139.716003,
+      "source": "https://www.gigo.co.jp/shops/cafe-ikebukuro2 (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "GiGO大阪道頓堀本店",
+        "GiGO 오사카 도톤보리 본점"
+      ],
+      "address": "大阪府大阪市中央区道頓堀1-8-22 道頓座ビル",
+      "lat": 34.668686,
+      "lon": 135.50174,
+      "source": "https://www.gigo.co.jp/shops/dotonbori (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "青海珈琲 池袋店",
+        "아오미 커피 이케부쿠로점"
+      ],
+      "address": "東京都豊島区池袋2-18-1 タムラ第一ビル 1F",
+      "lat": 35.732117,
+      "lon": 139.706024,
+      "source": "https://www.aomi-coffee.jp/store/青海珈琲-池袋店/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "COLLABO PARADISE 銀座店",
+        "COLLABO PARADISE 긴자점"
+      ],
+      "address": "東京都中央区銀座2-4-6 銀座ベルビア館7階",
+      "lat": 35.673977,
+      "lon": 139.766556,
+      "source": "https://www.sweets-paradise.jp/shop/collabo-paradise-ginza/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "TSUTAYA EBISUBASHI",
+        "TSUTAYA 에비스바시"
+      ],
+      "address": "大阪府大阪市中央区道頓堀1丁目8-1",
+      "lat": 34.668633,
+      "lon": 135.502213,
+      "source": "https://shibuyatsutaya.tsite.jp/article/2977.html (GSI 주소검색)"
     }
   ]
 }
