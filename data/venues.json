@@ -1989,6 +1989,28 @@
       "lat": 35.72979,
       "lon": 139.713379,
       "source": "https://www.sweets-paradise.jp/shop/ikebukuro/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "イオン八王子滝山",
+        "이온 하치오지 다키야마",
+        "イオン八王子滝山"
+      ],
+      "address": "東京都八王子市滝山町1丁目885-1",
+      "lat": 35.6849,
+      "lon": 139.34146,
+      "source": "https://www.kobitos.com/post/hachiojitakiyama202701"
+    },
+    {
+      "keys": [
+        "YURINAN",
+        "ゆうりんあん",
+        "유린안"
+      ],
+      "address": "東京都渋谷区神宮前1-7-5",
+      "lat": 35.67055,
+      "lon": 139.70586,
+      "source": "https://yurinan.net/blogs/topics/kaze-tsugu"
     }
   ]
 }

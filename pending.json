@@ -1852,6 +1852,34 @@
       "end": null,
       "official_url": "https://gashapon.jp/products/detail.php?jan_code=4570118196811000",
       "pending_reason": "gashapon.jp 접속 실패(TLS)로 발매일 원문 미확인 (2026-12-17)"
+    },
+    {
+      "checked_date": "2026-12-23",
+      "verified_at": "2026-12-23",
+      "source_tier": "official",
+      "lead_source": "이로하 12/23 저녁 제보 (공식 재확인)",
+      "id": "pend-kuji-jojo-goldenwind-standrush",
+      "title_ko": "이치방쿠지 죠죠의 기묘한 모험 황금의 바람 -STAND RUSH!-",
+      "title_ja": "一番くじ ジョジョの奇妙な冒険 黄金の風 -STAND RUSH!-",
+      "category": "쿠지",
+      "area": "전국",
+      "region": "all",
+      "venue": "전국 판매처 (취급점 공식 미기재)",
+      "start": "2027-05-01",
+      "end": null,
+      "price": "1회 850엔 (세금 포함)",
+      "official_url": "https://1kuji.com/products/jojo_27",
+      "source_url": "https://1kuji.com/products/jojo_27",
+      "evidence": [
+        {
+          "url": "https://1kuji.com/products/jojo_27",
+          "tier": "official",
+          "quote": "店頭販売：2027年05月01日(土)より順次発売予定 ■メーカー希望小売価格：1回850円(税10％込)",
+          "checked": "2026-12-23"
+        }
+      ],
+      "notes": "공개된 상품: A상 죠르노 죠바나, B상 G·E·R, C상 브루노 부차라티, D상 S·F, E상 초코라타, F상 세코, 라스트원상 K·C MASTERLISE.",
+      "pending_reason": "공식 확인 완료(발매일·가격·A~F·라스트원상, 상품 사진 있음). 발매가 2027/5/1로 4개월 이상 남아 시기 되면 게시 (2026-12-23, 이로하 제보, 12/11 초 가구야 공주 쿠지와 같은 기준)"
     }
   ],
   "base_date": "2026-11-30"
