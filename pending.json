@@ -13,12 +13,19 @@
       "official_url": "http://kottou-ichi.jp/",
       "source_url": "http://kottou-ichi.jp/",
       "notes": "매주 일요일, 이른 아침~해질녘. 비 오는 날·신사 행사일(11월 도리노이치 등)은 쉬어요 / 11/07 재확인: 근거 보강 보류",
-      "checked_date": "2026-11-17",
+      "checked_date": "2026-12-25",
       "map_query": "",
-      "evidence": [],
+      "evidence": [
+        {
+          "url": "http://kottou-ichi.jp/",
+          "tier": "official",
+          "quote": "花園神社「青空骨董市」は、毎週日曜日朝６時半頃より日没まで開催しております。",
+          "checked": "2026-12-25"
+        }
+      ],
       "source_tier": "",
       "verified_at": "",
-      "pending_reason": "주최 사이트 HTTP 500으로 원문 재취득 실패, 보류 유지 (2026-11-17)",
+      "pending_reason": "주최 페이지가 다시 열려 원문 확인(2026-12-25): 「毎週日曜日朝６時半頃より日没まで開催しております」. 매주 일요일 개최는 확인됐지만 종료일은 주최 페이지에 없어, 기존 종료일 2026/12/27을 공식 확인값으로 게시하지 않고 보류 유지",
       "translation_check": true
     },
     {
@@ -1703,20 +1710,6 @@
       "checked_date": "2026-12-17",
       "translation_check": true,
       "lead_source": "이로하 12/16 저녁 제보 (공식 재확인)",
-      "title_ko": "약사의 혼잣말 POP UP 제3탄 「~연회~」 (로프트 순회)",
-      "title_ja": "薬屋のひとりごと POP UP 第3弾「～宴～」",
-      "category": "팝업스토어",
-      "area": "도쿄",
-      "region": "tokyo",
-      "start": "2026-12-18",
-      "end": null,
-      "official_url": "https://x.com/kusuriya_PR/status/2131397354817495349",
-      "pending_reason": "공식 X만, 종료일·회차 미확인 (2026-12-17)"
-    },
-    {
-      "checked_date": "2026-12-17",
-      "translation_check": true,
-      "lead_source": "이로하 12/16 저녁 제보 (공식 재확인)",
       "title_ko": "슈뢰딩거즈 콜 POP UP (아미아미 이케부쿠로 mini)",
       "title_ja": "シュレディンガーズ・コール POP UP",
       "category": "팝업스토어",
@@ -1880,6 +1873,95 @@
       ],
       "notes": "공개된 상품: A상 죠르노 죠바나, B상 G·E·R, C상 브루노 부차라티, D상 S·F, E상 초코라타, F상 세코, 라스트원상 K·C MASTERLISE.",
       "pending_reason": "공식 확인 완료(발매일·가격·A~F·라스트원상, 상품 사진 있음). 발매가 2027/5/1로 4개월 이상 남아 시기 되면 게시 (2026-12-23, 이로하 제보, 12/11 초 가구야 공주 쿠지와 같은 기준)"
+    },
+    {
+      "checked_date": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "source_tier": "official",
+      "lead_source": "이로하 12/25 저녁 제보 (공식 재확인)",
+      "id": "pend-kuji-twisted-wonderland-animation",
+      "title_ko": "이치방쿠지 디즈니 트위스티드 원더랜드 더 애니메이션",
+      "title_ja": "一番くじ 『ディズニー ツイステッドワンダーランド ザ アニメーション』",
+      "category": "쿠지",
+      "area": "전국",
+      "region": "all",
+      "venue": "세븐일레븐·이토요카도·유메타운 등",
+      "start": "2027-03-20",
+      "end": null,
+      "price": "1회 781엔 (세금 포함)",
+      "official_url": "https://1kuji.com/products/disney_tw9",
+      "source_url": "https://1kuji.com/products/disney_tw9",
+      "notes": "점두 판매 2027/3/20(토)부터 순차 발매 예정. 공식 페이지는 「続報をお楽しみに！」이고, 배너는 「企画進行中!!! 詳細は順次公開予定！」라 상품 라인업·상품 사진이 아직 없어요.",
+      "evidence": [
+        {
+          "url": "https://1kuji.com/products/disney_tw9",
+          "tier": "official",
+          "quote": "店頭販売：2027年03月20日(土)より順次発売予定 ■メーカー希望小売価格：1回781円(税10％込) 続報をお楽しみに！",
+          "checked": "2026-12-25"
+        }
+      ],
+      "pending_reason": "공식 확인(발매일·가격·취급점). 상품 사진·라인업 미공개(「企画進行中」「続報をお楽しみに」)라 쿠지 카드 기준(실제 상품 사진)을 채우지 못해 보류 (2026-12-25, 이로하 12/25 제보)",
+      "translation_check": true
+    },
+    {
+      "checked_date": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "source_tier": "official",
+      "lead_source": "이로하 12/25 저녁 제보 (공식 재확인)",
+      "id": "pend-kuji-boruto-masterlise",
+      "title_ko": "이치방쿠지 BORUTO -보루토- NARUTO NEXT GENERATIONS",
+      "title_ja": "一番くじ BORUTO-ボルト- NARUTO NEXT GENERATIONS",
+      "category": "쿠지",
+      "area": "전국",
+      "region": "all",
+      "venue": "전국 판매처 (취급점 공식 미기재)",
+      "start": "2027-05-22",
+      "end": null,
+      "price": "1회 850엔 (세금 포함)",
+      "official_url": "https://1kuji.com/products/boruto4",
+      "source_url": "https://1kuji.com/products/boruto4",
+      "notes": "점두 판매 2027/5/22(토)부터 순차 발매 예정. 공개된 상품: A상 우즈마키 보루토, B상 우즈마키 나루토(7대 호카게), C상 우치하 사라다, D상 우치하 사스케, 라스트원상 우즈마키 나루토 중입자 모드 MASTERLISE.",
+      "evidence": [
+        {
+          "url": "https://1kuji.com/products/boruto4",
+          "tier": "official",
+          "quote": "店頭販売：2027年05月22日(土)より順次発売予定 ■メーカー希望小売価格：1回850円(税10％込)",
+          "checked": "2026-12-25"
+        }
+      ],
+      "pending_reason": "공식 확인 완료(발매일·가격·A~D·라스트원상, 상품 사진 있음). 발매가 2027/5/22로 4개월 이상 남아 시기 되면 게시 (2026-12-25, 이로하 12/25 제보, 죠죠 쿠지와 같은 기준)",
+      "translation_check": true,
+      "thumbnail": "https://assets.1kuji.com/uploads/product_item/image/107886/128e363a-3abd-485d-ad14-adabfd8ae3ff.webp",
+      "thumbnail_source": "https://1kuji.com/products/boruto4"
+    },
+    {
+      "checked_date": "2026-12-25",
+      "verified_at": "2026-12-25",
+      "source_tier": "official",
+      "lead_source": "이로하 12/25 저녁 제보 (공식 재확인)",
+      "id": "pend-kuji-furyu-touken-noodle-8",
+      "title_ko": "후류쿠지 도검난무 ONLINE ~누들 스토퍼의 진 그 8~",
+      "title_ja": "フリューくじ 刀剣乱舞ONLINE ～ぬーどるストッパーの陣 其ノ八～",
+      "category": "쿠지",
+      "area": "전국",
+      "region": "all",
+      "venue": "점포 (취급 점포 공식 「−」)",
+      "start": "2027-01-30",
+      "end": null,
+      "price": "1회 850엔 (세금 포함)",
+      "official_url": "https://furyuprize.com/kuji/lineup/44200",
+      "source_url": "https://furyuprize.com/kuji/lineup/44200",
+      "notes": "2027/1/30(토)부터 순차 발매. 라인업: A상 야만바기리 쿠니히로, B상 오오쿠리카라 축장 ver. 누들 스토퍼 피규어, C상 축장 빅 목욕 타월, 라스트겟상 야만바기리 쿠니히로 축장 ver. 누들 스토퍼 피규어 ~선잠 ver.~ 등. 공식 페이지 이미지는 키 비주얼 1장뿐이고 상품 사진은 없어요.",
+      "evidence": [
+        {
+          "url": "https://furyuprize.com/kuji/lineup/44200",
+          "tier": "official",
+          "quote": "2027年1月30日(土)より順次発売 1回 850円（税込）",
+          "checked": "2026-12-25"
+        }
+      ],
+      "pending_reason": "공식 확인(발매일·가격·라인업). 공식 페이지에 실제 상품 사진이 없고 키 비주얼만 있어 쿠지 카드 기준(실제 상품 사진)을 채우지 못해 보류 (2026-12-25, 이로하 12/25 제보)",
+      "translation_check": true
     }
   ],
   "base_date": "2026-11-30"

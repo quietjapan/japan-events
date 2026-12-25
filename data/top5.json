@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-25",
   "range": [
-    "2026-12-16",
-    "2026-12-22"
+    "2026-12-18",
+    "2026-12-24"
   ],
   "metric": "open_detail(자세히 열람) 이벤트 수, 메인 사이트·본인 접속 제외",
   "items": [
@@ -10,22 +10,8 @@
       "match": "conan-diner",
       "title_ko": "명탐정 코난 다이너 (상설 콜라보 레스토랑)",
       "region": "tokyo",
-      "opens": 13,
-      "users": 9
-    },
-    {
-      "match": "tokyo-bluearchive-tokusetsuten-animate-akiba-annex",
-      "title_ko": "블루 아카이브 특설전 in 애니메이트 아키하바라 ANNEX",
-      "region": "tokyo",
-      "opens": 4,
-      "users": 2
-    },
-    {
-      "match": "kuji-happykuji-avengers-doomsday",
-      "title_ko": "Happy쿠지 마블 『어벤져스: 둠스데이』",
-      "region": "all",
-      "opens": 2,
-      "users": 2
+      "opens": 10,
+      "users": 7
     },
     {
       "match": "tokyo-naruto-shippuden-popup-tat-harajuku",
@@ -35,11 +21,18 @@
       "users": 2
     },
     {
-      "match": "tokyo-shingeki-popup-marui-vol5-shinjuku-marui-men",
-      "title_ko": "TV 애니 『진격의 거인』 POP UP SHOP in 마루이 vol.5 (신주쿠 마루이 멘)",
+      "match": "tokyo-kaguyahime-tsukuyomi-yamaha-shibuya",
+      "title_ko": "초(超) 가구야 공주! 츠쿠요미 감사제 (Yamaha Sound Crossing Shibuya)",
       "region": "tokyo",
       "opens": 2,
-      "users": 2
+      "users": 1
+    },
+    {
+      "match": "osaka-lovelive-gigo-cafestand-dotonbori",
+      "title_ko": "GiGO 콜라보 카페 스탠드 러브라이브! 시리즈 (오사카 도톤보리)",
+      "region": "osaka",
+      "opens": 1,
+      "users": 1
     },
     {
       "match": "tokyo-lovelive-gigo-cafe-akihabara3",
@@ -49,29 +42,36 @@
       "users": 1
     },
     {
-      "match": "tokyo-iidx-jubeat-popup-volks-akiba",
-      "title_ko": "beatmania IIDX & jubeat POP UP SHOP (보크스 아키하바라)",
+      "match": "kuji-happykuji-avengers-doomsday",
+      "title_ko": "Happy쿠지 마블 『어벤져스: 둠스데이』",
+      "region": "all",
+      "opens": 1,
+      "users": 1
+    },
+    {
+      "match": "tokyo-ranma-jusenkyo-popup-shibuya-tsutaya",
+      "title_ko": "TV 애니 「란마 1/2」 POPUP SHOP ~주천향에 어서 오세요!~ (SHIBUYA TSUTAYA)",
       "region": "tokyo",
       "opens": 1,
       "users": 1
     },
     {
-      "match": "gbc-animetokyo",
-      "title_ko": "걸즈 밴드 크라이 특별 기획전 (이케부쿠로 · 아니메 도쿄 스테이션)",
+      "match": "tokyo-tougenanki-tower-records-vol2-shibuya",
+      "title_ko": "TV 애니 『도원암귀』 POP UP SHOP IN TOWER RECORDS Vol.2 (타워레코드 시부야점)",
       "region": "tokyo",
       "opens": 1,
       "users": 1
     },
     {
-      "match": "tokyo-kusuriya-movie-popup-shinjuku-marui-annex",
-      "title_ko": "극장판 약사의 혼잣말 「망비의 비보」 POP UP SHOP (신주쿠 마루이 아넥스)",
+      "match": "tokyo-shingeki-popup-marui-vol5-shinjuku-marui-men",
+      "title_ko": "TV 애니 『진격의 거인』 POP UP SHOP in 마루이 vol.5 (신주쿠 마루이 멘)",
       "region": "tokyo",
       "opens": 1,
       "users": 1
     },
     {
-      "match": "tokyo-csm-reze-omatsuri-popup-shibuya-modi",
-      "title_ko": "극장판 체인소맨 레제편 OMATSURI POP UP SHOP -한여름의 엔니치- (시부야 모디)",
+      "match": "tokyo-ultraman-60th-popup-divercity",
+      "title_ko": "ULTRAMAN 60th ANNIVERSARY POP-UP STORE (다이버시티 도쿄 플라자)",
       "region": "tokyo",
       "opens": 1,
       "users": 1
@@ -84,6 +84,13 @@
       "users": 1
     },
     {
+      "match": "tokyo-mymelody-sunao-exhibition-ginza-sony-park",
+      "title_ko": "마이멜로디 「좋아하는 것에 솔직하게 살고 있어 展」 (긴자 소니파크)",
+      "region": "tokyo",
+      "opens": 1,
+      "users": 1
+    },
+    {
       "match": "tokyo-bushiroad-creative-discover-your-faves-sootang",
       "title_ko": "부시로드 크리에이티브 POP UP EVENT 「DISCOVER YOUR FAVES!!」 (SOOTANG HOBBY 오모테산도)",
       "region": "tokyo",
@@ -91,23 +98,16 @@
       "users": 1
     },
     {
-      "match": "우케쓰의 이상한 세계전。 (데라다 창고 G1빌딩)",
-      "title_ko": "우케쓰의 이상한 세계전。 (데라다 창고 G1빌딩)",
+      "match": "tokyo-sakamotodays-fairytale-eeo-2701",
+      "title_ko": "사카모토 데이즈 동화 POP UP STORE (이케부쿠로 P'PARCO eeo)",
       "region": "tokyo",
       "opens": 1,
       "users": 1
     },
     {
-      "match": "kuji-mrsgreenapple4",
-      "title_ko": "이치방쿠지 Mrs. GREEN APPLE ～SCENT OF WINTER～",
-      "region": "all",
-      "opens": 1,
-      "users": 1
-    },
-    {
-      "match": "kuji-disney-toy9",
-      "title_ko": "이치방쿠지 〈토이 스토리〉 Toys' Glorious Memories",
-      "region": "all",
+      "match": "tokyo-shirotan-nonbiri-fuwafuwa-skytree",
+      "title_ko": "시로탄 느긋느긋 푹신푹신전 (도쿄 스카이트리)",
+      "region": "tokyo",
       "opens": 1,
       "users": 1
     }

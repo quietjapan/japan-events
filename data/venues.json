@@ -2011,6 +2011,116 @@
       "lat": 35.67055,
       "lon": 139.70586,
       "source": "https://yurinan.net/blogs/topics/kaze-tsugu"
+    },
+    {
+      "keys": [
+        "에오르제아 카페 in Akihabara TOKYO",
+        "エオルゼアカフェ in Akihabara"
+      ],
+      "address": "東京都千代田区外神田1-1-10 パセラリゾーツAKIBAマルチエンターテインメント2F",
+      "source": "https://paselabo.pasela.co.jp/ff_eorzea/",
+      "lat": 35.69787,
+      "lon": 139.77039
+    },
+    {
+      "keys": [
+        "에오르제아 카페 in OSAKA",
+        "エオルゼアカフェ in OSAKA"
+      ],
+      "address": "大阪府大阪市中央区道頓堀1-4-27 パセラリゾーツなんば道頓堀店5F",
+      "source": "https://paselabo.pasela.co.jp/ff_eorzea/",
+      "lat": 34.6687,
+      "lon": 135.50413
+    },
+    {
+      "keys": [
+        "시부야 산젠리 옛 부지",
+        "三千里跡地"
+      ],
+      "address": "東京都渋谷区神南1-23-8",
+      "source": "https://eventvenues-shibuya.jp/jp/place/machinaka/sanzenri-atochi/",
+      "lat": 35.65962,
+      "lon": 139.70084
+    },
+    {
+      "keys": [
+        "긴자 미쓰코시 신관",
+        "銀座三越"
+      ],
+      "address": "東京都中央区銀座4-6-16",
+      "source": "https://www.mitsukoshi.mistore.jp/ginza/access.html",
+      "lat": 35.67158,
+      "lon": 139.76559
+    },
+    {
+      "keys": [
+        "Space Travelium TeNQ",
+        "TeNQ"
+      ],
+      "address": "東京都文京区後楽1-3-61",
+      "source": "https://www.tokyo-dome.co.jp/tenq/access/",
+      "lat": 35.70315,
+      "lon": 139.75215
+    },
+    {
+      "keys": [
+        "GiGO 아키하바라 5호관",
+        "GiGO秋葉原5号館"
+      ],
+      "address": "東京都千代田区外神田1-10-1 吉葉無線ビル",
+      "source": "https://www.gigo.co.jp/shops/akihabara5",
+      "lat": 35.69875,
+      "lon": 139.7706
+    },
+    {
+      "keys": [
+        "GiGO 난바 아비온",
+        "GiGO難波アビオン"
+      ],
+      "address": "大阪府大阪市浪速区難波中2-3-15 ＭＭＯビル",
+      "source": "https://www.gigo.co.jp/shops/namba-avion",
+      "lat": 34.66283,
+      "lon": 135.50328
+    },
+    {
+      "keys": [
+        "GiGO 후쿠오카 덴진",
+        "GiGO福岡天神"
+      ],
+      "address": "福岡県福岡市中央区天神2-7-6 DADAビル",
+      "source": "https://www.gigo.co.jp/shops/fukuoka-tenjin",
+      "lat": 33.58973,
+      "lon": 130.39664
+    },
+    {
+      "keys": [
+        "기타센주 마루이",
+        "北千住マルイ"
+      ],
+      "address": "東京都足立区千住3-92",
+      "source": "https://www.yojiya.co.jp/archives/shop/220 (北千住マルイ 내 점포 주소)",
+      "lat": 35.75108,
+      "lon": 139.80456
+    },
+    {
+      "keys": [
+        "BOX cafe&space GEMS 시부야점",
+        "GEMS渋谷"
+      ],
+      "address": "東京都渋谷区渋谷3-27-11",
+      "source": "https://r.gnavi.co.jp/mt9ykt4k0000/",
+      "lat": 35.65561,
+      "lon": 139.7045
+    },
+    {
+      "keys": [
+        "아트레 각 관 (시나가와",
+        "アトレ品川"
+      ],
+      "address": "東京都港区港南2-18-1",
+      "source": "https://www.atre.co.jp/shinagawa/access (여러 관 중 시나가와 기준)",
+      "lat": 35.62894,
+      "lon": 139.74078
     }
   ]
 }

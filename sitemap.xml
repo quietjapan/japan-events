@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://quietjapan.github.io/japan-events/</loc><lastmod>2026-12-23</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/</loc><lastmod>2026-12-25</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/11jhbx1/</loc><lastmod>2026-10-16</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/11ntjg7/</loc><lastmod>2026-10-19</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/12b9ptq/</loc><lastmod>2026-10-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -52,6 +52,7 @@
   <url><loc>https://quietjapan.github.io/japan-events/i/9ra042/</loc><lastmod>2026-10-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/all-animedia-2026-12/</loc><lastmod>2026-11-11</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/all-animedia-2027-01/</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/all-deco27-round1-collab/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/all-gacha-aipri-mejirushi-mascot-2/</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/all-gacha-bluelock-machiboke2/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/all-gacha-carebears-illit-figure-mascot/</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -59,6 +60,7 @@
   <url><loc>https://quietjapan.github.io/japan-events/i/all-gacha-ccsakura-fashion-ring/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/all-gacha-chainsawman-reze-machiboke/</loc><lastmod>2026-11-05</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/all-gacha-chainsawman-reze-pochita-dancing/</loc><lastmod>2026-11-24</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/all-gacha-chillasart-character-print-nuigurumi/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/all-gacha-daikonoroshi-neko-mejirushi/</loc><lastmod>2026-11-27</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/all-gacha-defofig-kusuriya-resale/</loc><lastmod>2026-11-22</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/all-gacha-defora-umamusume-keyholder/</loc><lastmod>2026-11-22</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -105,14 +107,25 @@
   <url><loc>https://quietjapan.github.io/japan-events/i/all-gacha-y906145/</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/all-gacha-y909801/</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/all-gacha-y910616/</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/all-hundrednote-2026winter-random-bromide-famima-print-1/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/all-karekore-memento-mori-lawson-print/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/all-kojikoji-november-seven-print/</loc><lastmod>2026-11-06</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/all-lala-2027-02/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/all-medalist-random-bromide-seven-print-1/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/all-nakayoshi-2027-02/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/all-newtype-2026-12/</loc><lastmod>2026-11-09</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/all-newtype-2027-01/</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/all-nintama-33-scene-bromide-famima-print-9/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/all-nitrochiral-karaoke-tetsujin-collab/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/all-obakeidoro-kuroboshi-eprint/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/all-parako-case-file-paranormal-lawson-print/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/all-pash-2027-01/</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/all-ribon-2027-02/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/all-shingeki-levi-birthday-photo-eprint/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/all-starrail-aha-animate-fair/</loc><lastmod>2026-11-09</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/all-suisei-once-upon-stellar-seven-print/</loc><lastmod>2026-11-06</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/all-sutapora-random-bromide-famima-print-4/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/all-tamonn-scene-bromide-famima-print-11-13/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/apeqvj/</loc><lastmod>2026-10-22</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/boukyaku-battery-sharecafe-harakado/</loc><lastmod>2026-10-24</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/chiikawa-park-xmas-2026/</loc><lastmod>2026-10-24</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -130,8 +143,10 @@
   <url><loc>https://quietjapan.github.io/japan-events/i/fukuoka-code-geass-20th-exhibition/</loc><lastmod>2026-11-19</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/fukuoka-dozle-holiday-market-hmv-hakata/</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/fukuoka-drstone-science-on-ice-cafe-oris/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/fukuoka-fate-strange-fake-gigo-popup-tenjin/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/fukuoka-gakuen-idolmaster-lalaport-fukuoka/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/fukuoka-gakumas-gearbeat-popup-hakata-bt/</loc><lastmod>2026-11-20</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/fukuoka-gatchaman-metal-canvas-art-tenjin/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/fukuoka-ginpachi3z-popup-tvtokyo-honpo-hakata/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/fukuoka-gintama-plaza-loft-tenjin/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/fukuoka-given-exhibition-encore-popup-lachic/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -150,6 +165,7 @@
   <url><loc>https://quietjapan.github.io/japan-events/i/fukuoka-kurobas-gigo-cafe-2612-tenjin/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/fukuoka-kuroshitsuji-20th-gratte-1/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/fukuoka-kusuriya-movie-cafe-then-hakata/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/fukuoka-kusuriya-popup-utage-tenjin-loft/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/fukuoka-kusuriya-tv-popup-hakata-marui/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/fukuoka-lovelive-gigo-cafestand-tenjin/</loc><lastmod>2026-11-11</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/fukuoka-mahoyaku-7th-store-hakatamarui/</loc><lastmod>2026-11-27</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -213,6 +229,8 @@
   <url><loc>https://quietjapan.github.io/japan-events/i/kuji-happykuji-tomandjerry6/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/kuji-harrypotter6/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/kuji-hololive-fs/</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/kuji-ichibankuji-koidomo-chokotto/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/kuji-ichibankuji-shigureui-sweet-moments/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/kuji-jra/</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/kuji-keroro3/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/kuji-konjiki-no-gash/</loc><lastmod>2026-10-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -264,22 +282,27 @@
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-chiikawa-pocket-popup5-tennoji-mio/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-danganronpa-orihara-namba-marui/</loc><lastmod>2026-11-13</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-digimon-adventure-dark-popup-kiddyland-umeda/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/osaka-disney-marie-oh-my-cafe-shinsaibashi/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-dozle-holiday-market-hmv-namba/</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-dq-dive-cafelab-granfront/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-dqm4-cafe-sqex-popup-osaka/</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-drstone-popup-abeno-rakubasu/</loc><lastmod>2026-11-02</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-drstone-sweets-paradise-tennoji-mio/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-eigyoudesukara-popup-manga10-tennoji/</loc><lastmod>2026-11-27</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/osaka-eorzea-cafe-fanfest2026-kinen-osaka/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-estherbunny-mymelody-popup-lucua1100/</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/osaka-fate-strange-fake-gigo-popup-namba-avion/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-frieren-winter-journey-boxcafe/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-gachagacha-ten-namba-skyo/</loc><lastmod>2026-11-13</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-gakumas-gearbeat-popup-nipponbashi/</loc><lastmod>2026-11-20</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-garupan-retropop-sharecafe-bigstep/</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/osaka-gatchaman-metal-canvas-art-shinsaibashi/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-gintama-plaza-loft-umeda/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-gits-charadri-nipponbashi-2701/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-glitch-collection-popup-shinsaibashi-parco/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-gnosia-cafe-dqo-loop3-nipponbashi/</loc><lastmod>2026-11-21</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-gyakuten-saiban-25th-cafe-epictale/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/osaka-gyaruneko-kiddyland-umeda/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-hagaren-yominotsugai-ten-umeda/</loc><lastmod>2026-11-27</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-haikyu-ball-cafe-boxcafe-kitte/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-hanakappa-vv-popup-tennoji-mio/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -314,6 +337,7 @@
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-kuroshitsuji-20th-gratte-1/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-kusuriya-movie-baseyard-lucua-abeno/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-kusuriya-movie-cafe-boxcafe-hepfive/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/osaka-kusuriya-popup-utage-umeda-loft/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-kyuketsuki-thechara-cafe-2612/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-lesserafim-pureflow-popup-shinsaibashi-parco/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/osaka-linefriends-restaurant-gai-namba-marui/</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -421,6 +445,7 @@
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-bluelock-animatecafe-stand-hareza/</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-bluelock-caravan-2027-shibuya-modi/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-bluelock-chara-cafe-grandscape-ikebukuro/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-bocchi-kikuri-fukazake-popup-shinjuku-marui-annex/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-boueibu-eternal-love-popup2-medicos-shinjuku/</loc><lastmod>2026-11-21</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-boukyaku-popup-medicos-shinjuku-2701/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-bproject-11th-popup-shinjuku-marui-annex/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -432,10 +457,12 @@
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-chiikawa-clinic-ginza/</loc><lastmod>2026-11-13</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-chiikawa-clinic-tokyoeki/</loc><lastmod>2026-11-13</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-chiikawa-pocket-popup5-seibu-ikebukuro/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-chiikawa-popup-kitasenju-marui/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-chiikawa-tokyobanana-popup-ueno/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-chiikawapark-valentine-greeting-2027/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-cho-kaguyahime-tokyo-dome-city/</loc><lastmod>2026-11-05</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-cityhunter-midnight-rendezvous-hands-shinjuku/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-crayon-shinchan-cafe-sunday-brunch-kichijoji/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-creamy-mami-tokimeki-popup-hmv-shibuya/</loc><lastmod>2026-11-18</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-csm-reze-omatsuri-popup-shibuya-modi/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-cyberpunk-edgerunners2-popup-shinjuku-marui-annex/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -448,6 +475,7 @@
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-dgrayman-sanrio-popup-yurakucho-2612/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-digimon-adventure-dark-popup-kiddyland-harajuku/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-digimon-tamers-popup-volks-akiba/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-disney-marie-oh-my-cafe-gems-shibuya/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-dozle-holiday-market-hmv-shibuya/</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-dq-island-popup-annex-aoyama/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-dqm4-cafe-sqex-cafeshop-shinjuku/</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -456,12 +484,15 @@
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-drstone-science-on-ice-cafe-xcafe/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-drstone-sweets-paradise-solado-harajuku/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-drstone-ten-kagaku-oukoku-museum-sunshine/</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-eorzea-cafe-fanfest2026-kinen-akihabara/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-fate-strange-fake-gigo-popup-akihabara5/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-ff40th-exhibition-tokyo-national-museum/</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-frieren-winter-journey-boxcafe/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-full-throttle4-cafe-shibuya109/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-gakuen-idolmaster-lalaport-toyosu/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-gakumas-gearbeat-popup-atre-akihabara/</loc><lastmod>2026-11-20</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-garupan-retropop-sharecafe-harakado/</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-gatchaman-metal-canvas-art-shibuya/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-genshin-cafe-yurakucho-marui/</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-ginpachi3z-popup-tvtokyo-honpo-tokyo/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-gintama-plaza-loft-shibuya/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -470,10 +501,12 @@
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-gits-charadri-akihabara-2701/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-gnosia-cafe-dqo-loop3-akihabara/</loc><lastmod>2026-11-21</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-gochiusa-atre-desuka-akihabara-2026/</loc><lastmod>2026-11-21</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-golden-kamuy-anime-exhibition-sunshine/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-golden-kamuy-valentine-popup-yurakucho-marui/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-gotoubun-10th-scene-photospot-hmv-shibuya/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-growupshow-collab-curemaid/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-gyakuten-saiban-25th-cafe-charaum/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-gyaruneko-kiddyland-harajuku/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-haikyu-all-challengers-event-zerobase/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-haikyu-ball-cafe-boxcafe-harajuku/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-hanakappa-vv-popup-kameido-clock/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -515,11 +548,13 @@
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-kaze-tsugu-yurinan-harajuku/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-kekkaishi-popup-shibuya-tsutaya/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-kimetsu-rerun-cafe-yukaku-1/</loc><lastmod>2026-11-20</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-kimi-to-uchu-tenq-exhibition/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-kinnikuman-favorite-collection-popup-tac/</loc><lastmod>2026-11-19</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-kinpri-kuppyramune-amocafe-ikebukuro/</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-kizumono-hanayome-charaum-ikebukuro/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-kizumono-hanayome-medicos-shop-shibuya/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-kobitozukan-kobitofes-aeon-hachioji-takiyama/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-kochikame-shin-popup-amnibus-blue/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-kodocha-popup-loft-vol2-ikebukuro/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-koias-popup-kirara-fuz-store-shinjuku/</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-korinojoheki-popup-medicos-shinjuku/</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -530,6 +565,7 @@
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-kusuriya-movie-cafe-boxcafe-ikebukuro/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-kusuriya-movie-popup-shinjuku-marui-annex/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-kusuriya-movie-popup-toppa-base-akiba/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-kusuriya-popup-utage-shibuya-loft/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-kyuketsuki-thechara-cafe-2612/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-lightnovel-exhibition-2027-shibuya-tsutaya/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-lisagas-french-heart-popup-keio/</loc><lastmod>2026-11-22</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -554,18 +590,22 @@
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-manosaba-winter-onlyshop-akiba/</loc><lastmod>2026-10-29</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-mato-seihei-slave2-popup-ueno-marui/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-matsui-yusei-gengaten-yurakucho-marui/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-medalist-popup-amnibus-green/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-medalist-treevillage-cafe-tokyo/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-meitantei-precure-cafe-sweetspara-shinjuku/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-miku-piapro-sweet-cake-tea-room-shibuya/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-milkysubway-chugai-grace-cafe-shibuya/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-milkysubway-joypolis/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-mojojojo-cafe-lumineest-shinjuku/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-moriarty-ten-10th-ikebukuro-animate/</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-mwam-pop-up-mission-cafe-shibuya-tsutaya/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-mymelody-sunao-exhibition-ginza-sony-park/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-nagano-market-popup-machida-jorna/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-nakamurakun-cafe-mixxgarden-ikebukuro/</loc><lastmod>2026-11-21</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-naruto-shippuden-popup-tat-harajuku/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-natsume-popup-loft4-ikebukuro/</loc><lastmod>2026-11-21</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-needygirl-noemie-popup-yurakucho-marui/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-nelke-popup-costume-exhibition-9-10-hibiya/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-newpsg-stellamap-cafe-akihabara/</loc><lastmod>2026-11-27</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-nijigasaki-aquacity-odaiba-tokimeki-fes/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-nijisanji-sweetspara17-shinjuku/</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -580,6 +620,7 @@
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-ojarumaru-pompompurin-premiumshop-ikebukuro/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-oni-no-hanayome-popup-shosen/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-onimai-popup-themepark-volks-akiba/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-onimusha-way-of-sword-capcom-cafe-ikebukuro/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-ooe-switch-gratte/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-ooe-themepark-popup-medicos-shibuya/</loc><lastmod>2026-11-27</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-orangeroad-takada-akemi-artbook-edition88/</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -589,6 +630,7 @@
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-otomate-market-winter2026-shinjuku-marui-annex/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-owarinoseraph-dressup-popup-shinjuku-marui/</loc><lastmod>2026-11-20</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-paradox-live-on-stage-popup-shinjuku-marui-annex/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-patlabor-2027-newyear-popup-kinshicho-marui/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-persona30-kei-mochizuki-shibuya-loft/</loc><lastmod>2026-11-18</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-petitcure-collabo-paradise-shinjuku-annex/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-phineas-ferb-popup-characolle-sakurastage/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -620,6 +662,7 @@
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-sengoku-alive-35th-gratte/</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-sf6-hololive-cafe3-capcomcafe-ikebukuro/</loc><lastmod>2026-11-19</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-sgpd-popup-store-2027-yurakucho-marui/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-shaun-atre-winter-carnival-2027/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-shinepost-winter-popup-shinjuku-market-space/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-shingeki-loft-vol3-ikebukuro/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-shingeki-popup-marui-vol5-shinjuku-marui-men/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -637,9 +680,11 @@
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-skiphix-debut-popup-openbase-shibuya/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-sonic-kanahei-popup-champdeherbe-ueno/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-specialite-woat-popup-shibuya-modi/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-spotify-kusuriya-neko-oto-yakkyoku-shibuya/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-spyfamily-masquerade-popup-shibuya-tsutaya/</loc><lastmod>2026-11-11</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-sugushinu-ten-final-kichijoji/</loc><lastmod>2026-11-13</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-symphogear-apron-cafe-sharecafe-yurakucho/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-tabekko-dobutsu-land-popup-ginza-mitsukoshi/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-takagi-popup-tower-shinjuku-vol2/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-takahashi-kazuki-yugioh-artworks-exhibition/</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-tanmoshi-s2-collab-curemaid/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -688,6 +733,7 @@
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-yukanclub-exhibition-yurakucho-marui/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-yurionice-10th-animatecafe-stand-ikebukuro4/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-yurionice-10th-gratte/</loc><lastmod>2026-11-27</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-yurionice-victors-table-ginza/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tokyo-zombie-sagashitemasu-popup-amnibus-blue/</loc><lastmod>2026-11-22</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/tqx46u/</loc><lastmod>2026-10-22</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://quietjapan.github.io/japan-events/i/u5lzkb/</loc><lastmod>2026-10-19</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
