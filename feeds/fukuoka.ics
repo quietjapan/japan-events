@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:fukuoka-kimetsu-tsuioku-crossstore-2026-10-30@quietjapan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20270112
 SUMMARY:귀멸의 칼날 추억회랑의 길 (Cross Store 하카타)
@@ -24,7 +24,7 @@ LOCATION:캐널시티 하카타 사우스빌딩 B1 반다이남코 Cross St
 END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-jujutsu-world-crossstore-2026-12-04@quietjapan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20270224
 SUMMARY:JUJUTSU KAISEN WORLD 하카타 (주술회전)
@@ -40,7 +40,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-zombieland-saga-movie-1st-gamers-hakata-2026-12-19@quietjapan.g
  ithub.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270105
 SUMMARY:극장판 『좀비랜드 사가 유메긴가 파라다이스』 
@@ -58,7 +58,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-tamagotchi-exhibition-mitsukoshi-2026-12-29@quietjapan.github.i
  o
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20270126
 SUMMARY:대 다마고치전 (후쿠오카 미쓰코시)
@@ -73,7 +73,7 @@ LOCATION:후쿠오카 미쓰코시 9층 미쓰코시 갤러리
 END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-kurobas-buratto-treevillage-2027-01-03@quietjapan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270115
 SUMMARY:쿠로코의 농구 부라토 먹거리 산책 POP UP＆CAFE (트
@@ -89,7 +89,7 @@ LOCATION:트리비리지 하카타점 (캐널시티 오파 하카타 사우
 END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-hinatazaka46-cafe-whask-2026-11-26@quietjapan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20270118
 SUMMARY:히나타자카46 CAFE 2026 (텐진 Whask)
@@ -103,7 +103,7 @@ LOCATION:Whask (텐진 카이탁 스퀘어 가든 2F)
 END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-lovelive-gigo-cafestand-tenjin-2026-11-21@quietjapan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20270412
 SUMMARY:GiGO 콜라보 카페 스탠드 러브라이브! 시리즈 (후쿠
@@ -120,7 +120,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-symphogear-xv-15th-popup-tenjin-loft-2026-12-29@quietjapan.gith
  ub.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20270118
 SUMMARY:전희절창 심포기어 XV 15th Anniversary POP UP in LOFT (텐
@@ -138,7 +138,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-shingeki-ravenblade-cafe-treevillage-2026-12-19@quietjapan.gith
  ub.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261231
 SUMMARY:진격의 거인 레이븐블레이드 카페 in TreeVillage (트
@@ -156,7 +156,7 @@ LOCATION:트리비리지 하카타점 (캐널시티 오파 하카타 사우
 END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-sidem-mfes2026-gratte-lachic-2026-12-01@quietjapan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270114
 SUMMARY:아이돌마스터 SideM Mフェス2026 × 애니메이트 그라
@@ -172,7 +172,7 @@ LOCATION:애니메이트 라식 후쿠오카 텐진 (그라테)
 END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-code-geass-20th-exhibition-2026-12-25@quietjapan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20270126
 SUMMARY:코드기어스 20주년 전시회 (후쿠오카)
@@ -187,7 +187,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-gakumas-gearbeat-popup-hakata-bt-2026-12-24@quietjapan.github.i
  o
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20270112
 SUMMARY:학원 아이돌마스터 팝업스토어 2026 ~Gearbeat Concerto~ 
@@ -204,7 +204,7 @@ LOCATION:아이돌마스터 오피셜숍 하카타 버스터미널점
 END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-bandori-ournotes-gratte-rasic-2026-12-21@quietjapan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20270201
 SUMMARY:BanG Dream! Our Notes × 애니메이트 그라테 (라식 후쿠
@@ -220,7 +220,7 @@ LOCATION:애니메이트 그라테 라식 후쿠오카 텐진
 END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-keroro-charapop-crossstore-2026-12-26@quietjapan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20270118
 SUMMARY:케로로 중사☆ 캐릭터 팝 스토어 (하카타)
@@ -236,26 +236,9 @@ LOCATION:캐널시티 하카타 사우스빌딩 B1 반다이남코 Cross St
  ore 하카타
 END:VEVENT
 BEGIN:VEVENT
-UID:fukuoka-pompompurin-canalcity-christmas-2026-2026-11-26@quietjapan.gith
- ub.io
-DTSTAMP:20261225T111557Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261226
-SUMMARY:폼폼푸린 × 캐널시티 하카타 30주년 XMAS
-DESCRIPTION:함께 30주년을 맞은 캐널시티 하카타와 폼폼푸
- 린의 크리스마스 콜라보예요. 일루미네이션·포토 스폿\
- , 오리지널 굿즈\, 콜라보 카페 메뉴가 있어요.\n공식: htt
- ps://canalcity-event.com/christmas2026/\n자세히: https://quietjapan.git
- hub.io/japan-events/i/fukuoka-pompompurin-canalcity-christmas-2026/
-URL:https://quietjapan.github.io/japan-events/i/fukuoka-pompompurin-canalci
- ty-christmas-2026/
-LOCATION:캐널시티 하카타 관내 각 장소 (B1F 선플라자 스테
- 이지 등)
-END:VEVENT
-BEGIN:VEVENT
 UID:fukuoka-celeru-ten-takahashi-kaito-parco-2026-12-26@quietjapan.github.i
  o
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20270112
 SUMMARY:신기한 세로루 전 created by 다카하시 카이토 (후쿠
@@ -272,7 +255,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-jjk-neon-collection-hakata-marui-2026-12-26@quietjapan.github.i
  o
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20270111
 SUMMARY:주술회전 사멸회유 네온 컬렉션 POP UP SHOP (하카타 
@@ -288,7 +271,7 @@ LOCATION:하카타 마루이 5층 이벤트 스페이스
 END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-sengoku-alive-35th-gratte-2026-12-11@quietjapan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270112
 SUMMARY:전국 A LIVE 3.5주년 기념 × 애니메이트 그라테 (후쿠
@@ -304,7 +287,7 @@ LOCATION:애니메이트 그라테 라식 후쿠오카 텐진
 END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-art-of-miku-popup-hmv-hakata-2026-12-18@quietjapan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261231
 SUMMARY:ART OF MIKU POP-UP SHOP (HMV&BOOKS HAKATA)
@@ -318,26 +301,8 @@ URL:https://quietjapan.github.io/japan-events/i/fukuoka-art-of-miku-popup-h
 LOCATION:HMV&BOOKS HAKATA (하카타 마루이 내)
 END:VEVENT
 BEGIN:VEVENT
-UID:fukuoka-ginpachi3z-popup-tvtokyo-honpo-hakata-2026-12-11@quietjapan.git
- hub.io
-DTSTAMP:20261225T111557Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261228
-SUMMARY:3학년 Z반 긴파치 선생 POP UP SHOP (테레토 혼포 하카
- 타점 · 캐널시티 하카타)
-DESCRIPTION:『3학년 Z반 긴파치 선생』 레트로 팝 새 일러스
- 트·그래프 아트 굿즈 팝업이에요. 새 상품 2\,200엔 구매
- 마다 일러스트 카드(전 10종) 1장을 줘요.\n공식: https://www
- .anime-gintama.com/news/detail.html?id=27119\n자세히: https://quietjapa
- n.github.io/japan-events/i/fukuoka-ginpachi3z-popup-tvtokyo-honpo-hakata/
-URL:https://quietjapan.github.io/japan-events/i/fukuoka-ginpachi3z-popup-tv
- tokyo-honpo-hakata/
-LOCATION:테레토 혼포。 with 테레Q (캐널시티 하카타 노스빌
- 딩 1층)
-END:VEVENT
-BEGIN:VEVENT
 UID:fukuoka-yurionice-10th-gratte-lachic-2026-12-17@quietjapan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20270113
 SUMMARY:유리!!! on ICE 10주년 × 애니메이트 그라테 (라식 후
@@ -354,7 +319,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-nijisanji-sweetspara17-fukuoka-parco-2027-01-08@quietjapan.gith
  ub.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270125
 SUMMARY:니지산지 × 스위츠 파라다이스 콜라보 카페 제17탄
@@ -371,7 +336,7 @@ LOCATION:스위츠 파라다이스 후쿠오카 PARCO점
 END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-mahoyaku-7th-store-hakatamarui-2026-12-25@quietjapan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20270111
 SUMMARY:마법사의 약속 7th Anniversary Store (하카타 마루이)
@@ -386,7 +351,7 @@ LOCATION:하카타 마루이 7층 이벤트 스페이스
 END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-ooe-switch-gratte-2026-12-24@quietjapan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20270125
 SUMMARY:오에(大穢) Nintendo Switch 발매 기념 그라테 (애니메
@@ -403,7 +368,7 @@ LOCATION:애니메이트 라식 후쿠오카 텐진 (라테·쿠키·아이
 END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-kuroshitsuji-20th-gratte-1-2026-12-14@quietjapan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20270201
 SUMMARY:흑집사 20주년 기념 프로젝트 in 애니메이트 개최 
@@ -420,25 +385,9 @@ LOCATION:애니메이트 라식 후쿠오카 텐진 (라테·쿠키·아이
  스)
 END:VEVENT
 BEGIN:VEVENT
-UID:fukuoka-parco-game-culture-fes-2026-12-11@quietjapan.github.io
-DTSTAMP:20261225T111557Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261228
-SUMMARY:PARCO GAME CULTURE FES (후쿠오카 PARCO)
-DESCRIPTION:후쿠오카 PARCO 관 전체에서 열리는 게임 테마 기
- 획이에요. 레벨파이브 등 지역 게임 기업과 함께 시연·
- 레트로 게임 체험 전시·한정 숍·POP UP·관내 체험형 ARG
- 를 열어요.\n공식: https://fukuoka.parco.jp/event/detail/?id=39660\n
- 자세히: https://quietjapan.github.io/japan-events/i/fukuoka-parco-game-
- culture-fes/
-URL:https://quietjapan.github.io/japan-events/i/fukuoka-parco-game-culture-
- fes/
-LOCATION:후쿠오카 PARCO (관 전체)
-END:VEVENT
-BEGIN:VEVENT
 UID:fukuoka-yurionice-10th-animatecafe-stand-lachic-2026-12-17@quietjapan.g
  ithub.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20270113
 SUMMARY:유리!!! on ICE 10주년 × 애니메이트 카페 스탠드 (라
@@ -455,7 +404,7 @@ LOCATION:애니메이트 카페 스탠드 라식 후쿠오카 텐진 (후
 END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-kusuriya-movie-cafe-then-hakata-2026-12-18@quietjapan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270208
 SUMMARY:극장판 약사의 혼잣말 「망비의 비보」 카페 (THEN\;
@@ -474,7 +423,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-given-exhibition-encore-popup-lachic-2026-12-26@quietjapan.gith
  ub.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20270118
 SUMMARY:기븐展 -given exhibition- ENCORE POPUP (애니메이트 라식 
@@ -490,7 +439,7 @@ LOCATION:애니메이트 라식 후쿠오카 텐진점 (라식 8층)
 END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-milkysubway-popup-hakata-marui-2026-12-26@quietjapan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20270112
 SUMMARY:은하특급 밀키☆서브웨이 POP UP STORE (하카타 마루
@@ -507,7 +456,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-ouke-monshou-50th-gengaten-hakata-marui-2027-01-16@quietjapan.g
  ithub.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270201
 SUMMARY:연재 50주년 기념 『왕가의 문장』 원화전 (하카타 
@@ -525,7 +474,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-umamusume-houkago-musou-hands-2612-2026-12-18@quietjapan.github
  .io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270112
 SUMMARY:우마무스메 프리티 더비 POP UP SHOP #방과후 무쌍 선
@@ -542,7 +491,7 @@ LOCATION:핸즈 하카타점 (JR 하카타 시티)
 END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-kusuriya-tv-popup-hakata-marui-2027-01-15@quietjapan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270201
 SUMMARY:TV 애니메이션 『약사의 혼잣말』 POP UP SHOP presented 
@@ -558,7 +507,7 @@ LOCATION:하카타 마루이 7층 이벤트 스페이스
 END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-silverpalace-gratte-1-2026-12-11@quietjapan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270125
 SUMMARY:『실버 팰리스』(白銀の城)×그라테 제1탄 (라식 후
@@ -577,7 +526,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-steinsgate-15th-popup-hands-hakata-2026-12-18@quietjapan.github
  .io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270112
 SUMMARY:슈타인즈 게이트 ANIMATION 15주년 POP UP STORE (핸즈 하
@@ -595,7 +544,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-idolish7-harmony-lounge-mofmof-gratte-lachic-2026-12-11@quietja
  pan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270114
 SUMMARY:아이돌리쉬 세븐 Harmony Lounge / 모프모프 퍼레이드 
@@ -614,7 +563,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-usuta-kyosuke-world-popup-aeon-kasuya-2026-12-18@quietjapan.git
  hub.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270124
 SUMMARY:「우스타 쿄스케 월드」 POP UP STORE 후쿠오카 회장 (
@@ -632,7 +581,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-hellokitty-sweets-market-chocolate-daimaru-2027-01-05@quietjapa
  n.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270119
 SUMMARY:HELLO KITTY’S SWEETS MARKET ～Chocolate lovers～ (다이마루 
@@ -650,7 +599,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-horimiya-15th-popup-hakata-marui-2027-01-16@quietjapan.github.i
  o
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270125
 SUMMARY:호리미야 15th POP UP SHOP (하카타 마루이)
@@ -665,7 +614,7 @@ LOCATION:하카타 마루이
 END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-18trip-tree-village-holiday-2027-01-16@quietjapan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270129
 SUMMARY:18TRIP × 트리 빌리지 홀리데이 콜라보 (하카타점)
@@ -681,7 +630,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-utapri-shining-live-switch-gratte-2026-12-17@quietjapan.github.
  io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20270125
 SUMMARY:노래의☆왕자님♪ Shining Live (Nintendo Switch) 발매 기
@@ -699,7 +648,7 @@ LOCATION:애니메이트 그라테 라식 후쿠오카 텐진
 END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-dozle-holiday-market-hmv-hakata-2027-01-15@quietjapan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270125
 SUMMARY:도즐사 POP UP SHOP 『Holiday MARKET』 (HMV&BOOKS HAKATA)
@@ -715,7 +664,7 @@ LOCATION:HMV&BOOKS HAKATA (하카타 마루이 내)
 END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-akai-kawa-popup-tenjin-loft-2027-01-06@quietjapan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270122
 SUMMARY:하늘은 붉은 강가 POP UP STORE in 로프트 (텐진)
@@ -732,7 +681,7 @@ LOCATION:텐진 로프트 (미나 텐진 4층 버라이어티 잡화 매장
 END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-hakata-snoopy-festival-hankyu-2026-12-26@quietjapan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20270112
 SUMMARY:하카타 스누피 페스티벌 (하카타 한큐)
@@ -748,7 +697,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-drstone-science-on-ice-cafe-oris-2027-01-15@quietjapan.github.i
  o
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270201
 SUMMARY:Dr.STONE 콜라보 카페 SCIENCE ON ICE (cafe&bar ORI'S 후쿠오
@@ -763,7 +712,7 @@ LOCATION:cafe&bar ORI'S (구 cafe&bar RINE)
 END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-kurobas-gigo-cafe-2612-tenjin-2026-12-19@quietjapan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270222
 SUMMARY:쿠로코의 농구 × GiGO 콜라보 카페 (GiGO 후쿠오카 텐
@@ -780,7 +729,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-asakura-momo-10th-popup-hmv-hakata-2027-01-22@quietjapan.github
  .io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270201
 SUMMARY:아사쿠라 모모 10th Anniversary Live Tour 2027 “relier” PO
@@ -796,7 +745,7 @@ LOCATION:HMV&BOOKS HAKATA
 END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-gintama-plaza-loft-tenjin-2027-03-24@quietjapan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270428
 SUMMARY:긴타마 PLAZA 「맞서라!」 in 로프트 (텐진 로프트)
@@ -812,7 +761,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-touken-sweets-paradise2-fukuoka-parco-2027-02-13@quietjapan.git
  hub.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270301
 SUMMARY:도검난무 ONLINE × SWEETS PARADISE ~스위트 초코 파티!~ (
@@ -829,7 +778,7 @@ LOCATION:스위츠 파라다이스 후쿠오카 파르코점
 END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-tougenanki-popup-loft-tenjin-2027-03-04@quietjapan.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270323
 SUMMARY:TV 애니 『도원암귀』 POP UP STORE ~with 오니코쿠타이 
@@ -846,7 +795,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-tougenanki-tower-records-vol2-amu-hakata-2027-01-15@quietjapan.
  github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270125
 SUMMARY:TV 애니 『도원암귀』 POP UP SHOP IN TOWER RECORDS Vol.2 (
@@ -864,7 +813,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-medalist-treevillage-cafe-hakata-2027-02-27@quietjapan.github.i
  o
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270312
 SUMMARY:TV 애니 『메달리스트』 스포츠 믹스 카페 in TreeVill
@@ -881,7 +830,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-gakuen-idolmaster-lalaport-fukuoka-2027-01-21@quietjapan.github
  .io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270204
 SUMMARY:학원 아이돌마스터 × 라라포트 (라라포트 후쿠오
@@ -897,7 +846,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-worldtrigger-sweets-paradise-fukuoka-parco-2027-01-27@quietjapa
  n.github.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270212
 SUMMARY:월드 트리거 카페 in SWEETS PARADISE (스위츠 파라다이
@@ -914,7 +863,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-gatchaman-metal-canvas-art-tenjin-2027-01-15@quietjapan.github.
  io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270119
 SUMMARY:과학닌자대 갓차맨 Metal Canvas Art전 (GAAAT GALLERY 후쿠
@@ -931,7 +880,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-fate-strange-fake-gigo-popup-tenjin-2027-03-13@quietjapan.githu
  b.io
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270329
 SUMMARY:Fate/strange Fake × GiGO POP UP STORE (GiGO 후쿠오카 덴진)
@@ -947,7 +896,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fukuoka-kusuriya-popup-utage-tenjin-loft-2027-01-23@quietjapan.github.i
  o
-DTSTAMP:20261225T111557Z
+DTSTAMP:20261228T014123Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270212
 SUMMARY:약사의 혼잣말 POP UP STORE ~연회~ in 로프트 (덴진 로
@@ -960,5 +909,141 @@ DESCRIPTION:로프트를 순회하는 『약사의 혼잣말』 POP UP STOR
 URL:https://quietjapan.github.io/japan-events/i/fukuoka-kusuriya-popup-utag
  e-tenjin-loft/
 LOCATION:덴진 로프트 (미나 덴진)
+END:VEVENT
+BEGIN:VEVENT
+UID:fukuoka-promised-neverland-tree-village-2027-01-30@quietjapan.github.io
+DTSTAMP:20261228T014123Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270212
+SUMMARY:약속의 네버랜드 POP UP SHOP & CAFE (트리 빌리지 하카
+ 타)
+DESCRIPTION:트리 빌리지를 순회하는 『약속의 네버랜드』 P
+ OP UP SHOP & CAFE예요. 데미즈 포스카 선생의 신규 일러스트
+  굿즈와 콜라보 메뉴\, 등신대 패널을 만날 수 있어요.\n
+ 공식: https://tree-village.jp/news/014502.html\n자세히: https://quiet
+ japan.github.io/japan-events/i/fukuoka-promised-neverland-tree-village/
+URL:https://quietjapan.github.io/japan-events/i/fukuoka-promised-neverland-
+ tree-village/
+LOCATION:트리 빌리지 하카타점 (캐널시티 오파 하카타 사
+ 우스 B1F)
+END:VEVENT
+BEGIN:VEVENT
+UID:fukuoka-chiikawa-pocket-popup5-hakata-marui-2027-01-29@quietjapan.githu
+ b.io
+DTSTAMP:20261228T014123Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270215
+SUMMARY:치이카와 포켓 POP UP STORE 제5탄 (하카타 마루이)
+DESCRIPTION:게임 앱 『치이카와 포켓』 공식 굿즈 제5탄(백
+ 설공주·서커스 테마) 발매 기념 POP UP STORE예요. 2\,200엔 
+ 이상 사면 전용 쇼퍼와 게임 아이템 시리얼 스티커를 줘
+ 요.\n공식: https://jp.chiikawa-pocket.com/ja/news/26121071/\n자세히:
+  https://quietjapan.github.io/japan-events/i/fukuoka-chiikawa-pocket-popup
+ 5-hakata-marui/
+URL:https://quietjapan.github.io/japan-events/i/fukuoka-chiikawa-pocket-pop
+ up5-hakata-marui/
+LOCATION:하카타 마루이 7층 이벤트 스페이스
+END:VEVENT
+BEGIN:VEVENT
+UID:fukuoka-9090-chiikawa-2-popup-fukuoka-parco-2027-02-05@quietjapan.githu
+ b.io
+DTSTAMP:20261228T014123Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270301
+SUMMARY:9090 × 치이카와 제2탄 POPUP TOUR (후쿠오카 PARCO 2층)
+DESCRIPTION:스트리트 브랜드 9090과 『치이카와』의 콜라보 
+ 제2탄 POPUP TOUR예요. 지난번 인기였던 「밀가루 갸루」에
+  더해 「평상복 갸루」 「흰 갸루」가 새로 나와요. 국
+ 내 회장은 LINE 사전 신청제예요.\n공식: https://prtimes.jp/mai
+ n/html/rd/p/000000211.000034263.html\n자세히: https://quietjapan.github
+ .io/japan-events/i/fukuoka-9090-chiikawa-2-popup-fukuoka-parco/
+URL:https://quietjapan.github.io/japan-events/i/fukuoka-9090-chiikawa-2-pop
+ up-fukuoka-parco/
+LOCATION:후쿠오카 PARCO 2층
+END:VEVENT
+BEGIN:VEVENT
+UID:fukuoka-windbreaker-beaststorm-cafe-treevillage-2027-02-13@quietjapan.g
+ ithub.io
+DTSTAMP:20261228T014123Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270226
+SUMMARY:WIND BREAKER 비스트 스톰 카페 in 트리 빌리지 (트리 
+ 빌리지 하카타)
+DESCRIPTION:『WIND BREAKER』의 신규 일러스트 「비스트 스톰
+ 」 콜라보 카페예요. 애니멀 무늬 그런지 스타일의 새로
+  그린 굿즈와 콜라보 메뉴를 만날 수 있어요.\n공식: https
+ ://tree-village.jp/news/014509.html\n자세히: https://quietjapan.github.
+ io/japan-events/i/fukuoka-windbreaker-beaststorm-cafe-treevillage/
+URL:https://quietjapan.github.io/japan-events/i/fukuoka-windbreaker-beastst
+ orm-cafe-treevillage/
+LOCATION:트리 빌리지 하카타점 (캐널시티 오파 하카타 사
+ 우스 B1F)
+END:VEVENT
+BEGIN:VEVENT
+UID:fukuoka-shingeki-saikyou-popup-ipshoten-tenjin-2027-02-10@quietjapan.gi
+ thub.io
+DTSTAMP:20261228T014123Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270301
+SUMMARY:진격의 거인 POP UP SHOP 「재향(再響)」 (IP서점 새틀
+ 라이트 스토어 후쿠오카 텐진)
+DESCRIPTION:WIT STUDIO가 기획한 TV 애니 『진격의 거인』 POP UP
+  SHOP 「재향」의 후쿠오카 회장이에요. 새로 그린 일러
+ 스트 굿즈를 팔아요.\n공식: https://shibuyatsutaya.tsite.jp/artic
+ le/2977.html\n자세히: https://quietjapan.github.io/japan-events/i/fukuo
+ ka-shingeki-saikyou-popup-ipshoten-tenjin/
+URL:https://quietjapan.github.io/japan-events/i/fukuoka-shingeki-saikyou-po
+ pup-ipshoten-tenjin/
+LOCATION:IP서점 새틀라이트 스토어 후쿠오카 텐진 (ONE FUKUOK
+ A BLDG.)
+END:VEVENT
+BEGIN:VEVENT
+UID:fukuoka-yominotsugai-popup-hakata-marui-2027-01-15@quietjapan.github.io
+DTSTAMP:20261228T014123Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270201
+SUMMARY:황천의 츠가이 POP UP SHOP (하카타 마루이)
+DESCRIPTION:아라카와 히로무 원작 TV 애니 『황천의 츠가이
+ 』 POP UP SHOP이에요. 마루이를 순회하며 애니 굿즈를 팔
+ 아요.\n공식: https://www.0101.co.jp/090/event/detail.html?article_seq=
+ 146281&article_type=sto\n자세히: https://quietjapan.github.io/japan-eve
+ nts/i/fukuoka-yominotsugai-popup-hakata-marui/
+URL:https://quietjapan.github.io/japan-events/i/fukuoka-yominotsugai-popup-
+ hakata-marui/
+LOCATION:하카타 마루이 5층 이벤트 스페이스
+END:VEVENT
+BEGIN:VEVENT
+UID:fukuoka-tougen-anki-citystyle-popup-hakata-marui-2027-02-05@quietjapan.
+ github.io
+DTSTAMP:20261228T014123Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270215
+SUMMARY:도원암귀 POP UP STORE CITY STYLE (하카타 마루이)
+DESCRIPTION:TV 애니 『도원암귀』 POP UP STORE 「CITY STYLE」 후
+ 쿠오카 회장이에요. 새로 그린 일러스트 굿즈를 팔고\, 
+ 매장 한정 캔배지 쿠지도 해요.\n공식: https://www.0101.co.jp/
+ 090/event/detail.html?article_seq=145553&article_type=sto\n자세히: http
+ s://quietjapan.github.io/japan-events/i/fukuoka-tougen-anki-citystyle-popu
+ p-hakata-marui/
+URL:https://quietjapan.github.io/japan-events/i/fukuoka-tougen-anki-citysty
+ le-popup-hakata-marui/
+LOCATION:하카타 마루이 7층 이벤트 스페이스 (마루이노아
+ 니메)
+END:VEVENT
+BEGIN:VEVENT
+UID:fukuoka-miffy-zakka-festa-hakata-hankyu-2027-01-21@quietjapan.github.io
+DTSTAMP:20261228T014123Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270216
+SUMMARY:미피 잡화 페스타 (하카타 한큐)
+DESCRIPTION:미피 굿즈가 모이는 「미피 잡화 페스타」 2027
+ 년판이 하카타 한큐에서 규슈 첫 개최돼요. 한정품을 포
+ 함해 약 1\,000점 이상의 굿즈와 포토 스폿이 있어요.\n공
+ 식: https://www.hankyu-dept.co.jp/hakata/shopnews/detail/1233075_1813.htm
+ l\n자세히: https://quietjapan.github.io/japan-events/i/fukuoka-miffy-za
+ kka-festa-hakata-hankyu/
+URL:https://quietjapan.github.io/japan-events/i/fukuoka-miffy-zakka-festa-h
+ akata-hankyu/
+LOCATION:하카타 한큐 7층 이벤트 홀 「뮤즈」
 END:VEVENT
 END:VCALENDAR

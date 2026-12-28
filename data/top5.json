@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-28",
   "range": [
-    "2026-12-18",
-    "2026-12-24"
+    "2026-12-21",
+    "2026-12-27"
   ],
   "metric": "open_detail(자세히 열람) 이벤트 수, 메인 사이트·본인 접속 제외",
   "items": [
-    {
-      "match": "conan-diner",
-      "title_ko": "명탐정 코난 다이너 (상설 콜라보 레스토랑)",
-      "region": "tokyo",
-      "opens": 10,
-      "users": 7
-    },
     {
       "match": "tokyo-naruto-shippuden-popup-tat-harajuku",
       "title_ko": "TV 애니 『나루토 질풍전』 POPUP STORE (TAT 하라주쿠)",
       "region": "tokyo",
       "opens": 2,
       "users": 2
+    },
+    {
+      "match": "conan-diner",
+      "title_ko": "명탐정 코난 다이너 (상설 콜라보 레스토랑)",
+      "region": "tokyo",
+      "opens": 2,
+      "users": 1
     },
     {
       "match": "tokyo-kaguyahime-tsukuyomi-yamaha-shibuya",
@@ -31,13 +31,6 @@
       "match": "osaka-lovelive-gigo-cafestand-dotonbori",
       "title_ko": "GiGO 콜라보 카페 스탠드 러브라이브! 시리즈 (오사카 도톤보리)",
       "region": "osaka",
-      "opens": 1,
-      "users": 1
-    },
-    {
-      "match": "tokyo-lovelive-gigo-cafe-akihabara3",
-      "title_ko": "GiGO 콜라보 카페 아키하바라 3호관 10주년 러브라이브! 시리즈",
-      "region": "tokyo",
       "opens": 1,
       "users": 1
     },
@@ -77,8 +70,8 @@
       "users": 1
     },
     {
-      "match": "tokyo-nijisanji-sweetspara17-ueno",
-      "title_ko": "니지산지 × 스위츠 파라다이스 콜라보 카페 제17탄 (우에노 마루이점)",
+      "match": "tokyo-csm-reze-omatsuri-popup-shibuya-modi",
+      "title_ko": "극장판 체인소맨 레제편 OMATSURI POP UP SHOP -한여름의 엔니치- (시부야 모디)",
       "region": "tokyo",
       "opens": 1,
       "users": 1
@@ -107,6 +100,13 @@
     {
       "match": "tokyo-shirotan-nonbiri-fuwafuwa-skytree",
       "title_ko": "시로탄 느긋느긋 푹신푹신전 (도쿄 스카이트리)",
+      "region": "tokyo",
+      "opens": 1,
+      "users": 1
+    },
+    {
+      "match": "우케쓰의 이상한 세계전。 (데라다 창고 G1빌딩)",
+      "title_ko": "우케쓰의 이상한 세계전。 (데라다 창고 G1빌딩)",
       "region": "tokyo",
       "opens": 1,
       "users": 1
