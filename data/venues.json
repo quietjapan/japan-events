@@ -2132,6 +2132,97 @@
       "lat": 35.6586,
       "lon": 139.7454,
       "source": "도쿄 타워 공식 주소"
+    },
+    {
+      "keys": [
+        "アキバホビー秋葉原店",
+        "아키바 하비 아키하바라점"
+      ],
+      "address": "東京都千代田区外神田3-14-6 千住ビル7 6F",
+      "lat": 35.701385,
+      "lon": 139.771255,
+      "source": "https://shop.akbh.jp/pages/touhou-project_popup_bf (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "アキバホビー池袋店",
+        "아키바 하비 이케부쿠로점"
+      ],
+      "address": "東京都豊島区東池袋1-15-1 真下ビル2F",
+      "lat": 35.730766,
+      "lon": 139.715179,
+      "source": "https://shop.akbh.jp/pages/touhou-project_popup_bf (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "KITTE丸の内",
+        "KITTE 마루노우치"
+      ],
+      "address": "東京都千代田区丸の内2-7-2",
+      "lat": 35.679085,
+      "lon": 139.764679,
+      "source": "https://marunouchi.jp-kitte.jp/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "新虎通りCORE",
+        "Cassolo",
+        "カッソーロ"
+      ],
+      "address": "東京都港区新橋4-1-1 新虎通りCORE 2階",
+      "lat": 35.665302,
+      "lon": 139.753677,
+      "source": "https://atfes.com/contents/1134853 (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "テシエ代官山",
+        "테시에 다이칸야마"
+      ],
+      "address": "東京都渋谷区代官山町10-1 habicera代官山B1",
+      "lat": 35.650509,
+      "lon": 139.704712,
+      "source": "https://oshiado.base.shop/p/00032 (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "スリーモンキーズカフェ上野公園前店",
+        "스리 몽키스 카페 우에노"
+      ],
+      "address": "東京都台東区上野2-14-30 パセラリゾーツ上野公園前店B1F",
+      "lat": 35.710747,
+      "lon": 139.773224,
+      "source": "https://paselabo.pasela.co.jp/collaboration/8703/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "サンシャインシティ 展示ホールD",
+        "선샤인시티 전시홀 D"
+      ],
+      "address": "東京都豊島区東池袋3-1 サンシャインシティ",
+      "lat": 35.727917,
+      "lon": 139.719849,
+      "source": "https://den-o20th.com/ (サンシャインシティ 文化会館ビル 좌표 사용)"
+    },
+    {
+      "keys": [
+        "ビックカメラ新宿西口店",
+        "빅카메라 신주쿠니시구치점"
+      ],
+      "address": "東京都新宿区西新宿1-5-1",
+      "lat": 35.6926,
+      "lon": 139.699112,
+      "source": "https://www.biccamera.co.jp/shoplist/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "ビックカメラなんば店",
+        "빅카메라 난바점"
+      ],
+      "address": "大阪府大阪市中央区千日前2-10-1",
+      "lat": 34.666668,
+      "lon": 135.503174,
+      "source": "https://www.biccamera.co.jp/shoplist/ (GSI 주소검색)"
     }
   ]
 }

@@ -1007,33 +1007,6 @@
     {
       "checked_date": "2026-12-11",
       "translation_check": true,
-      "lead_source": "이로하 12/10 저녁 제보 (공식 1kuji 확인)",
-      "id": "pend-kuji-cho-kaguyahime2",
-      "title_ko": "이치방쿠지 초(超) 가구야 공주!",
-      "title_ja": "一番くじ 超かぐや姫！",
-      "category": "쿠지",
-      "area": "전국",
-      "region": "all",
-      "venue": "전국 판매처",
-      "start": "2027-04-24",
-      "end": null,
-      "price": "1회 870엔 (세금 포함)",
-      "official_url": "https://1kuji.com/products/cho-kaguyahime2",
-      "source_url": "https://1kuji.com/products/cho-kaguyahime2",
-      "evidence": [
-        {
-          "url": "https://1kuji.com/products/cho-kaguyahime2",
-          "tier": "official",
-          "quote": "店頭販売：2027年04月24日(土)より順次発売予定 ■メーカー希望小売価格：1回870円(税10％込)",
-          "checked": "2026-12-11"
-        }
-      ],
-      "notes": "공식 라인업 일부 공개: A상 카구야 피규어(약 18cm)·B상 사카요리 이로하 피규어(약 16cm)·라스트원상 츠키미 야치요 피규어(약 18cm).",
-      "pending_reason": "공식 확인 완료(발매일·가격·A/B/라스트원상). 발매가 2027/4/24로 4개월 이상 남아 시기 되면 게시 (2026-12-11, 이로하 제보)"
-    },
-    {
-      "checked_date": "2026-12-11",
-      "translation_check": true,
       "lead_source": "캘린더 대조(collabo-cafe.com) 후 공식 확인",
       "id": "pend-fukuoka-abdk40-popup-amu-plaza-hakata",
       "title_ko": "あぶない刑事 40주년 「ABDK40+」 POP UP SHOP (아뮤플라자 하카타)",
@@ -1390,20 +1363,6 @@
       "pending_reason": "공식 X만 (출판사 페이지 미확인) (2026-12-17)"
     },
     {
-      "checked_date": "2026-12-17",
-      "translation_check": true,
-      "lead_source": "이로하 12/11 저녁 제보 (공식 재확인)",
-      "title_ko": "가챠 몬스터 헌터 포획대5",
-      "title_ja": "モンスターハンター 捕獲し隊5",
-      "category": "가챠",
-      "area": "전국",
-      "region": "all",
-      "start": null,
-      "end": null,
-      "official_url": "https://gashapon.jp/products/detail.php?jan_code=4570118196811000",
-      "pending_reason": "gashapon.jp 접속 실패(TLS)로 발매일 원문 미확인 (2026-12-17)"
-    },
-    {
       "checked_date": "2026-12-23",
       "verified_at": "2026-12-23",
       "source_tier": "official",
@@ -1539,6 +1498,197 @@
       "map_query": "福岡県福岡市博多区博多駅中央街9-1",
       "lat": 33.58884,
       "lon": 130.419357
+    },
+    {
+      "checked_date": "2026-12-29",
+      "translation_check": true,
+      "lead_source": "이로하 12/28 저녁 제보",
+      "id": "pend-tokyo-luckystar-lucky-newyear-popup-kotsukaikan",
+      "title_ko": "『러키☆스타』 럭키☆뉴이어 POPUP SHOP (도쿄 교통회관 B1F)",
+      "title_ja": "『らき☆すた』 らっきー☆にゅーいやー POPUP SHOP",
+      "category": "팝업스토어",
+      "area": "도쿄",
+      "region": "tokyo",
+      "venue": "도쿄 교통회관 B1F",
+      "start": null,
+      "end": null,
+      "official_url": "https://x.com/princesscafe333/status/2136371376613187600",
+      "source_url": "https://x.com/princesscafe333/status/2136371376613187600",
+      "evidence": [
+        {
+          "url": "https://x.com/princesscafe333/status/2136371376613187600",
+          "tier": "official",
+          "quote": "開催期間：1/13(水)～2/1(月) 開催場所：東京交通会館　B1F",
+          "checked": "2026-12-29"
+        }
+      ],
+      "notes": "원문 기간 1/13(수)~2/1(월).",
+      "pending_reason": "공식 X 본문에 연도 표기가 없고 다른 공식 근거(연도 포함 특설 페이지 등)를 찾지 못해 연도를 단정하지 않고 보류 (2026-12-29). 요일상 2027년으로 보이지만 공식 연도 확인 후 게시",
+      "map_query": "東京都千代田区有楽町2-10-1",
+      "lat": 35.674953,
+      "lon": 139.764359
+    },
+    {
+      "checked_date": "2026-12-29",
+      "translation_check": true,
+      "lead_source": "이로하 12/28 저녁 제보",
+      "id": "pend-iruma-babyls-jewel-cafe-amocafe",
+      "title_ko": "마계학교 이루마 군 Babyls Jewel Collection Cafe (AMOCAFE 이케부쿠로·난바 마루이)",
+      "title_ja": "アニメ「魔入りました！入間くん」Babyls Jewel Collection Cafe",
+      "category": "콜라보카페",
+      "area": "도쿄",
+      "region": "tokyo",
+      "venue": "AMOCAFE 이케부쿠로점 / AMOCAFE 난바 마루이점",
+      "start": null,
+      "end": null,
+      "official_url": "https://x.com/amocafe_ikeb01/status/2136386466838102411",
+      "source_url": "https://x.com/amocafe_ikeb01/status/2136386466838102411",
+      "evidence": [
+        {
+          "url": "https://x.com/amocafe_ikeb01/status/2136386466838102411",
+          "tier": "official",
+          "quote": "開催期間▼ 2/10(水)~2/28(日) 開催店舗▼ 東京:AMOCAFE池袋店 大阪:AMOCAFE なんばマルイ店",
+          "checked": "2026-12-29"
+        }
+      ],
+      "notes": "원문 기간 2/10(수)~2/28(일). 도쿄 AMOCAFE 이케부쿠로점·오사카 AMOCAFE 난바 마루이점(게시 시 지역별 카드).",
+      "pending_reason": "공식 X 본문에 연도 표기가 없고 다른 공식 근거(연도 포함 특설 페이지 등)를 찾지 못해 연도를 단정하지 않고 보류 (2026-12-29). 요일상 2027년으로 보이지만 공식 연도 확인 후 게시",
+      "map_query": "大阪府大阪市中央区難波3-8-9",
+      "lat": 34.6655,
+      "lon": 135.5008
+    },
+    {
+      "checked_date": "2026-12-29",
+      "translation_check": true,
+      "lead_source": "이로하 12/28 저녁 제보",
+      "id": "pend-gintama-round1-collab-campaign",
+      "title_ko": "『은혼』 × ROUND1 콜라보 캠페인 (라운드원 전점)",
+      "title_ja": "『銀魂』× ROUND1 コラボキャンペーン",
+      "category": "전시·행사",
+      "area": "전국",
+      "region": "all",
+      "venue": "라운드원 전점",
+      "start": null,
+      "end": null,
+      "official_url": "https://x.com/GINTAMA_PR/status/2136371372905451652",
+      "source_url": "https://x.com/GINTAMA_PR/status/2136371372905451652",
+      "evidence": [
+        {
+          "url": "https://x.com/GINTAMA_PR/status/2136371372905451652",
+          "tier": "official",
+          "quote": "ラウンドワン全店でコラボ開催決定！ 📅1/23(土)～4/25(日)",
+          "checked": "2026-12-29"
+        }
+      ],
+      "notes": "원문 기간 1/23(토)~4/25(일). 상세 후일 발표.",
+      "pending_reason": "공식 X 본문에 연도 표기가 없고 다른 공식 근거(연도 포함 특설 페이지 등)를 찾지 못해 연도를 단정하지 않고 보류 (2026-12-29). 요일상 2027년으로 보이지만 공식 연도 확인 후 게시. 본문 링크의 특설 사이트는 round1.co.jp 오류 페이지로 연결돼 확인 불가"
+    },
+    {
+      "checked_date": "2026-12-29",
+      "translation_check": true,
+      "lead_source": "이로하 12/28 저녁 제보",
+      "id": "pend-tokyo-cho-kaguyahime-tokyo-tower",
+      "title_ko": "영화 『초(超) 가구야 공주!』 in TOKYO TOWER",
+      "title_ja": "映画『超かぐや姫！』 in TOKYO TOWER",
+      "category": "전시·행사",
+      "area": "도쿄",
+      "region": "tokyo",
+      "venue": "도쿄타워",
+      "start": null,
+      "end": null,
+      "official_url": "https://x.com/TokyoComix_TT/status/2136386491228057699",
+      "source_url": "https://x.com/TokyoComix_TT/status/2136386491228057699",
+      "evidence": [
+        {
+          "url": "https://x.com/TokyoComix_TT/status/2136386491228057699",
+          "tier": "official",
+          "quote": "📅2月4日(木)～2月28日(日) 📍TOKYO TOWER",
+          "checked": "2026-12-29"
+        }
+      ],
+      "notes": "원문 기간 2/4(목)~2/28(일). 특설 페이지 공개·티켓 판매 시작 2027/1/15(금) 16:00 예정(원문에 연도 있음).",
+      "pending_reason": "공식 X 본문에 연도 표기가 없고 다른 공식 근거(연도 포함 특설 페이지 등)를 찾지 못해 연도를 단정하지 않고 보류 (2026-12-29). 요일상 2027년으로 보이지만 공식 연도 확인 후 게시. 특설 페이지·티켓 판매는 2027/1/15 16:00 공개 예정이라 그때 재확인"
+    },
+    {
+      "checked_date": "2026-12-29",
+      "translation_check": true,
+      "lead_source": "이로하 12/28 저녁 제보",
+      "id": "pend-tokyo-heavenburnsred-woat-shibuya-modi",
+      "title_ko": "헤븐 번즈 레드 × WOAT 팝업 (시부야 MODI 3F)",
+      "title_ja": "ヘブンバーンズレッド × WOAT ポップアップ",
+      "category": "팝업스토어",
+      "area": "도쿄",
+      "region": "tokyo",
+      "venue": "WOAT (시부야 MODI 3F)",
+      "start": null,
+      "end": null,
+      "official_url": "https://x.com/WOAT_info/status/2136077821277512038",
+      "source_url": "https://x.com/WOAT_info/status/2136077821277512038",
+      "evidence": [
+        {
+          "url": "https://x.com/WOAT_info/status/2136077821277512038",
+          "tier": "official",
+          "quote": "🗓️開催期間：1/22(金)〜2/23(火) 📍店舗：WOAT（渋谷MODI 3F）",
+          "checked": "2026-12-29"
+        }
+      ],
+      "notes": "원문 기간 1/22(금)~2/23(화). 점포 보류는 해소, 연도만 미확인.",
+      "pending_reason": "공식 X 본문에 연도 표기가 없고 다른 공식 근거(연도 포함 특설 페이지 등)를 찾지 못해 연도를 단정하지 않고 보류 (2026-12-29). 요일상 2027년으로 보이지만 공식 연도 확인 후 게시. 점포(WOAT 시부야 MODI 3F)는 이번에 공식 X로 확인됨",
+      "map_query": "東京都渋谷区神南1-21-3",
+      "lat": 35.6618,
+      "lon": 139.7007
+    },
+    {
+      "checked_date": "2026-12-29",
+      "translation_check": true,
+      "lead_source": "이로하 12/28 저녁 제보",
+      "id": "pend-compass-karatetsu-vol2",
+      "title_ko": "『#콤파스 전투섭리해석 시스템』 × 카라오케 철인 Vol.2",
+      "title_ja": "『#コンパス 戦闘摂理解析システム』×カラオケの鉄人 Vol.2",
+      "category": "콜라보카페",
+      "area": "전국",
+      "region": "all",
+      "venue": "",
+      "start": "2027-01-14",
+      "end": "2027-02-28",
+      "official_url": "https://www.karatetsu.com/animegame/compass2.shtml",
+      "source_url": "https://www.karatetsu.com/animegame/compass2.shtml",
+      "evidence": [
+        {
+          "url": "https://www.karatetsu.com/animegame/compass2.shtml",
+          "tier": "official",
+          "quote": "開催期間 2027年1月14日(木)～2027年2月28日(日) 詳細は後日公開予定！",
+          "checked": "2026-12-29"
+        }
+      ],
+      "notes": "",
+      "pending_reason": "공식 페이지에 기간은 있으나 개최 점포·내용이 「詳細は後日公開予定」라 지역(도쿄 등) 판단 불가. 憂国のモリアーティ×카라오케 철인과 같은 기준으로 점포 발표 후 게시 (2026-12-29)"
+    },
+    {
+      "checked_date": "2026-12-29",
+      "translation_check": true,
+      "lead_source": "이로하 12/28 저녁 제보",
+      "id": "pend-kuji-ichibankuji-shinchan14",
+      "title_ko": "이치방쿠지 짱구는 못말려 카스카베의 친구들 대집합이다조!",
+      "title_ja": "一番くじ クレヨンしんちゃん カスカベのおなかま大集合だゾ！",
+      "category": "쿠지",
+      "area": "전국",
+      "region": "all",
+      "venue": "전국 판매처",
+      "start": "2027-05-15",
+      "end": null,
+      "official_url": "https://1kuji.com/products/shinchan14",
+      "source_url": "https://1kuji.com/products/shinchan14",
+      "evidence": [
+        {
+          "url": "https://1kuji.com/products/shinchan14",
+          "tier": "official",
+          "quote": "店頭販売：2027年05月15日(土)より順次発売予定 ■メーカー希望小売価格：1回790円(税10％込)",
+          "checked": "2026-12-29"
+        }
+      ],
+      "notes": "1회 790엔(세금 포함).",
+      "pending_reason": "공식 확인 완료(발매일·가격). 발매가 2027/5/15로 4개월 이상 남아(2027-04-29 이후) 시기 되면 게시 (2026-12-29)"
     }
   ],
   "base_date": "2026-11-30"

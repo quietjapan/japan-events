@@ -1,25 +1,11 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "range": [
-    "2026-12-21",
-    "2026-12-27"
+    "2026-12-22",
+    "2026-12-28"
   ],
   "metric": "open_detail(자세히 열람) 이벤트 수, 메인 사이트·본인 접속 제외",
   "items": [
-    {
-      "match": "tokyo-naruto-shippuden-popup-tat-harajuku",
-      "title_ko": "TV 애니 『나루토 질풍전』 POPUP STORE (TAT 하라주쿠)",
-      "region": "tokyo",
-      "opens": 2,
-      "users": 2
-    },
-    {
-      "match": "conan-diner",
-      "title_ko": "명탐정 코난 다이너 (상설 콜라보 레스토랑)",
-      "region": "tokyo",
-      "opens": 2,
-      "users": 1
-    },
     {
       "match": "tokyo-kaguyahime-tsukuyomi-yamaha-shibuya",
       "title_ko": "초(超) 가구야 공주! 츠쿠요미 감사제 (Yamaha Sound Crossing Shibuya)",
@@ -35,9 +21,9 @@
       "users": 1
     },
     {
-      "match": "kuji-happykuji-avengers-doomsday",
-      "title_ko": "Happy쿠지 마블 『어벤져스: 둠스데이』",
-      "region": "all",
+      "match": "fukuoka-jujutsu-world-crossstore",
+      "title_ko": "JUJUTSU KAISEN WORLD 하카타 (주술회전)",
+      "region": "fukuoka",
       "opens": 1,
       "users": 1
     },
@@ -51,13 +37,6 @@
     {
       "match": "tokyo-tougenanki-tower-records-vol2-shibuya",
       "title_ko": "TV 애니 『도원암귀』 POP UP SHOP IN TOWER RECORDS Vol.2 (타워레코드 시부야점)",
-      "region": "tokyo",
-      "opens": 1,
-      "users": 1
-    },
-    {
-      "match": "tokyo-shingeki-popup-marui-vol5-shinjuku-marui-men",
-      "title_ko": "TV 애니 『진격의 거인』 POP UP SHOP in 마루이 vol.5 (신주쿠 마루이 멘)",
       "region": "tokyo",
       "opens": 1,
       "users": 1
@@ -84,13 +63,6 @@
       "users": 1
     },
     {
-      "match": "tokyo-bushiroad-creative-discover-your-faves-sootang",
-      "title_ko": "부시로드 크리에이티브 POP UP EVENT 「DISCOVER YOUR FAVES!!」 (SOOTANG HOBBY 오모테산도)",
-      "region": "tokyo",
-      "opens": 1,
-      "users": 1
-    },
-    {
       "match": "tokyo-sakamotodays-fairytale-eeo-2701",
       "title_ko": "사카모토 데이즈 동화 POP UP STORE (이케부쿠로 P'PARCO eeo)",
       "region": "tokyo",
@@ -100,13 +72,6 @@
     {
       "match": "tokyo-shirotan-nonbiri-fuwafuwa-skytree",
       "title_ko": "시로탄 느긋느긋 푹신푹신전 (도쿄 스카이트리)",
-      "region": "tokyo",
-      "opens": 1,
-      "users": 1
-    },
-    {
-      "match": "우케쓰의 이상한 세계전。 (데라다 창고 G1빌딩)",
-      "title_ko": "우케쓰의 이상한 세계전。 (데라다 창고 G1빌딩)",
       "region": "tokyo",
       "opens": 1,
       "users": 1
