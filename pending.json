@@ -315,22 +315,6 @@
       "translation_check": true
     },
     {
-      "id": "tokyo-kusuriya-tenbou-park-sunshine60",
-      "title_ko": "약사의 혼잣말 × 텐보 파크 「천공채연」 (선샤인60 전망대)",
-      "title_ja": "薬屋のひとりごと × てんぼうパーク 天空彩宴",
-      "category": "전시·행사",
-      "area": "도쿄",
-      "region": "tokyo",
-      "venue": "선샤인60 전망대 텐보 파크",
-      "start": "2026-12-10",
-      "end": "2027-01-31",
-      "official_url": "https://edith.co.jp/lp/tenbou-kusuriya/",
-      "source_url": "https://edith.co.jp/lp/tenbou-kusuriya/",
-      "checked_date": "2026-11-29",
-      "pending_reason": "주최 특설 LP(edith.co.jp) 403으로 원문 미취득. 기사상 2026/12/10~2027/1/31·입장료만, 굿즈 포함 티켓 12/1 아소뷰 판매 (2026-11-29 재확인, collabo-cafe.com 대조 단서)",
-      "translation_check": true
-    },
-    {
       "id": "tokyo-peachpit-25th-grand-finale-shibuya",
       "title_ko": "PEACH-PIT 25주년 특별전 GRAND FINALE (시부야)",
       "title_ja": "PEACH-PIT25周年特別展 GRAND FINALE",
@@ -1556,32 +1540,6 @@
       "map_query": "大阪府大阪市中央区難波3-8-9",
       "lat": 34.6655,
       "lon": 135.5008
-    },
-    {
-      "checked_date": "2026-12-29",
-      "translation_check": true,
-      "lead_source": "이로하 12/28 저녁 제보",
-      "id": "pend-gintama-round1-collab-campaign",
-      "title_ko": "『은혼』 × ROUND1 콜라보 캠페인 (라운드원 전점)",
-      "title_ja": "『銀魂』× ROUND1 コラボキャンペーン",
-      "category": "전시·행사",
-      "area": "전국",
-      "region": "all",
-      "venue": "라운드원 전점",
-      "start": null,
-      "end": null,
-      "official_url": "https://x.com/GINTAMA_PR/status/2136371372905451652",
-      "source_url": "https://x.com/GINTAMA_PR/status/2136371372905451652",
-      "evidence": [
-        {
-          "url": "https://x.com/GINTAMA_PR/status/2136371372905451652",
-          "tier": "official",
-          "quote": "ラウンドワン全店でコラボ開催決定！ 📅1/23(土)～4/25(日)",
-          "checked": "2026-12-29"
-        }
-      ],
-      "notes": "원문 기간 1/23(토)~4/25(일). 상세 후일 발표.",
-      "pending_reason": "공식 X 본문에 연도 표기가 없고 다른 공식 근거(연도 포함 특설 페이지 등)를 찾지 못해 연도를 단정하지 않고 보류 (2026-12-29). 요일상 2027년으로 보이지만 공식 연도 확인 후 게시. 본문 링크의 특설 사이트는 round1.co.jp 오류 페이지로 연결돼 확인 불가"
     },
     {
       "checked_date": "2026-12-29",

@@ -2223,6 +2223,57 @@
       "lat": 34.666668,
       "lon": 135.503174,
       "source": "https://www.biccamera.co.jp/shoplist/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "E-DINER池袋",
+        "E-DINER 이케부쿠로"
+      ],
+      "address": "東京都豊島区東池袋1-23-1 ソシアルビル1F",
+      "lat": 35.72887,
+      "lon": 139.715927,
+      "source": "https://www.edith.co.jp/lp/tokyo-revengers-cafe/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "イーアニ",
+        "이아니 EDITH ANIME SHOP",
+        "EDITH ANIME SHOP"
+      ],
+      "address": "大阪府大阪市北区角田町5-15 HEP FIVE 6階",
+      "lat": 34.703846,
+      "lon": 135.499634,
+      "source": "https://www.hepfive.jp/shop_list/detail/191 (기존 HEP FIVE 좌표 사용)"
+    },
+    {
+      "keys": [
+        "ひらかたパーク",
+        "히라카타 파크"
+      ],
+      "address": "大阪府枚方市枚方公園町1-1",
+      "lat": 34.8062,
+      "lon": 135.6389,
+      "source": "https://www.hirakatapark.co.jp/topics/umamusume-hirapa/ (기존 히라카타 파크 행사 좌표 사용)"
+    },
+    {
+      "keys": [
+        "福岡三越",
+        "후쿠오카 미츠코시"
+      ],
+      "address": "福岡県福岡市中央区天神1-7-11",
+      "lat": 33.590019,
+      "lon": 130.39975,
+      "source": "https://www.nishimurayuji-himitsu-ten.com/outline (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "サンシャイン60展望台",
+        "선샤인60 전망대"
+      ],
+      "address": "東京都豊島区東池袋3-1 サンシャインシティ サンシャイン60",
+      "lat": 35.72929,
+      "lon": 139.719193,
+      "source": "https://www.sunshinecity.co.jp/event/ (GSI 주소검색)"
     }
   ]
 }
