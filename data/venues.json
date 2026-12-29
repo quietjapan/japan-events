@@ -2274,6 +2274,106 @@
       "lat": 35.72929,
       "lon": 139.719193,
       "source": "https://www.sunshinecity.co.jp/event/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "大井競馬場",
+        "오이 경마장"
+      ],
+      "address": "東京都品川区勝島2-1-2",
+      "lat": 35.59585,
+      "lon": 139.74369,
+      "source": "https://ooi20270109.peatix.com"
+    },
+    {
+      "keys": [
+        "中野セントラルパーク",
+        "나카노 센트럴파크"
+      ],
+      "address": "東京都中野区中野4-10-2",
+      "lat": 35.70728,
+      "lon": 139.66201,
+      "source": "https://nakano20270116.peatix.com/"
+    },
+    {
+      "keys": [
+        "としまみどりの防災公園",
+        "이케선파크"
+      ],
+      "address": "東京都豊島区東池袋4-42",
+      "lat": 35.72762,
+      "lon": 139.72237,
+      "source": "https://ikesunpark20270111.peatix.com/"
+    },
+    {
+      "keys": [
+        "新宿中央公園",
+        "신주쿠 중앙공원"
+      ],
+      "address": "東京都新宿区西新宿2-11",
+      "lat": 35.69013,
+      "lon": 139.69003,
+      "source": "https://shinjuku20270220.peatix.com"
+    },
+    {
+      "keys": [
+        "駒沢オリンピック公園",
+        "고마자와 올림픽 공원"
+      ],
+      "address": "東京都世田谷区駒沢公園2",
+      "lat": 35.6251,
+      "lon": 139.66136,
+      "source": "https://otakara.net/komazawa.html (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "光が丘公園",
+        "히카리가오카 공원"
+      ],
+      "address": "東京都練馬区光が丘4",
+      "lat": 35.76625,
+      "lon": 139.62941,
+      "source": "https://otakara.net/hikarigaoka.html (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "代々木公園",
+        "요요기 공원"
+      ],
+      "address": "東京都渋谷区神南2-3",
+      "lat": 35.66696,
+      "lon": 139.69386,
+      "source": "https://otakara.net/yoyogi.html (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "鶴見緑地",
+        "쓰루미료쿠치"
+      ],
+      "address": "大阪府大阪市鶴見区緑地公園2-2",
+      "lat": 34.71079,
+      "lon": 135.577995,
+      "source": "http://furimatairiku.jp/Hanahaku/index.html (공식 지도)"
+    },
+    {
+      "keys": [
+        "安満遺跡公園",
+        "아마 유적공원"
+      ],
+      "address": "大阪府高槻市八丁畷町12-3",
+      "lat": 34.85454,
+      "lon": 135.62924,
+      "source": "https://www.fmfm-king.com/amamaturi1-23-24/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "舞鶴公園",
+        "마이즈루 공원"
+      ],
+      "address": "福岡県福岡市中央区城内1",
+      "lat": 33.58743,
+      "lon": 130.38301,
+      "source": "https://fukuokacitymarket.com/events/maizuru-flea-market-2027-01-10/ (GSI 주소검색)"
     }
   ]
 }

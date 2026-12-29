@@ -1,34 +1,6 @@
 {
   "events": [
     {
-      "title_ko": "하나조노 신사 아오조라 골동시장",
-      "title_ja": "花園神社 青空骨董市",
-      "category": "플리마켓",
-      "area": "도쿄",
-      "venue": "하나조노 신사 경내 (신주쿠)",
-      "start": "2026-10-18",
-      "end": "2026-12-27",
-      "reservation": "불필요",
-      "price": "무료",
-      "official_url": "http://kottou-ichi.jp/",
-      "source_url": "http://kottou-ichi.jp/",
-      "notes": "매주 일요일, 이른 아침~해질녘. 비 오는 날·신사 행사일(11월 도리노이치 등)은 쉬어요 / 11/07 재확인: 근거 보강 보류",
-      "checked_date": "2026-12-25",
-      "map_query": "",
-      "evidence": [
-        {
-          "url": "http://kottou-ichi.jp/",
-          "tier": "official",
-          "quote": "花園神社「青空骨董市」は、毎週日曜日朝６時半頃より日没まで開催しております。",
-          "checked": "2026-12-25"
-        }
-      ],
-      "source_tier": "",
-      "verified_at": "",
-      "pending_reason": "주최 페이지가 다시 열려 원문 확인(2026-12-25): 「毎週日曜日朝６時半頃より日没まで開催しております」. 매주 일요일 개최는 확인됐지만 종료일은 주최 페이지에 없어, 기존 종료일 2026/12/27을 공식 확인값으로 게시하지 않고 보류 유지",
-      "translation_check": true
-    },
-    {
       "area": "전국",
       "reservation": "",
       "price": "1회 400엔",
