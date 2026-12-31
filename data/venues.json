@@ -2374,6 +2374,76 @@
       "lat": 33.58743,
       "lon": 130.38301,
       "source": "https://fukuokacitymarket.com/events/maizuru-flea-market-2027-01-10/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "きらら&FUZ オフィシャルストア",
+        "키라라&FUZ 오피셜 스토어"
+      ],
+      "address": "東京都新宿区新宿3-1-26",
+      "lat": 35.6901,
+      "lon": 139.706,
+      "source": "https://kirara-fuz-store.jp/"
+    },
+    {
+      "keys": [
+        "ギンザミライミュージアム",
+        "긴자 미라이 뮤지엄"
+      ],
+      "address": "東京都中央区銀座2-3-6",
+      "lat": 35.67428,
+      "lon": 139.76614,
+      "source": "https://contents.xj-storage.jp/xcontents/82370/a9febf74/b1f7/45e8/853c/868626411993/20260722150358938s.pdf"
+    },
+    {
+      "keys": [
+        "なんばスカイオ",
+        "난바 스카이오"
+      ],
+      "address": "大阪府大阪市中央区難波5-1-60",
+      "lat": 34.6638,
+      "lon": 135.5009,
+      "source": "https://www.nambaskyo.com/access/"
+    },
+    {
+      "keys": [
+        "RAKU CAFE 池袋2号店",
+        "RAKU CAFE 이케부쿠로 2호점"
+      ],
+      "address": "東京都豊島区東池袋1-23-5",
+      "source": "https://rakuspa.com/rakucafe/",
+      "lat": 35.72913,
+      "lon": 139.71544
+    },
+    {
+      "keys": [
+        "RAKU CAFE 心斎橋2号店",
+        "RAKU CAFE 신사이바시 2호점"
+      ],
+      "address": "大阪府大阪市中央区心斎橋筋1-4-12",
+      "source": "https://rakuspa.com/rakucafe/",
+      "lat": 34.67278,
+      "lon": 135.50189
+    },
+    {
+      "keys": [
+        "アミュプラザ博多",
+        "아뮤플라자 하카타"
+      ],
+      "address": "福岡県福岡市博多区博多駅中央街1-1",
+      "lat": 33.58991,
+      "lon": 130.4204,
+      "source": "https://www.jrhakatacity.com/access/"
+    },
+    {
+      "keys": [
+        "新宿マルイ本館",
+        "신주쿠 마루이 본관"
+      ],
+      "address": "東京都新宿区新宿3-30-13",
+      "lat": 35.691158,
+      "lon": 139.703949,
+      "source": "https://www.0101.co.jp/003/access/"
     }
   ]
 }

@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-29",
+  "generated": "2026-12-31",
   "range": [
-    "2026-12-22",
-    "2026-12-28"
+    "2026-12-24",
+    "2026-12-30"
   ],
   "metric": "open_detail(자세히 열람) 이벤트 수, 메인 사이트·본인 접속 제외",
   "items": [
     {
-      "match": "tokyo-kaguyahime-tsukuyomi-yamaha-shibuya",
-      "title_ko": "초(超) 가구야 공주! 츠쿠요미 감사제 (Yamaha Sound Crossing Shibuya)",
+      "match": "kamen-rider-55th-exhibition-yomiuriland",
+      "title_ko": "가면라이더 55주년 기념 전시 「고고 레츠고! 가면라이더전」 (요미우리랜드)",
       "region": "tokyo",
       "opens": 2,
       "users": 1
     },
     {
-      "match": "osaka-lovelive-gigo-cafestand-dotonbori",
-      "title_ko": "GiGO 콜라보 카페 스탠드 러브라이브! 시리즈 (오사카 도톤보리)",
-      "region": "osaka",
-      "opens": 1,
+      "match": "tokyo-kaguyahime-tsukuyomi-yamaha-shibuya",
+      "title_ko": "초(超) 가구야 공주! 츠쿠요미 감사제 (Yamaha Sound Crossing Shibuya)",
+      "region": "tokyo",
+      "opens": 2,
       "users": 1
     },
     {
@@ -42,13 +42,6 @@
       "users": 1
     },
     {
-      "match": "tokyo-ultraman-60th-popup-divercity",
-      "title_ko": "ULTRAMAN 60th ANNIVERSARY POP-UP STORE (다이버시티 도쿄 플라자)",
-      "region": "tokyo",
-      "opens": 1,
-      "users": 1
-    },
-    {
       "match": "tokyo-csm-reze-omatsuri-popup-shibuya-modi",
       "title_ko": "극장판 체인소맨 레제편 OMATSURI POP UP SHOP -한여름의 엔니치- (시부야 모디)",
       "region": "tokyo",
@@ -58,20 +51,6 @@
     {
       "match": "tokyo-mymelody-sunao-exhibition-ginza-sony-park",
       "title_ko": "마이멜로디 「좋아하는 것에 솔직하게 살고 있어 展」 (긴자 소니파크)",
-      "region": "tokyo",
-      "opens": 1,
-      "users": 1
-    },
-    {
-      "match": "tokyo-sakamotodays-fairytale-eeo-2701",
-      "title_ko": "사카모토 데이즈 동화 POP UP STORE (이케부쿠로 P'PARCO eeo)",
-      "region": "tokyo",
-      "opens": 1,
-      "users": 1
-    },
-    {
-      "match": "tokyo-shirotan-nonbiri-fuwafuwa-skytree",
-      "title_ko": "시로탄 느긋느긋 푹신푹신전 (도쿄 스카이트리)",
       "region": "tokyo",
       "opens": 1,
       "users": 1
