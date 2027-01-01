@@ -1,21 +1,14 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "range": [
-    "2026-12-24",
-    "2026-12-30"
+    "2026-12-25",
+    "2026-12-31"
   ],
   "metric": "open_detail(자세히 열람) 이벤트 수, 메인 사이트·본인 접속 제외",
   "items": [
     {
       "match": "kamen-rider-55th-exhibition-yomiuriland",
       "title_ko": "가면라이더 55주년 기념 전시 「고고 레츠고! 가면라이더전」 (요미우리랜드)",
-      "region": "tokyo",
-      "opens": 2,
-      "users": 1
-    },
-    {
-      "match": "tokyo-kaguyahime-tsukuyomi-yamaha-shibuya",
-      "title_ko": "초(超) 가구야 공주! 츠쿠요미 감사제 (Yamaha Sound Crossing Shibuya)",
       "region": "tokyo",
       "opens": 2,
       "users": 1
@@ -28,29 +21,8 @@
       "users": 1
     },
     {
-      "match": "tokyo-ranma-jusenkyo-popup-shibuya-tsutaya",
-      "title_ko": "TV 애니 「란마 1/2」 POPUP SHOP ~주천향에 어서 오세요!~ (SHIBUYA TSUTAYA)",
-      "region": "tokyo",
-      "opens": 1,
-      "users": 1
-    },
-    {
-      "match": "tokyo-tougenanki-tower-records-vol2-shibuya",
-      "title_ko": "TV 애니 『도원암귀』 POP UP SHOP IN TOWER RECORDS Vol.2 (타워레코드 시부야점)",
-      "region": "tokyo",
-      "opens": 1,
-      "users": 1
-    },
-    {
       "match": "tokyo-csm-reze-omatsuri-popup-shibuya-modi",
       "title_ko": "극장판 체인소맨 레제편 OMATSURI POP UP SHOP -한여름의 엔니치- (시부야 모디)",
-      "region": "tokyo",
-      "opens": 1,
-      "users": 1
-    },
-    {
-      "match": "tokyo-mymelody-sunao-exhibition-ginza-sony-park",
-      "title_ko": "마이멜로디 「좋아하는 것에 솔직하게 살고 있어 展」 (긴자 소니파크)",
       "region": "tokyo",
       "opens": 1,
       "users": 1

@@ -1615,6 +1615,42 @@
       "lead_source": "collabo-cafe.com 대조 단서",
       "pending_reason": "공식 애니메이트 페이지가 403으로 날짜·장소 재확인 불가 (2026-12-31)",
       "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pend-kuji-ichibankuji-tokai-onair4",
+      "title_ko": "이치방쿠지 도카이 온에어(東海オンエア) 4회째",
+      "title_ja": "一番くじ 東海オンエア 売れすぎて前人未到の4回目ダｧｧｧｧ！！！！",
+      "category": "쿠지",
+      "area": "전국",
+      "region": "all",
+      "venue": "로손 등",
+      "start": "2027-03-20",
+      "end": null,
+      "price": "1회 850엔 (세금 포함)",
+      "official_url": "https://1kuji.com/products/tokai_onair4",
+      "source_url": "https://1kuji.com/products/tokai_onair4",
+      "source_tier": "official",
+      "lead_source": "이로하 1/1 저녁 제보 (공식 재확인)",
+      "checked_date": "2027-01-01",
+      "pending_reason": "유튜버 그룹 쿠지로 애니·게임 IP가 아니어서 게시하지 않고 준호 판단 대기 (2027-01-01). 공식 원문 점두 판매 2027年03月20日(土)より順次発売予定·1回850円 확인"
+    },
+    {
+      "id": "pend-kuji-ichibankuji-yuhaku5",
+      "title_ko": "이치방쿠지 유유백서 마계통일 토너먼트편",
+      "title_ja": "一番くじ 幽☆遊☆白書 魔界統一トーナメント編",
+      "category": "쿠지",
+      "area": "전국",
+      "region": "all",
+      "venue": "이치방쿠지 취급점",
+      "start": null,
+      "end": null,
+      "price": "1회 850엔 (세금 포함)",
+      "official_url": "https://1kuji.com/products/yuhaku5",
+      "source_url": "https://1kuji.com/products/yuhaku5",
+      "source_tier": "official",
+      "lead_source": "이로하 1/1 저녁 제보 (공식 재확인)",
+      "checked_date": "2027-01-01",
+      "pending_reason": "공식 발매일이 「店頭販売：2027年04月発売予定」로 날짜 없이 월만 있어 보류. 발매일이 나오면 재확인 (2027-01-01)"
     }
   ],
   "base_date": "2026-11-30"

@@ -2444,6 +2444,26 @@
       "lat": 35.691158,
       "lon": 139.703949,
       "source": "https://www.0101.co.jp/003/access/"
+    },
+    {
+      "keys": [
+        "ベアトラップギャラリー",
+        "베어트랩 갤러리"
+      ],
+      "address": "大阪府大阪市中央区南船場4-13-17",
+      "lat": 34.67609,
+      "lon": 135.497955,
+      "source": "https://www.beartrap8833.com/ (GSI 주소검색)"
+    },
+    {
+      "keys": [
+        "麻布台ヒルズギャラリー",
+        "아자부다이 힐스 갤러리"
+      ],
+      "address": "東京都港区虎ノ門5-8-1",
+      "lat": 35.662224,
+      "lon": 139.743546,
+      "source": "https://anime-nezumikun-asoberu.jp/ (GSI 주소검색)"
     }
   ]
 }
